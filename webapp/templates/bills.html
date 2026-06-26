@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Bills &mdash; GC{{ session }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Bills</h1>
+{% if q %}
+<p class="page-sub">
+  {{ items | length }} result{% if items | length != 1 %}s{% endif %} for &ldquo;{{ q }}&rdquo;{% if items | length == 150 %} &mdash; showing first 150{% endif %}
+</p>
+{% else %}
+<p class="page-sub">{{ total | intfmt }} bills in GC{{ session }}</p>
+{% endif %}
+
+<form class="search-form" method="get" action="/bills">
+  <input type="hidden" name="session" value="{{ session }}">
+  <input type="text" name="q" value="{{ q }}" placeholder="Search by bill code or title&hellip;" autofocus>
+  <button type="submit">Search</button>
+</form>
+
+{% if q and not items %}
+<div class="card" style="color:var(--muted)">No bills matched &ldquo;{{ q }}&rdquo;.</div>
+{% elif items %}
+<div class="card card-flush">
+  <table>
+    <thead>
+      <tr>
+        <th>Bill</th>
+        <th>Title</th>
+        <th>Committees</th>
+        <th>Floor votes</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for b in items %}
+      <tr>
+        <td style="white-space:nowrap">
+          <a href="/bills/{{ b.id }}?session={{ session }}">{{ b.code }}</a>
+        </td>
+        <td style="font-size:13px;color:var(--muted)">{{ b.title or '' }}</td>
+        <td style="font-size:13px;color:var(--muted)">
+          {% if b.committee_count %}{{ b.committee_count }}{% endif %}
+        </td>
+        <td>
+          {% if b.rc_count %}
+          <span class="badge badge-house">{{ b.rc_count }}</span>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% elif not q %}
+<div class="card" style="color:var(--muted);text-align:center;padding:40px 20px">
+  Enter a bill code (e.g. H.100) or keyword to search {{ total | intfmt }} bills.
+</div>
+{% endif %}
+{% endblock %}

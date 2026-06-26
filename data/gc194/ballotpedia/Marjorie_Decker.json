@@ -1,0 +1,31 @@
+{
+  "slug": "Marjorie_Decker",
+  "ballotpedia_url": "https://ballotpedia.org/Marjorie_Decker",
+  "name": "Marjorie Decker",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 25th Middlesex District",
+  "date_assumed_office": "January 2, 2013",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "UMass Amherst"
+    },
+    {
+      "level": "Graduate",
+      "institution": "Harvard's Kennedy School of Government"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/MCD1",
+    "Personal Facebook": "https://www.facebook.com/marjorie.decker.7",
+    "Personal LinkedIn": "https://www.linkedin.com/in/marjorie-decker-73b28a4/"
+  },
+  "tenure": "2013 - Present",
+  "term_ends": "2027",
+  "years_in_position": "13",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Marjorie_Decker.jpg",
+  "fetched_at": "2026-06-05T15:42:36.141368+00:00"
+}

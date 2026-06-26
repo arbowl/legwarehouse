@@ -1,0 +1,330 @@
+{
+  "session": 194,
+  "fetched_at": "2026-06-04T00:08:32.716962+00:00",
+  "committees": [
+    {
+      "id": "H36",
+      "name": "House Committee on Bills in the Third Reading",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H36"
+    },
+    {
+      "id": "H51",
+      "name": "House Committee on Climate Action and Sustainability",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H51"
+    },
+    {
+      "id": "H38",
+      "name": "House Committee on Ethics",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H38"
+    },
+    {
+      "id": "H54",
+      "name": "House Committee on Federal Funding, Policy and Accountability",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H54"
+    },
+    {
+      "id": "H45",
+      "name": "House Committee on Human Resources and Employee Engagement",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H45"
+    },
+    {
+      "id": "H53",
+      "name": "House Committee on Operations, Facilities and Security",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H53"
+    },
+    {
+      "id": "H46",
+      "name": "House Committee on Post Audit and Oversight",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H46"
+    },
+    {
+      "id": "H33",
+      "name": "House Committee on Rules",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H33"
+    },
+    {
+      "id": "H52",
+      "name": "House Committee on Steering, Policy and Scheduling",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H52"
+    },
+    {
+      "id": "H34",
+      "name": "House Committee on Ways and Means",
+      "chamber": "House",
+      "url": "https://malegislature.gov/Committees/Detail/H34"
+    },
+    {
+      "id": "J33",
+      "name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J33"
+    },
+    {
+      "id": "J46",
+      "name": "Joint Committee on Aging and Independence",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J46"
+    },
+    {
+      "id": "J45",
+      "name": "Joint Committee on Agriculture and Fisheries",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J45"
+    },
+    {
+      "id": "J32",
+      "name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J32"
+    },
+    {
+      "id": "J50",
+      "name": "Joint Committee on Cannabis Policy",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J50"
+    },
+    {
+      "id": "J13",
+      "name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J13"
+    },
+    {
+      "id": "J47",
+      "name": "Joint Committee on Community Development and Small Businesses",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J47"
+    },
+    {
+      "id": "J17",
+      "name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J17"
+    },
+    {
+      "id": "J12",
+      "name": "Joint Committee on Economic Development and Emerging Technologies",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J12"
+    },
+    {
+      "id": "J14",
+      "name": "Joint Committee on Education",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J14"
+    },
+    {
+      "id": "J15",
+      "name": "Joint Committee on Election Laws",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J15"
+    },
+    {
+      "id": "J52",
+      "name": "Joint Committee on Emergency Preparedness and Management",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J52"
+    },
+    {
+      "id": "J21",
+      "name": "Joint Committee on Environment and Natural Resources",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J21"
+    },
+    {
+      "id": "J11",
+      "name": "Joint Committee on Financial Services",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J11"
+    },
+    {
+      "id": "J24",
+      "name": "Joint Committee on Health Care Financing",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J24"
+    },
+    {
+      "id": "J29",
+      "name": "Joint Committee on Higher Education",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J29"
+    },
+    {
+      "id": "J28",
+      "name": "Joint Committee on Housing",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J28"
+    },
+    {
+      "id": "J43",
+      "name": "Joint Committee on Labor and Workforce Development",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J43"
+    },
+    {
+      "id": "J18",
+      "name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J18"
+    },
+    {
+      "id": "J10",
+      "name": "Joint Committee on Municipalities and Regional Government",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J10"
+    },
+    {
+      "id": "J16",
+      "name": "Joint Committee on Public Health",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J16"
+    },
+    {
+      "id": "J22",
+      "name": "Joint Committee on Public Safety and Homeland Security",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J22"
+    },
+    {
+      "id": "J23",
+      "name": "Joint Committee on Public Service",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J23"
+    },
+    {
+      "id": "J34",
+      "name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J34"
+    },
+    {
+      "id": "J26",
+      "name": "Joint Committee on Revenue",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J26"
+    },
+    {
+      "id": "J40",
+      "name": "Joint Committee on Rules",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J40"
+    },
+    {
+      "id": "J25",
+      "name": "Joint Committee on State Administration and Regulatory Oversight",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J25"
+    },
+    {
+      "id": "J37",
+      "name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J37"
+    },
+    {
+      "id": "J30",
+      "name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J30"
+    },
+    {
+      "id": "J27",
+      "name": "Joint Committee on Transportation",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J27"
+    },
+    {
+      "id": "J31",
+      "name": "Joint Committee on Veterans and Federal Affairs",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J31"
+    },
+    {
+      "id": "J39",
+      "name": "Joint Committee on Ways and Means",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J39"
+    },
+    {
+      "id": "J19",
+      "name": "Joint Committee on the Judiciary",
+      "chamber": "Joint",
+      "url": "https://malegislature.gov/Committees/Detail/J19"
+    },
+    {
+      "id": "S31",
+      "name": "Senate Committee on Bills in the Third Reading",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S31"
+    },
+    {
+      "id": "S51",
+      "name": "Senate Committee on Climate Change and Global Warming",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S51"
+    },
+    {
+      "id": "S56",
+      "name": "Senate Committee on Ethics",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S56"
+    },
+    {
+      "id": "S55",
+      "name": "Senate Committee on Intergovernmental Affairs",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S55"
+    },
+    {
+      "id": "S66",
+      "name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S66"
+    },
+    {
+      "id": "S53",
+      "name": "Senate Committee on Personnel and Administration",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S53"
+    },
+    {
+      "id": "S48",
+      "name": "Senate Committee on Post Audit and Oversight",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S48"
+    },
+    {
+      "id": "S29",
+      "name": "Senate Committee on Rules",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S29"
+    },
+    {
+      "id": "S50",
+      "name": "Senate Committee on Steering and Policy",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S50"
+    },
+    {
+      "id": "S30",
+      "name": "Senate Committee on Ways and Means",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S30"
+    },
+    {
+      "id": "S65",
+      "name": "Senate Committee on the Census",
+      "chamber": "Senate",
+      "url": "https://malegislature.gov/Committees/Detail/S65"
+    }
+  ]
+}

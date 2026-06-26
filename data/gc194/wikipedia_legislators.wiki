@@ -1,0 +1,1054 @@
+{{Short description|194th Massachusetts General Court}}
+{{Use American English|date=February 2025}}
+{{Use mdy dates|date=February 2025}}
+{{Infobox legislative term
+| name                  = 194th<br>Massachusetts General Court
+| image                 = 
+| image_size            = 
+| alt                   = 
+| caption               = 
+| body               = [[Massachusetts General Court]]
+| election         = 
+| term_start            = {{Start date|2025|01|01}}<ref>{{citation |archive-url=https://web.archive.org/web/20250217123034/https://malegislature.gov/ClerksOffice/House/Deadlines |archive-date= 2025-02-17 |url=https://malegislature.gov/ClerksOffice/House/Deadlines |title= The 194th General Court — 2025 —First Annual Session |author= Office of the Clerk of the House |work=malegislature.gov }}</ref>
+| term_end              = {{End date|2027|01|}}
+| before                = [[2023–2024 Massachusetts legislature|193rd]]
+| after                 = 195th
+| chamber1              = [[Massachusetts Senate]]
+| membership1           = 40
+| chamber1_leader1_type = [[President of the Massachusetts Senate|Senate President]]
+| chamber1_leader1      = [[Karen Spilka]] (D)<ref name=leaders>{{citation |url=https://malegislature.gov/Legislators/Leadership |title=Leadership |work=malegislature.gov |access-date=2025-02-16 }}</ref>
+| chamber1_leader2_type = Senate Minority Leader
+| chamber1_leader2      = [[Bruce Tarr]] (R)<ref name=leaders />
+| control1              = 
+| chamber2              = [[Massachusetts House of Representatives]]
+| membership2           = 160
+| chamber2_leader1_type = [[List of Speakers of the Massachusetts House of Representatives|House Speaker]]
+| chamber2_leader1      = [[Ronald Mariano|Ron Mariano]] (D)<ref name=leaders />
+| chamber2_leader2_type = House Minority Leader
+| chamber2_leader2      = [[Bradley Jones Jr.|Brad Jones]] (R)<ref name=leaders />
+| control2              = 
+}}
+
+The '''194th Massachusetts General Court''' is the current meeting of the [[Massachusetts General Court|legislative branch]] of the [[Government of Massachusetts|state government of Massachusetts]] in the United States. The legislature consists of elected members of the [[Massachusetts Senate|Senate]] and [[Massachusetts House of Representatives|House of Representatives]].<ref>{{cite web |archive-url= https://web.archive.org/web/20250216175622/https://malegislature.gov/ |url= https://malegislature.gov/ |title= Malegislature.gov |archive-date= 2025-02-16 }}</ref> It convened in [[Boston]] at the [[Massachusetts State House|State House]] on January 1, 2025 and is expected to continue through the end of December 2026, during the third and fourth years of the [[Governor of Massachusetts|governorship]] of [[Maura Healey]]. Senate and House districts are [[Redistricting|drawn]] based on the [[2020 United States census|2020 census]].
+
+== Major events ==
+
+* January 1, 2025: General Court convened. [[Ron Mariano]] (D) was elected Speaker of the House and [[Karen Spilka]] was elected [[President of the Massachusetts Senate]]. Members-elect of the [[Massachusetts Senate]] and the [[Massachusetts House of Representatives]] were sworn in, except for [[Jerry Parisella]], who declined to be seated after he was nominated and confirmed as an associate justice of the District Court.<ref>{{Cite web |title=Governor Healey Nominates State Representative Jerald Parisella to District Court |url=https://www.mass.gov/news/governor-healey-nominates-state-representative-jerald-parisella-to-district-court |access-date=August 5, 2025 |website=Commonwealth of Massachusetts}}</ref><ref>{{Cite web |last=Leighton |first=Paul |date=2024-12-19 |title=Parisella confirmed as District Court judge |url=https://www.cnhinews.com/massachusetts/article_e97dd68e-cf66-5325-8d9d-6e64bb527d57.html |access-date=2025-08-05 |website=CNHI News |language=en}}</ref>
+
+== Leadership ==
+
+=== Senate ===
+{| class="wikitable"
+!Position<ref name=":0">{{Cite web |title=Leadership |url=https://malegislature.gov/Legislators/Leadership |access-date=2025-08-05 |website=malegislature.gov}}</ref>
+!Leader
+!District
+!Party
+|-
+![[President of the Massachusetts Senate|President of the Senate]]
+|[[Karen E. Spilka]]
+|[[Massachusetts Senate's 2nd Middlesex and Norfolk district|Middlesex and Norfolk]]
+| rowspan="8" {{party shading/Democratic}}|[[Democratic Party (United States)|Democratic]]
+|-
+![[Majority Leader]]
+|[[Cynthia Stone Creem]]
+|[[Massachusetts Senate's 1st Middlesex and Norfolk district|Norfolk and Middlesex]]
+|-
+![[President pro tempore|President Pro Tempore]]
+|[[William N. Brownsberger]]
+|[[Massachusetts Senate's 2nd Suffolk and Middlesex district|Suffolk and Middlesex]]
+|-
+! rowspan="3" |Assistant [[Majority Leader]]
+|[[Joan Lovely]]
+|[[Massachusetts Senate's 2nd Essex district|Second Essex]]
+|-
+|[[Michael J. Barrett]]
+|[[Massachusetts Senate's 3rd Middlesex district|Third Middlesex]]
+|-
+|[[Sal N. DiDomenico]]
+|[[Massachusetts Senate's Middlesex and Suffolk district|Middlesex and Suffolk]]
+|-
+!Senate [[Majority Whip]]
+|[[Michael F. Rush]]
+|[[Massachusetts Senate's Norfolk and Suffolk district|Norfolk and Suffolk]]
+|-
+!Assistant [[Majority Whip]]
+|[[Julian Cyr]]
+|[[Massachusetts Senate's Cape and Islands district|Cape and Islands]]
+|-
+![[Minority Leader]]
+|[[Bruce Tarr|Bruce E. Tarr]]
+|[[Massachusetts Senate's 1st Essex and Middlesex district|First Essex and Middlesex]]
+| rowspan="5" {{party shading/Republican}}|[[Republican Party (United States)|Republican]]
+|-
+! rowspan="4" |Assistant Minority Leader
+|[[Patrick O'Connor (Massachusetts politician)|Patrick M. O'Connor]]
+|[[Massachusetts Senate's Plymouth and Norfolk district|First Plymouth and Norfolk]]
+|-
+|[[Ryan Fattman|Ryan C. Fattman]]
+|[[Massachusetts Senate's Worcester and Norfolk district|Worcester and Norfolk]]
+|-
+|[[Peter Durant]]
+|[[Worcester and Hampshire district|Worcester and Hampshire]]
+|-
+|[[Kelly Dooner]]
+|Third Bristol and Plymouth
+|}
+
+=== House ===
+{| class="wikitable"
+!Position<ref name=":0" />
+!Representative
+!Municipality
+!Party
+|-
+|[[List of speakers of the Massachusetts House of Representatives|'''Speaker of the House''']]
+|[[Ron Mariano]]
+|[[Quincy, Massachusetts|Quincy]]
+| rowspan="10" {{party shading/Democratic}} |[[Massachusetts Democratic Party|Democratic]]
+|-
+|'''[[Majority Leader]]'''
+|[[Michael Moran (Massachusetts politician)|Michael J. Moran]]
+|[[Brighton, Boston|Brighton]]
+|-
+|'''Speaker Pro Tempore'''
+|[[Kate Hogan]]
+|[[Stow, Massachusetts|Stow]]
+|-
+|'''Assistant Majority Leader'''
+|[[Alice Peisch]]
+|[[Wellesley, Massachusetts|Wellesley]]
+|-
+| rowspan="2" |'''Second Assistant Majority Leader'''
+|[[Frank A. Moran]]
+|[[Lawrence, Massachusetts|Lawrence]]
+|-
+|[[Paul Donato]]
+|[[Medford, Massachusetts|Medford]]
+|-
+|'''First Division Chair'''
+|[[Danielle Gregoire]]
+|[[Marlborough, Massachusetts|Marlborough]]
+|-
+|'''Second Division Chair'''
+|[[Jeffrey Roy]]
+|[[Franklin, Massachusetts|Franklin]]
+|-
+|'''Third Division Chair'''
+|[[Carlos González (American politician)|Carlos González]]
+|[[Springfield, Massachusetts|Springfield]]
+|-
+|'''Fourth Division Chair'''
+|[[Jim O'Day]]
+|[[West Boylston, Massachusetts|West Boylston]]
+|-
+|'''[[Minority Leader]]'''
+|[[Bradley Jones Jr.|Bradley H. Jones, Jr.]]
+|[[North Reading, Massachusetts|North Reading]]
+| rowspan="5" {{party shading/Republican}} |[[Massachusetts Republican Party|Republican]]
+|-
+|'''First Assistant Minority Leader'''
+|[[Kimberly N. Ferguson]]
+|[[Holden, Massachusetts|Holden]]
+|-
+|'''Second Assistant Minority Leader'''
+|[[Paul K. Frost]]
+|[[Auburn, Massachusetts|Auburn]]
+|-
+| rowspan="2" |'''Third Assistant Minority Leader'''
+|[[David Muradian]]
+|[[Grafton, Massachusetts|Grafton]]
+|-
+|[[David Vieira (politician)|David Vieira]]
+|[[East Falmouth, Massachusetts|East Falmouth]]
+|}
+
+== Current members ==
+=== Senators ===
+{|class= "sortable wikitable"
+!District
+!No.
+!Name<ref>{{cite web |url=https://malegislature.gov/Legislators/Members/Senate |title=Senate Members |author=General Court of the Commonwealth of Massachusetts |access-date=2026-04-14}}</ref>
+!Start
+!Party
+|-
+|colspan=2 |[[Massachusetts Senate's Berkshire, Hampden, Franklin and Hampshire district|Berkshire, Hampden, Franklin and Hampshire]]
+|{{sortname|Paul|Mark}}
+|{{dts|January 4, 2023}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Bristol and Norfolk district|Bristol and Norfolk]]
+|{{sortname|Paul|Feeney}}
+|{{dts|November 1, 2017}}
+|{{party shading/Democratic}} |Democratic
+|-
+|rowspan=3 |Bristol and Plymouth
+|[[Massachusetts Senate's 1st Bristol and Plymouth district|1]]
+|{{sortname|Michael|Rodrigues|dab=politician}}
+|{{dts|January 5, 2011}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 2nd Bristol and Plymouth district|2]]
+|{{sortname|Mark|Montigny}}
+|{{dts|January 6, 1993}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 3rd Bristol and Plymouth district|3]]
+|{{sortname|Kelly|Dooner}}
+|{{dts|January 1, 2025}}
+|{{party shading/Republican}} |Republican
+|-
+|colspan=2 |[[Massachusetts Senate's Cape and Islands district|Cape and Islands]]
+|{{sortname|Julian|Cyr}}
+|{{dts|January 4, 2017}}
+|{{party shading/Democratic}} |Democratic
+|-
+|rowspan=3 |Essex
+|[[Massachusetts Senate's 1st Essex district|1]]
+|{{sortname|Pavel|Payano}}
+|{{dts|January 4, 2023}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 2nd Essex district|2]]
+|{{sortname|Joan|Lovely}}
+|{{dts|January 2, 2013}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 3rd Essex district|3]]
+|{{sortname|Brendan|Crighton}}
+|{{dts|March 7, 2018}}
+|{{party shading/Democratic}} |Democratic
+|-
+|rowspan=2 |Essex and Middlesex
+|[[Massachusetts Senate's 1st Essex and Middlesex district|1]]
+|{{sortname|Bruce|Tarr}}
+|{{dts|January 3, 1995}}
+|{{party shading/Republican}} |Republican
+|-
+|[[Massachusetts Senate's 2nd Essex and Middlesex district|2]]
+|{{sortname|Barry|Finegold}}
+|{{dts|January 2, 2019}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Hampden and Hampshire district|Hampden and Hampshire]]
+|{{sortname|John|Velis}}
+|{{dts|May 28, 2020}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Hampshire district|Hampshire]]
+|{{sortname|Adam|Gomez}}
+|{{dts|January 6, 2021}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Hampshire, Franklin and Worcester district|Hampshire, Franklin and Worcester]]
+|{{sortname|Jo|Comerford}}
+|{{dts|January 2, 2019}}
+|{{party shading/Democratic}} |Democratic
+|-
+|rowspan=5 |Middlesex
+|[[Massachusetts Senate's 1st Middlesex district|1]]
+|{{sortname|Vanna|Howard}}
+|{{dts|March 18, 2026}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 2nd Middlesex district|2]]
+|{{sortname|Patricia|Jehlen}}
+|{{dts|October 12, 2005}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 3rd Middlesex district|3]]
+|{{sortname|Michael|Barrett|Michael J. Barrett}}
+|{{dts|January 2, 2013}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 4th Middlesex district|4]]
+|{{sortname|Cindy|Friedman}}
+|{{dts|July 27, 2017}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 5th Middlesex district|5]]
+|{{sortname|Jason|Lewis|dab=Massachusetts politician}}
+|{{dts|April 16, 2014}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Middlesex and Norfolk district|Middlesex and Norfolk]]
+|{{sortname|Karen|Spilka}}
+|{{dts|January 5, 2005}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Middlesex and Suffolk district|Middlesex and Suffolk]]
+|{{sortname|Sal|DiDomenico}}
+|{{dts|May 20, 2010}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Middlesex and Worcester district|Middlesex and Worcester]]
+|{{sortname|James|Eldridge}}
+|{{dts|January 7, 2009}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Norfolk and Middlesex district|Norfolk and Middlesex]]
+|{{sortname|Cynthia|Creem}}
+|{{dts|January 6, 1999}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Norfolk and Plymouth district|Norfolk and Plymouth]]
+|{{sortname|John|Keenan|John F. Keenan (politician)}}
+|{{dts|January 5, 2011}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Norfolk, Plymouth and Bristol district|Norfolk, Plymouth and Bristol]]
+|{{sortname|William|Driscoll}}
+|{{dts|January 1, 2025}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Norfolk and Suffolk district|Norfolk and Suffolk]]
+|{{sortname|Mike|Rush}}
+|{{dts|January 5, 2011}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Norfolk, Worcester and Middlesex district|Norfolk, Worcester and Middlesex]]
+|{{sortname|Rebecca|Rausch}}
+|{{dts|January 2, 2019}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Plymouth and Barnstable district|Plymouth and Barnstable]]
+|{{sortname|Dylan|Fernandes}}
+|{{dts|January 1, 2025}}
+|{{party shading/Democratic}} |Democratic
+|-
+|rowspan=2 |Plymouth and Norfolk
+|[[Massachusetts Senate's 1st Plymouth and Norfolk district|1]]
+|{{sortname|Patrick|O'Connor|dab=Massachusetts politician}}
+|{{dts|May 18, 2016}}
+|{{party shading/Republican}} |Republican
+|-
+|[[Massachusetts Senate's 2nd Plymouth and Norfolk district|2]]
+|{{sortname|Michael|Brady|dab=politician}}
+|{{dts|November 3, 2015}}
+|{{party shading/Democratic}} |Democratic
+|-
+|rowspan=3 |Suffolk
+|[[Massachusetts Senate's 1st Suffolk district|1]]
+|{{sortname|Nick|Collins|dab=politician}}
+|{{dts|May 9, 2018}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 2nd Suffolk district|2]]
+|{{sortname|Liz|Miranda}}
+|{{dts|January 5, 2023}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 3rd Suffolk district|3]]
+|{{sortname|Lydia|Edwards}}
+|{{dts|January 20, 2022}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Suffolk and Middlesex district|Suffolk and Middlesex]]
+|{{sortname|Will|Brownsberger}}
+|{{dts|January 24, 2012}}
+|{{party shading/Democratic}} |Democratic
+|-
+|rowspan=2 |Worcester
+|[[Massachusetts Senate's 1st Worcester district|1]]
+|{{sortname|Robyn|Kennedy}}
+|{{dts|January 4, 2023}}
+|{{party shading/Democratic}} |Democratic
+|-
+|[[Massachusetts Senate's 2nd Worcester district|2]]
+|{{sortname|Michael|Moore|Michael O. Moore}}
+|{{dts|January 7, 2009}}
+|{{party shading/Democratic}} |Democratic
+|-
+|colspan=2 |[[Massachusetts Senate's Worcester and Hampden district|Worcester and Hampden]]
+|{{sortname|Ryan|Fattman}}
+|{{dts|January 7, 2015}}
+|{{party shading/Republican}} |Republican
+|-
+|colspan=2 |[[Massachusetts Senate's Worcester and Hampshire district|Worcester and Hampshire]]
+|{{sortname|Peter|Durant}}
+|{{dts|November 29, 2023}}
+|{{party shading/Republican}} |Republican
+|-
+|colspan=2 |[[Massachusetts Senate's Worcester and Middlesex district|Worcester and Middlesex]]
+|{{sortname|John|Cronin|dab=Massachusetts politician}}
+|{{dts|January 6, 2021}}
+|{{party shading/Democratic}} |Democratic
+|}
+
+=== Representatives ===
+{| class= "sortable wikitable"
+! District !! No. !! Representative<ref>{{cite web|url=https://malegislature.gov/Legislators/Members/House|title=House Members|author=General Court of the Commonwealth of Massachusetts|access-date=2026-04-14}}</ref> !! Party
+|-
+|rowspan="5" | Barnstable
+| [[Massachusetts House of Representatives' 1st Barnstable district|1]]
+| [[Chris Flanagan (politician)|Christopher Flanagan]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Barnstable district|2]]
+| [[Kip Diggs]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Barnstable district|3]]
+| [[David Vieira (politician)|David Vieira]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 4th Barnstable district|4]]
+| [[Hadley Luddy]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 5th Barnstable district|5]]
+| [[Steven Xiarhos]]
+| {{party shading/Republican}} | Republican
+|-
+|colspan="2" | [[Massachusetts House of Representatives' Barnstable, Dukes and Nantucket district|Barnstable, Dukes and Nantucket]]
+| [[Thomas Moakley]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="3" | Berkshire
+| [[Massachusetts House of Representatives' 1st Berkshire district|1]]
+| [[John Barrett (Massachusetts politician)|John Barrett]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Berkshire district|2]]
+| [[Tricia Farley-Bouvier]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Berkshire district|3]]
+| [[Leigh Davis (politician)|Leigh Davis]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="14" | Bristol
+| [[Massachusetts House of Representatives' 1st Bristol district|1]]
+| [[Michael Chaisson]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 2nd Bristol district|2]]
+| [[Jim Hawkins (politician)|James Hawkins]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Bristol district|3]]
+| [[Lisa Field]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 4th Bristol district|4]]
+| [[Steven Howitt]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 5th Bristol district|5]]
+| [[Justin Thurber]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 6th Bristol district|6]]
+| [[Carole Fiola]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 7th Bristol district|7]]
+| [[Alan Silvia]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 8th Bristol district|8]]
+| [[Steven Ouellette]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 9th Bristol district|9]]
+| [[Christopher Markey]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 10th Bristol district|10]]
+| [[Mark Sylvia]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Bristol district|11]]
+| [[Christopher Hendricks]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 12th Bristol district|12]]
+| [[Norman Orrall]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 13th Bristol district|13]]
+| [[Antonio Cabral]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 14th Bristol district|14]]
+| [[Adam Scanlon]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="18" | Essex
+| [[Massachusetts House of Representatives' 1st Essex district|1]]
+| [[Dawne Shand]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Essex district|2]]
+| [[Kristin Kassner]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Essex district|3]]
+| [[Andy Vargas|Andres Vargas]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 4th Essex district|4]]
+| [[Estela Reyes]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 5th Essex district|5]]
+| [[Andrew Tarr]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 6th Essex district|6]]
+| [[Hannah Bowen]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 7th Essex district|7]]
+| [[Manny Cruz]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 8th Essex district|8]]
+| [[Jenny Armini|Jennifer Balinsky Armini]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 9th Essex district|9]]
+| [[Donald Wong]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 10th Essex district|10]]
+| [[Daniel Cahill]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Essex district|11]]
+| [[Sean Reid (politician)|Sean Reid]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 12th Essex district|12]]
+| [[Thomas Walsh (Massachusetts politician)|Thomas Walsh]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 13th Essex district|13]]
+| [[Sally Kerans]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 14th Essex district|14]]
+| [[Adrianne Ramos]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 15th Essex district|15]]
+| [[Ryan Hamilton (Massachusetts politician)|Ryan Hamilton]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 16th Essex district|16]]
+| [[Francisco Paulino]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 17th Essex district|17]]
+| [[Frank A. Moran|Frank Moran]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 18th Essex district|18]]
+| [[Tram Nguyen]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="2" | Franklin
+| [[Massachusetts House of Representatives' 1st Franklin district|1]]
+| colspan="2" | ''Vacant''
+|-
+| [[Massachusetts House of Representatives' 2nd Franklin district|2]]
+| [[Susannah Whipps]]
+| Unenrolled
+|-
+|rowspan="12" | Hampden
+| [[Massachusetts House of Representatives' 1st Hampden district|1]]
+| [[Todd Smola]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 2nd Hampden district|2]]
+| [[Brian Ashe]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Hampden district|3]]
+| [[Nicholas Boldyga]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 4th Hampden district|4]]
+| [[Kelly Pease]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 5th Hampden district|5]]
+| [[Patricia Duffy]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 6th Hampden district|6]]
+| [[Michael Finn]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 7th Hampden district|7]]
+| [[Aaron Saunders]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 8th Hampden district|8]]
+| [[Shirley Arriaga]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 9th Hampden district|9]]
+| [[Orlando Ramos]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 10th Hampden district|10]]
+| [[Carlos González (American politician)|Carlos González]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Hampden district|11]]
+| [[Bud Williams]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 12th Hampden district|12]]
+| [[Angelo Puppolo]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="3" | Hampshire
+| [[Massachusetts House of Representatives' 1st Hampshire district|1]]
+| [[Lindsay Sabadosa]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Hampshire district|2]]
+| [[Homar Gomez]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Hampshire district|3]]
+| [[Mindy Domb]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="37" | Middlesex
+| [[Massachusetts House of Representatives' 1st Middlesex district|1]]
+| [[Margaret Scarsdale]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Middlesex district|2]]
+| [[James Arciero]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Middlesex district|3]]
+| [[Kate Hogan]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 4th Middlesex district|4]]
+| [[Danielle Gregoire]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 5th Middlesex district|5]]
+| [[David Linsky]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 6th Middlesex district|6]]
+| [[Priscila Sousa]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 7th Middlesex district|7]]
+| [[Jack Patrick Lewis|Jack Lewis]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 8th Middlesex district|8]]
+| [[James Arena-DeRosa]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 9th Middlesex district|9]]
+| [[Thomas M. Stanley|Thomas Stanley]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 10th Middlesex district|10]]
+| [[John J. Lawn|John Lawn]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Middlesex district|11]]
+| [[Amy Mah Sangiolo|Amy Sangiolo]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 12th Middlesex district|12]]
+| [[Greg Schwartz]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 13th Middlesex district|13]]
+| [[Carmine Gentile]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 14th Middlesex district|14]]
+| [[Simon Cataldo]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 15th Middlesex district|15]]
+| [[Michelle Ciccolo]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 16th Middlesex district|16]]
+| [[Rodney Elliott]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 17th Middlesex district|17]]
+| colspan="2" | ''Vacant''
+|-
+| [[Massachusetts House of Representatives' 18th Middlesex district|18]]
+| [[Tara Hong]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 19th Middlesex district|19]]
+| [[Dave Robertson (Massachusetts politician)|David Robertson]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 20th Middlesex district|20]]
+| [[Bradley Jones Jr.|Bradley Jones]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 21st Middlesex district|21]]
+| [[Ken Gordon (Massachusetts politician)|Kenneth Gordon]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 22nd Middlesex district|22]]
+| [[Marc Lombardo]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 23rd Middlesex district|23]]
+| [[Sean Garballey]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 24th Middlesex district|24]]
+| [[Dave Rogers (Massachusetts politician)|David Rogers]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 25th Middlesex district|25]]
+| [[Marjorie Decker]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 26th Middlesex district|26]]
+| [[Mike Connolly (Massachusetts politician)|Mike Connolly]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 27th Middlesex district|27]]
+| [[Erika Uyterhoeven]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 28th Middlesex district|28]]
+| [[Joe McGonagle|Joseph McGonagle]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 29th Middlesex district|29]]
+| [[Steven Owens]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 30th Middlesex district|30]]
+| [[Richard Haggerty]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 31st Middlesex district|31]]
+| [[Michael S. Day|Michael Day]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 32nd Middlesex district|32]]
+| [[Kate Lipper-Garabedian]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 33rd Middlesex district|33]]
+| [[Steven Ultrino]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 34th Middlesex district|34]]
+| [[Christine Barber]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 35th Middlesex district|35]]
+| [[Paul Donato]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 36th Middlesex district|36]]
+| [[Colleen Garry]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 37th Middlesex district|37]]
+| [[Danillo Sena]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="15" | Norfolk
+| [[Massachusetts House of Representatives' 1st Norfolk district|1]]
+| [[Bruce Ayers]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Norfolk district|2]]
+| [[Tackey Chan]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Norfolk district|3]]
+| [[Ronald Mariano]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 4th Norfolk district|4]]
+| [[James M. Murphy|James Murphy]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 5th Norfolk district|5]]
+| [[Mark Cusack]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 6th Norfolk district|6]]
+| [[William C. Galvin|William Galvin]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 7th Norfolk district|7]]
+| [[Richard Wells (politician)|Richard Wells]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 8th Norfolk district|8]]
+| [[Ted Philips|Edward Philips]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 9th Norfolk district|9]]
+| [[Marcus Vaughn]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 10th Norfolk district|10]]
+| [[Jeffrey Roy]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Norfolk district|11]]
+| [[Paul McMurtry]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 12th Norfolk district|12]]
+| [[John H. Rogers|John Rogers]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 13th Norfolk district|13]]
+| [[Joshua Tarsky]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 14th Norfolk district|14]]
+| [[Alice Peisch]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 15th Norfolk district|15]]
+| [[Tommy Vitolo]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="12" | Plymouth
+| [[Massachusetts House of Representatives' 1st Plymouth district|1]]
+| [[Michelle Badger]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Plymouth district|2]]
+| [[John Gaskey]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 3rd Plymouth district|3]]
+| [[Joan Meschino]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 4th Plymouth district|4]]
+| [[Patrick J. Kearney|Patrick Kearney]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 5th Plymouth district|5]]
+| [[David DeCoste]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 6th Plymouth district|6]]
+| [[Kenneth Sweezey]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 7th Plymouth district|7]]
+| [[Alyson Sullivan-Almeida]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 8th Plymouth district|8]]
+| [[Dennis Gallagher (Massachusetts politician)|Dennis Gallagher]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 9th Plymouth district|9]]
+| [[Bridget Plouffe]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 10th Plymouth district|10]]
+| [[Michelle DuBois]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Plymouth district|11]]
+| [[Rita Mendes]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 12th Plymouth district|12]]
+| [[Kathleen LaNatra]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="19" | Suffolk
+| [[Massachusetts House of Representatives' 1st Suffolk district|1]]
+| [[Adrian Madaro]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 2nd Suffolk district|2]]
+| [[Daniel Joseph Ryan|Daniel Ryan]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Suffolk district|3]]
+| [[Aaron Michlewitz]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 4th Suffolk district|4]]
+| [[David Biele]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 5th Suffolk district|5]]
+| [[Christopher Worrell (politician)|Christopher Worrell]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 6th Suffolk district|6]]
+| [[Russell Holmes]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 7th Suffolk district|7]]
+| [[Chynah Tyler]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 8th Suffolk district|8]]
+| [[Jay Livingstone]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 9th Suffolk district|9]]
+| [[John F. Moran|John Moran]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 10th Suffolk district|10]]
+| [[Bill MacGregor (politician)|William MacGregor]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Suffolk district|11]]
+| [[Judith Garcia]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 12th Suffolk district|12]]
+| [[Brandy Fluker-Reid]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 13th Suffolk district|13]]
+| [[Daniel J. Hunt|Daniel Hunt]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 14th Suffolk district|14]]
+| [[Rob Consalvo]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 15th Suffolk district|15]]
+| [[Samantha Montaño]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 16th Suffolk district|16]]
+| [[Jessica Giannino]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 17th Suffolk district|17]]
+| [[Kevin Honan]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 18th Suffolk district|18]]
+| [[Michael Moran (Massachusetts politician)|Michael Moran]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 19th Suffolk district|19]]
+| [[Jeffrey Turco]]
+| {{party shading/Democratic}} | Democratic
+|-
+|rowspan="19" | Worcester
+| [[Massachusetts House of Representatives' 1st Worcester district|1]]
+| [[Kimberly Ferguson]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 2nd Worcester district|2]]
+| [[Jonathan Zlotnik]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 3rd Worcester district|3]]
+| [[Michael Kushmerek]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 4th Worcester district|4]]
+| [[Natalie Higgins]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 5th Worcester district|5]]
+| [[Donald Berthiaume]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 6th Worcester district|6]]
+| [[John Marsi]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 7th Worcester district|7]]
+| [[Paul Frost]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 8th Worcester district|8]]
+| [[Michael Soter]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 9th Worcester district|9]]
+| [[David Muradian]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 10th Worcester district|10]]
+| [[Brian Murray (politician)|Brian Murray]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 11th Worcester district|11]]
+| [[Hannah Kane]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 12th Worcester district|12]]
+| [[Meghan Kilcoyne]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 13th Worcester district|13]]
+| [[John J. Mahoney|John Mahoney]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 14th Worcester district|14]]
+| [[James O'Day]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 15th Worcester district|15]]
+| [[Mary Keefe]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 16th Worcester district|16]]
+| [[Dan Donahue|Daniel Donahue]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 17th Worcester district|17]]
+| [[David LeBoeuf]]
+| {{party shading/Democratic}} | Democratic
+|-
+| [[Massachusetts House of Representatives' 18th Worcester district|18]]
+| [[Joseph D. McKenna|Joseph McKenna]]
+| {{party shading/Republican}} | Republican
+|-
+| [[Massachusetts House of Representatives' 19th Worcester district|19]]
+| [[Kate Donaghue]]
+| {{party shading/Democratic}} | Democratic
+|}
+
+==See also==
+* [[2024 Massachusetts House of Representatives election]]
+* [[2024 Massachusetts Senate election]]
+* [[2022 Massachusetts gubernatorial election]]
+* [[List of Massachusetts General Courts]]
+
+==References==
+{{reflist|2}}
+
+{{MA General Courts}}
+{{Massachusetts government}}
+
+{{DEFAULTSORT:2025-2026 Massachusetts legislature}}
+[[Category:Political history of Massachusetts]]
+[[Category:Massachusetts legislative sessions]]
+[[Category:2025 U.S. legislative sessions|Massachusetts]]
+[[Category:2025 in Massachusetts]]
+[[Category:2026 U.S. legislative sessions|Massachusetts]]
+[[Category:2026 in Massachusetts]]
+[[Category:Long stubs with short prose]]
+
+
+{{Massachusetts-gov-stub}}

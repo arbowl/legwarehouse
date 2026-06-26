@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}{{ com.name }} &mdash; GC{{ session }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">{{ com.name }}</h1>
+<div class="page-sub meta-row">
+  {% if attrs.chamber %}
+    <span class="badge {% if attrs.chamber == 'House' %}badge-house{% elif attrs.chamber == 'Senate' %}badge-senate{% else %}badge-joint{% endif %}">{{ attrs.chamber }}</span>
+  {% endif %}
+  {% if attrs.committee_code %}<span style="color:var(--muted)">Code {{ attrs.committee_code }}</span>{% endif %}
+</div>
+
+{% if members %}
+<div class="card card-flush">
+  <div class="card-header">
+    <div class="card-title">Members ({{ members | length }})</div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for m in members %}
+      <tr>
+        <td><a href="/legislators/{{ m.id }}?session={{ session }}">{{ m.name }}</a></td>
+        <td style="color:var(--muted)">{{ m.role }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+
+{% if bills %}
+<div class="card card-flush">
+  <div class="card-header">
+    <div class="card-title">Bills ({{ bills | length }})</div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Bill</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for b in bills %}
+      <tr>
+        <td style="white-space:nowrap">
+          <a href="/bills/{{ b.id }}?session={{ session }}">{{ b.code }}</a>
+        </td>
+        <td style="color:var(--muted)">{{ b.title }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+{% endblock %}

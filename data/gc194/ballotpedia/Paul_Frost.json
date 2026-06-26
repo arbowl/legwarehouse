@@ -1,0 +1,29 @@
+{
+  "slug": "Paul_Frost",
+  "ballotpedia_url": "https://ballotpedia.org/Paul_Frost",
+  "name": "Paul Frost",
+  "party": "Republican",
+  "district_label": "Massachusetts House of Representatives 7th Worcester District",
+  "date_assumed_office": "1997",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "University of Massachusetts Amherst"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/PKF1",
+    "Campaign Facebook": "https://www.facebook.com/votepaulfrost",
+    "Personal Facebook": "https://www.facebook.com/representative.frost",
+    "Personal X": "https://x.com/reppaulfrost",
+    "Personal LinkedIn": "https://www.linkedin.com/in/paul-frost-74784aa/"
+  },
+  "tenure": "1997 - Present",
+  "term_ends": "2027",
+  "years_in_position": "29",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Paul-Frost.jpg",
+  "fetched_at": "2026-06-05T15:37:11.916899+00:00"
+}

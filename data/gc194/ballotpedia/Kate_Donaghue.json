@@ -1,0 +1,36 @@
+{
+  "slug": "Kate_Donaghue",
+  "ballotpedia_url": "https://ballotpedia.org/Kate_Donaghue",
+  "name": "Kate Donaghue",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 19th Worcester District",
+  "date_assumed_office": "January 4, 2023",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Graduate",
+      "institution": "Northeastern University, 1983"
+    },
+    {
+      "level": "Graduate",
+      "institution": "Worcester Polytechnic Institute, 1988"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/K_D1",
+    "Campaign website": "https://www.katedonaghue.org",
+    "Campaign Facebook": "https://www.facebook.com/KateDonaghueForRep",
+    "Campaign X": "https://x.com/KateDonaghue",
+    "Campaign Instagram": "https://www.instagram.com/repkatedonaghue/",
+    "Personal Facebook": "https://www.facebook.com/KateDonaghue",
+    "Personal YouTube": "https://www.youtube.com/@KateDonaghue",
+    "Personal LinkedIn": "https://www.linkedin.com/in/kate-donaghue-022b553/"
+  },
+  "tenure": "2023 - Present",
+  "term_ends": "2027",
+  "years_in_position": "3",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Kate_Donaghue_20230521_074941.jpg",
+  "fetched_at": "2026-06-05T15:42:08.600585+00:00"
+}

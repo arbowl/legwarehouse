@@ -1,0 +1,33 @@
+{
+  "slug": "Ronald_Mariano",
+  "ballotpedia_url": "https://ballotpedia.org/Ronald_Mariano",
+  "name": "Ronald Mariano",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 3rd Norfolk District",
+  "date_assumed_office": "1992",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "Northeastern University"
+    },
+    {
+      "level": "Graduate",
+      "institution": "University of Massachusetts, Boston"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/R_M1",
+    "Official Facebook": "https://www.facebook.com/SpeakerRonMariano",
+    "Official X": "https://x.com/RonMariano",
+    "Personal Facebook": "https://www.facebook.com/ron.mariano.92",
+    "Personal LinkedIn": "https://www.linkedin.com/in/ron-mariano-0632b811/"
+  },
+  "tenure": "1992 - Present",
+  "term_ends": "2027",
+  "years_in_position": "34",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/RonaldMariano.jpg",
+  "fetched_at": "2026-06-05T15:34:36.219662+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "Paul_McMurtry",
+  "ballotpedia_url": "https://ballotpedia.org/Paul_McMurtry",
+  "name": "Paul McMurtry",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 11th Norfolk District",
+  "date_assumed_office": "2007",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "Northeastern University"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/P_M1",
+    "Personal Facebook": "https://www.facebook.com/paul.mcmurtry.3"
+  },
+  "tenure": "2007 - Present",
+  "term_ends": "2027",
+  "years_in_position": "19",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Paul-McMurtry.jpg",
+  "fetched_at": "2026-06-05T15:39:15.405209+00:00"
+}

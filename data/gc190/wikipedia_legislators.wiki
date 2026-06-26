@@ -1,0 +1,1070 @@
+{{Short description|190th Massachusetts General Court}}
+{{Use American English|date=February 2025}}
+{{Use mdy dates|date=January 2025}}
+
+{{Infobox legislative term
+| name                  = 190th<br>Massachusetts General Court
+| image                 = 
+| image_size            = 
+| alt                   =
+| caption               = 
+| body                  = [[Massachusetts General Court|General Court]]
+| meeting_place         = 
+| election              = [[2016 Massachusetts general election]]
+| government            = 
+| opposition            =
+
+| term_start            = {{Start date|2017|01|4}}<ref>{{citation |url=https://ballotpedia.org/Dates_of_2017_state_legislative_sessions |title= Dates of 2017 state legislative sessions |work= [[Ballotpedia.org]] |access-date=September 5, 2020 }}</ref>
+| term_end              = {{End date|2018|12|31}}<ref>{{citation |url=https://ballotpedia.org/Dates_of_2018_state_legislative_sessions |title= Dates of 2018 state legislative sessions |work= [[Ballotpedia.org]] |access-date=September 5, 2020 }}</ref>
+| before                = [[2015-2016 Massachusetts legislature|189th]]
+| after                 = [[2019-2020 Massachusetts legislature|191st]]
+| website               = 
+| chamber1              = [[Massachusetts Senate|Senate]]
+| chamber1_image        = 
+| chamber1_image_size   = 
+| chamber1_alt          = 
+| membership1           = 40<ref name=CompSenate>{{citation |title= Composition of the Massachusetts State Senate |publisher=Mass.gov |archive-date= June 6, 2020 |work=Resources on Massachusetts Political Figures in the State Library |url= https://www.mass.gov/service-details/resources-on-massachusetts-political-figures-in-the-state-library |archive-url=https://web.archive.org/web/20200606063917/https://www.mass.gov/doc/composition-of-the-massachusetts-state-senate-0/download }}</ref>
+| control1              = [[Massachusetts Democratic Party|Democrat]]<ref name=CompSenate>{{citation |title= Composition of the Massachusetts State Senate |publisher=Mass.gov |archive-date= June 6, 2020 |work=Resources on Massachusetts Political Figures in the State Library |url= https://www.mass.gov/service-details/resources-on-massachusetts-political-figures-in-the-state-library |archive-url=https://web.archive.org/web/20200606063917/https://www.mass.gov/doc/composition-of-the-massachusetts-state-senate-0/download }}</ref>
+| chamber1_leader1_type = [[President of the Massachusetts Senate|President]]
+| chamber1_leader1      = [[Harriette L. Chandler]]
+| chamber1_leader2_type = 
+| chamber1_leader2      = 
+| chamber1_leader3_type = 
+| chamber1_leader3      = 
+| chamber1_leader4_type = 
+| chamber1_leader4      = 
+| chamber2              = [[Massachusetts House of Representatives|House]]
+| chamber2_image        = 
+| chamber2_image_size   = 
+| chamber2_alt          = 
+| membership2           = 160 
+| control2              = [[Massachusetts Democratic Party|Democrat]]<ref name=CompHouse>{{citation |title=Composition of the State of Massachusetts House of Representatives |publisher=Mass.gov |archive-date= June 6, 2020 |work=Resources on Massachusetts Political Figures in the State Library |url= https://www.mass.gov/service-details/resources-on-massachusetts-political-figures-in-the-state-library |archive-url= https://web.archive.org/web/20200606064043/https://www.mass.gov/doc/composition-of-the-massachusetts-state-house-of-representatives-0/download }}</ref>
+| chamber2_leader1_type = [[List of Speakers of the Massachusetts House of Representatives|Speaker]]
+| chamber2_leader1      = [[Robert DeLeo (politician)|Robert DeLeo]]
+| chamber2_leader2_type = 
+| chamber2_leader2      = 
+| chamber2_leader3_type = 
+| chamber2_leader3      = 
+| chamber2_leader4_type = 
+| chamber2_leader4      = 
+| session1_start        = 
+| session1_end          = 
+}}
+{{multiple image
+ | align = right
+ | total_width = 308
+
+ | image1 = Harriette L. Chandler.jpg
+ | alt1 = Harriette L. Chandler
+ | caption1 = Harriette Chandler, Senate president.
+
+ | image2 = 2003 Robert DeLeo Massachusetts House of Representatives.png
+ | alt2 = Robert DeLeo
+ | caption2 = Robert DeLeo, House speaker.
+
+ | footer = Leaders of the Massachusetts General Court, 2017-2018.
+}}
+The '''190th Massachusetts General Court''', consisting of the [[Massachusetts Senate]] and the [[Massachusetts House of Representatives]], met in 2017 and 2018 during the [[Governor of Massachusetts|governorship]] of [[Charlie Baker]]. [[Harriette L. Chandler]] served as [[President of the Massachusetts Senate|president]] of the Senate, and [[Robert DeLeo (politician)|Robert DeLeo]] served as [[List of Speakers of the Massachusetts House of Representatives|speaker]] of the House.<ref>{{citation |work=[[Boston Globe]] |title=Robert DeLeo is longest-serving House speaker in Massachusetts history |author= Matt Stout |date= February 8, 2020 |url=https://www.bostonglobe.com/2020/02/08/metro/robert-deleo-is-longest-serving-house-speaker-massachusetts-history/ }}</ref>
+
+==Senators==
+{| class='wikitable sortable' style="width:60%"
+! portrait
+! name <ref>{{cite web |archive-url= https://web.archive.org/web/20170127122643/https://malegislature.gov/Legislators/Members/Senate/ |url= https://malegislature.gov/Legislators/Members/Senate/ |title= Senate Members |work=Malegislature.gov |archive-date= January 27, 2017 }}</ref>
+! data-sort-type=date | date of birth 
+! district <ref name=SenateElection>{{cite web |access-date= April 1, 2021 |work= Sec.state.ma.us |author= Commonwealth of Massachusetts, Elections Division |url= https://electionstats.state.ma.us/elections/search/year_from:2016/year_to:2017/office_id:9/stage:General |title= 2016-2017 State Senate General Election }}</ref>
+|-
+| [[File:1991_Michael_John_Barrett_senator_Massachusetts.jpg|center|60px]]
+| [[Michael J. Barrett]]
+| June 27, 1948
+| [[Massachusetts Senate's 3rd Middlesex district|3rd Middlesex]]
+|-
+| 
+| [[Joseph Boncore]]
+| June 27, 1983
+| 
+|-
+| 
+| [[Michael Brady (politician)]]
+| 
+| 
+|-
+| [[File:William_Brownsberger_-_January_2012.jpg|center|60px]]
+| [[Will Brownsberger]]
+| March 21, 1957
+| 
+|-
+| [[File:Harriette_L._Chandler.jpg|center|60px]]
+| [[Harriette L. Chandler]]
+| December 20, 1937
+| 
+|-
+| [[File:Sonya_Chang-Diaz.jpg|center|60px]]
+| [[Sonia Chang-Díaz]]
+| March 31, 1978
+| 
+|-
+| [[File:Cynthia_S._Creem.jpg|center|60px]]
+| [[Cynthia Stone Creem]]
+| September 17, 1942
+| 
+|-
+| [[File:Julian_Cyr.jpg|center|60px]]
+| [[Julian Cyr]]
+| January 19, 1986
+| 
+|-
+| [[File:State_Senator_Vinny_deMacedo.jpg|center|60px]]
+| [[Vinny deMacedo]]
+| October 16, 1965
+| 
+|-
+| [[File:2012_Sal_DiDomenico_senator_Massachusetts.png|center|60px]]
+| [[Sal DiDomenico]]
+| June 20, 1971
+| 
+|-
+| [[File:Eileen_Donoghue.jpg|center|60px]]
+| [[Eileen Donoghue]]
+| 1954
+| 
+|-
+| [[File:Jamie_Eldridge%2C_2009.jpg|center|60px]]
+| [[Jamie Eldridge]]
+| August 11, 1973
+| 
+|-
+| [[File:Massachusetts_State_Senator_Ryan_Fattman.jpg|center|60px]]
+| [[Ryan Fattman]]
+| July 1, 1984
+| 
+|-
+| 
+| [[Paul Feeney]]
+| March 23, 1978
+| 
+|-
+| [[File:2005_Linda_Forry_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Linda Dorcena Forry]]
+| November 1, 1973
+| 
+|-
+| 
+| [[Cindy Friedman]]
+| 
+| 
+|-
+| [[File:2005_Anne_Gobi_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Anne Gobi]]
+| December 27, 1962
+| 
+|-
+| [[File:Adam_G._Hinds.png|center|60px]]
+| [[Adam G. Hinds]]
+| 
+| 
+|-
+| [[File:Donald_Humason_Jr_official_portrait.jpg|center|60px]]
+| [[Donald Humason Jr.]]
+| July 31, 1967
+| 
+|-
+| 
+| [[Kathleen O'Connor Ives]]
+| July 1, 1977
+| 
+|-
+| [[File:Patricia_Jehlen_at_Assembly_station_opening%2C_September_2014.JPG|center|60px]]
+| [[Patricia D. Jehlen]]
+| October 14, 1943
+| 
+|-
+| 
+| [[John F. Keenan (state senator)]]
+| 1964
+| 
+|-
+| [[File:BLItalien_%28cropped_to_square%29.JPG|center|60px]]
+| [[Barbara L'Italien]]
+| January 3, 1961
+| 
+|-
+| [[File:Eric_Lesser_Solo_Photograph.jpg|center|60px]]
+| [[Eric Lesser]]
+| February 27, 1985
+| 
+|-
+| 
+| [[Jason Lewis (Massachusetts politician)]]
+| April 19, 1968
+| 
+|-
+| [[File:Joan_Lovely_2013.jpg|center|60px]]
+| [[Joan Lovely]]
+| 
+| 
+|-
+| [[File:Thomas_M_McGee_2011.jpg|center|60px]]
+| [[Thomas M. McGee]]
+| December 15, 1955
+| 
+|-
+| [[File:Mark_Montigny_-_May_2012.jpg|center|60px]]
+| [[Mark Montigny]]
+| June 20, 1961
+| 
+|-
+| [[File:Senator_Michael_O._Moore.jpg|center|60px]]
+| [[Michael O. Moore]]
+| January 17, 1963
+| 
+|-
+| 
+| [[Patrick O'Connor (Massachusetts politician)]]
+| August 13, 1984
+| 
+|-
+| [[File:Marc_Pacheco_2008.jpg|center|60px]]
+| [[Marc Pacheco]]
+| October 29, 1952
+| 
+|-
+| [[File:Michael_Rodrigues_2010.jpg|center|60px]]
+| [[Michael Rodrigues (politician)]]
+| May 30, 1959
+| 
+|-
+| [[File:Senator_Stan_Rosenberg.JPG|center|60px]]
+| [[Stan Rosenberg]]
+| October 12, 1949
+| 
+|-
+| [[File:2005_Richard_Ross_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Richard J. Ross]]
+| July 6, 1954
+| 
+|-
+| [[File:2005_Michael_Rush_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Mike Rush]]
+| November 30, 1973
+| 
+|-
+| [[File:Karen_E._Spilka.jpg|center|60px]]
+| [[Karen Spilka]]
+| January 11, 1953
+| 
+|-
+| [[File:Bruce_Tarr_2010.jpg|center|60px]]
+| [[Bruce Tarr]]
+| January 2, 1964
+| 
+|-
+| [[File:2005_Walter_Timilty_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Walter Timilty]]
+| July 19, 1969
+| 
+|-
+| [[File:Dean Tran (cropped).jpg|center|60px]]
+| [[Dean Tran]]
+| 
+| 
+|-
+| [[File:James_T_Welch_2009.jpg|center|60px]]
+| [[James T. Welch]]
+| December 22, 1975
+| 
+|-
+|}
+
+==Representatives==
+{| class='wikitable sortable' style="width:60%"
+! portrait
+! name <ref>{{cite web |archive-url= https://web.archive.org/web/20170128111921/https://malegislature.gov/Legislators/Members/House |url= https://malegislature.gov/Legislators/Members/House |title= House Members |work=Malegislature.gov |archive-date= January 28, 2017 }}</ref>
+! data-sort-type=date | date of birth
+! district <ref name=HouseElection>{{cite web |access-date= April 1, 2021 |work= Sec.state.ma.us |author= Commonwealth of Massachusetts, Elections Division |url= https://electionstats.state.ma.us/elections/search/year_from:2016/year_to:2017/office_id:8/stage:General |title= 2016-2017 State Representative General Election }}</ref>
+|-
+| 
+| [[James Arciero]]
+| August 27, 1974
+| [[Massachusetts House of Representatives' 2nd Middlesex district|2nd Middlesex]]
+|-
+| 
+| [[Brian Ashe]]
+| April 23, 1963
+| 
+|-
+| [[File:2003_Cory_Atkins_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Cory Atkins]]
+| February 10, 1949
+| 
+|-
+| [[File:2005_Bruce_Ayers_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Bruce Ayers]]
+| April 17, 1962
+| 
+|-
+| [[File:2005_Ruth_Balser_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Ruth Balser]]
+| October 30, 1948
+| 
+|-
+| 
+| [[Christine Barber]]
+| 
+| 
+|-
+| 
+| [[F. Jay Barrows]]
+| April 5, 1956
+| 
+|-
+| 
+| [[Jennifer Benson]]
+| 
+| 
+|-
+| 
+| [[Donnie Berthiaume]]
+| 
+| 
+|-
+| [[File:Nicholas_Boldyga.jpg|center|60px]]
+| [[Nicholas Boldyga]]
+| 
+| 
+|-
+| [[File:PaulBrodeur.jpg|center|60px]]
+| [[Paul A. Brodeur]]
+| April 24, 1964
+| 
+|-
+| [[File:1995_Antonio_Cabral_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Antonio Cabral]]
+| January 26, 1955
+| 
+|-
+| 
+| [[Daniel Cahill]]
+| 
+| 
+|-
+| 
+| [[Thomas Calter]]
+| 
+| 
+|-
+| 
+| [[Kate Campanale]]
+| 
+| 
+|-
+| 
+| [[Linda Dean Campbell]]
+| 
+| 
+|-
+| 
+| [[Gailanne Cariddi]]
+| November 1, 1953
+| 
+|-
+| [[File:Evandro_Carvalho.jpg|center|60px]]
+| [[Evandro Carvalho]]
+| September 9, 1981
+| 
+|-
+| 
+| [[Gerard Cassidy]]
+| 
+| 
+|-
+| 
+| [[Tackey Chan]]
+| August 10, 1973
+| 
+|-
+| 
+| [[Edward F. Coppinger]]
+| 
+| 
+|-
+| 
+| [[Claire D. Cronin]]
+| 
+| 
+|-
+| 
+| [[Dan Cullinane]]
+| 
+| 
+|-
+| 
+| [[Mark Cusack]]
+| 1984
+| 
+|-
+| 
+| [[Josh S. Cutler]]
+| January 22, 1971
+| 
+|-
+| 
+| [[Angelo D'Emilia]]
+| 
+| 
+|-
+| 
+| [[Marjorie Decker]]
+| 
+| 
+|-
+| 
+| [[David DeCoste]]
+| 
+| 
+|-
+| [[File:Rdeleo.jpg|center|60px]]
+| [[Robert DeLeo (politician)]]
+| March 27, 1950
+| 
+|-
+| [[File:1995_Brian_Dempsey_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Brian Dempsey (politician)]]
+| September 30, 1966
+| 
+|-
+| [[File:Massachusetts_State_Rep._Geoff_Diehl.jpg|center|60px]]
+| [[Geoff Diehl]]
+| April 23, 1969
+| 
+|-
+| [[File:Diana_Photo.jpg|center|60px]]
+| [[Diana DiZoglio]]
+| June 5, 1983
+| 
+|-
+| 
+| [[Dan Donahue]]
+| May 1, 1987
+| 
+|-
+| [[File:Paul_J._Donato.jpg|center|60px]]
+| [[Paul Donato]]
+| October 27, 1941
+| 
+|-
+| 
+| [[Shawn Dooley]]
+| 
+| 
+|-
+| 
+| [[William Driscoll]]
+| 
+| 
+|-
+| 
+| [[Michelle DuBois]]
+| April 14, 1973
+| 
+|-
+| 
+| [[Peter Durant]]
+| 
+| 
+|-
+| 
+| [[James J. Dwyer]]
+| 
+| 
+|-
+| 
+| [[Carolyn Dykema]]
+| December 26, 1967
+| 
+|-
+| 
+| [[Lori Ehrlich]]
+| June 9, 1963
+| 
+|-
+| 
+| [[Tricia Farley-Bouvier]]
+| 
+| 
+|-
+| 
+| [[Kimberly Ferguson]]
+| 
+| 
+|-
+| 
+| [[Dylan Fernandes]]
+| 
+| 
+|-
+| 
+| [[Ann-Margaret Ferrante]]
+| June 26, 1972
+| 
+|-
+| 
+| [[Michael Finn]]
+| March 24, 1970
+| 
+|-
+| 
+| [[Carole Fiola]]
+| 
+| 
+|-
+| [[File:1995_Gloria_Fox_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Gloria Fox]]
+| March 18, 1942
+| 
+|-
+| [[File:2005_Paul_Frost_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Paul Frost]]
+| April 25, 1970
+| 
+|-
+| [[File:1995_William_C_Galvin_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[William C. Galvin]]
+| October 18, 1956
+| 
+|-
+| 
+| [[Sean Garballey]]
+| February 22, 1985
+| 
+|-
+| 
+| [[Denise Garlick]]
+| 
+| 
+|-
+| [[File:1995_Colleen_Garry_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Colleen Garry]]
+| July 21, 1962
+| 
+|-
+| 
+| [[Carmine Gentile]]
+| 
+| 
+|-
+| [[File:Susan_Gifford.jpg|center|60px]]
+| [[Susan Williams Gifford]]
+| November 3, 1959
+| 
+|-
+| [[File:State_Rep_Tom_Golden_%28512061811%29_%28cropped%29.jpg|center|60px]]
+| [[Thomas Golden Jr.]]
+| March 5, 1971
+| 
+|-
+| 
+| [[Solomon Goldstein-Rose]]
+| December 5, 1993
+| 
+|-
+| 
+| [[Carlos Gonzalez (legislator)]]
+| 
+| 
+|-
+| 
+| [[Ken Gordon (Massachusetts politician)|Ken Gordon (American politician)]]
+| November 4, 1959
+| 
+|-
+| 
+| [[Danielle Gregoire]]
+| 
+| 
+|-
+| [[File:Patricia_A._Haddad.jpg|center|60px]]
+| [[Patricia Haddad]]
+| May 7, 1950
+| 
+|-
+| 
+| [[Sheila Harrington]]
+| 1960
+| 
+|-
+| 
+| [[Jim Hawkins (politician)]]
+| October 17, 1949
+| 
+|-
+| 
+| [[Stephan Hay]]
+| 
+| 
+|-
+| 
+| [[Jon Hecht]]
+| 
+| 
+|-
+| 
+| [[Natalie Higgins]]
+| July 24, 1988
+| 
+|-
+| [[File:Bradford_Hill_in_2012.jpg|center|60px]]
+| [[Bradford Hill]]
+| January 22, 1967
+| 
+|-
+| 
+| [[Kate Hogan]]
+| January 15, 1957
+| 
+|-
+| [[File:Russell_Holmes_at_Boston_Foundation.jpg|center|60px]]
+| [[Russell Holmes]]
+| August 17, 1969
+| 
+|-
+| [[File:1995_Kevin_Honan_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Kevin Honan]]
+| June 5, 1958
+| 
+|-
+| 
+| [[Steve Howitt]]
+| 
+| 
+|-
+| 
+| [[Daniel J. Hunt]]
+| 
+| 
+|-
+| 
+| [[Randy Hunt (politician)]]
+| August 24, 1957
+| 
+|-
+| [[File:1995_Bradley_Jones_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Bradley Jones Jr.]]
+| January 9, 1965
+| 
+|-
+| [[File:1995_Louis_Kafka_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Louis Kafka]]
+| November 28, 1945
+| 
+|-
+| [[File:The_Series_-_Worcester_05_%2823129474852%29_%281%29.jpg|center|60px]]
+| [[Hannah Kane]]
+| 1971
+| 
+|-
+| [[File:1995_Jay_Kaufman_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Jay R. Kaufman]]
+| May 4, 1947
+| 
+|-
+| 
+| [[Mary Keefe]]
+| 
+| 
+|-
+| 
+| [[James Kelcourse]]
+| 
+| 
+|-
+| [[File:1995_Kay_Khan_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Kay Khan]]
+| June 22, 1941
+| 
+|-
+| [[File:1995_Robert_Koczera_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Robert Koczera]]
+| November 25, 1953
+| 
+|-
+| [[File:1995_Stephen_Kulik_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Stephen Kulik]]
+| August 3, 1950
+| 
+|-
+| [[File:Massachusetts_State_Representative_Kevin_Kuros.jpg|center|60px]]
+| [[Kevin Kuros]]
+| February 7, 1965
+| 
+|-
+| 
+| [[John J. Lawn]]
+| 
+| 
+|-
+| [[File:2014_Susannah_Whipps_Lee.jpg|center|60px]]
+| [[Susannah Whipps]]
+| 
+| 
+|-
+| 
+| [[Jack Patrick Lewis]]
+| 
+| 
+|-
+| [[File:David_Linsky_portrait.jpg|center|60px]]
+| [[David Linsky]]
+| October 16, 1957
+| 
+|-
+| [[File:Jay_Livingstone_2013.jpg|center|60px]]
+| [[Jay Livingstone]]
+| 
+| 
+|-
+| 
+| [[Marc Lombardo]]
+| 
+| 
+|-
+| [[File:Jim_Lyons_speech.jpg|center|60px]]
+| [[James J. Lyons Jr.]]
+| 
+| 
+|-
+| 
+| [[Adrian Madaro]]
+| 1988
+| 
+|-
+| 
+| [[John J. Mahoney]]
+| 
+| 
+|-
+| [[File:2003_Elizabeth_Malia_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Liz Malia]]
+| September 30, 1949
+| 
+|-
+| [[File:Ronald_Mariano.jpg|center|60px]]
+| [[Ronald Mariano]]
+| October 31, 1946
+| 
+|-
+| 
+| [[Paul Mark]]
+| 
+| 
+|-
+| 
+| [[Christopher Markey]]
+| 
+| 
+|-
+| 
+| [[Juana Matias]]
+| 
+| 
+|-
+| 
+| [[Joe McGonagle]]
+| 
+| 
+|-
+| [[File:Massachusetts_State_Representative_Joseph_McKenna.jpg|center|60px]]
+| [[Joseph D. McKenna]]
+| 
+| 
+|-
+| [[File:Paul_McMurtry.jpg|center|60px]]
+| [[Paul McMurtry]]
+| October 28, 1965
+| 
+|-
+| 
+| [[Joan Meschino]]
+| 
+| 
+|-
+| 
+| [[Aaron Michlewitz]]
+| 1978
+| 
+|-
+| [[File:Lenny_Mirra_Profile.jpg|center|60px]]
+| [[Lenny Mirra]]
+| February 23, 1964
+| 
+|-
+| [[File:Rady_Mom.jpg|center|60px]]
+| [[Rady Mom]]
+| 1970
+| 
+|-
+| 
+| [[Frank A. Moran]]
+| 
+| 
+|-
+| [[File:2005_Michael_Moran_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Michael Moran (Massachusetts politician)]]
+| February 23, 1971
+| 
+|-
+| [[File:David_Muradian.jpg|center|60px]]
+| [[David Muradian]]
+| November 21, 1982
+| 
+|-
+| 
+| [[Matt Muratore]]
+| 
+| 
+|-
+| [[File:2005_James_Murphy_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[James M. Murphy]]
+| November 15, 1969
+| 
+|-
+| 
+| [[Brian Murray (politician)]]
+| 
+| 
+|-
+| [[File:2005_David_Nangle_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[David Nangle]]
+| December 18, 1960
+| 
+|-
+| [[File:Harold_Naughton.jpg|center|60px]]
+| [[Harold Naughton Jr.]]
+| July 4, 1960
+| 
+|-
+| 
+| [[Shaunna O'Connell]]
+| March 14, 1970
+| 
+|-
+| [[File:James_ODay_Headshot.jpg|center|60px]]
+| [[Jim O'Day]]
+| May 23, 1954
+| 
+|-
+| 
+| [[Keiko Orrall]]
+| September 8, 1967
+| 
+|-
+| 
+| [[Jerry Parisella]]
+| 
+| 
+|-
+| 
+| [[Sarah Peake]]
+| October 4, 1957
+| 
+|-
+| [[File:2005_Alice_Peisch_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Alice Peisch]]
+| October 4, 1954
+| 
+|-
+| [[File:1995_Thomas_Petrolati_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Thomas Petrolati]]
+| March 16, 1957
+| 
+|-
+| [[File:PignatelliNeal.jpeg|center|60px]]
+| [[William "Smitty" Pignatelli]]
+| August 31, 1959
+| 
+|-
+| [[File:2003_Elizabeth_Poirier_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Elizabeth Poirier]]
+| October 27, 1942
+| 
+|-
+| [[File:Denise_Provost_at_Assembly_station_opening%2C_September_2014.JPG|center|60px]]
+| [[Denise Provost]]
+| March 9, 1951
+| 
+|-
+| 
+| [[Angelo Puppolo]]
+| 
+| 
+|-
+| 
+| [[Dave Rogers (Massachusetts politician)]]
+| 
+| 
+|-
+| [[File:John_Rogers_%282014%29.jpg|center|60px]]
+| [[John H. Rogers]]
+| October 22, 1964
+| 
+|-
+| [[File:JeffreyRoy.jpg|center|60px]]
+| [[Jeffrey Roy]]
+| September 8, 1961
+| 
+|-
+| [[File:1980s_Byron_Rushing_of_Boston_USA_9504750450.jpg|center|60px]]
+| [[Byron Rushing]]
+| July 29, 1942
+| 
+|-
+| [[File:Daniel_Ryan%2C_August_1%2C_2014_%2814801478474%29_%28cropped%29.jpg|center|60px]]
+| [[Daniel Joseph Ryan]]
+| 
+| 
+|-
+| [[File:Jeffrey_Sanchez.jpg|center|60px]]
+| [[Jeffrey Sanchez (politician)]]
+| July 18, 1969
+| 
+|-
+| [[File:1983_Angelo_Scaccia_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Angelo Scaccia]]
+| September 29, 1942
+| 
+|-
+| 
+| [[Paul Schmid]]
+| 
+| 
+|-
+| [[File:2005_John_Scibak_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[John Scibak]]
+| May 4, 1953
+| 
+|-
+| 
+| [[Alan Silvia]]
+| October 19, 1951
+| 
+|-
+| [[File:2005_Frank_Smizik_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Frank Smizik]]
+| September 4, 1944
+| 
+|-
+| [[File:2005_Todd_Smola_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Todd Smola]]
+| 1977
+| 
+|-
+| [[File:TedSpeliotis.jpg|center|60px]]
+| [[Theodore C. Speliotis]]
+| August 20, 1953
+| 
+|-
+| [[File:2003_Thomas_Stanley_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Thomas M. Stanley]]
+| March 23, 1964
+| 
+|-
+| [[File:1995_William_Straus_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[William M. Straus]]
+| June 26, 1956
+| 
+|-
+| [[File:1995_Benjamin_Swan_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Benjamin Swan]]
+| September 18, 1933
+| 
+|-
+| 
+| [[Jose Tosado]]
+| December 18, 1953
+| 
+|-
+| 
+| [[Paul Tucker (politician)]]
+| 
+| 
+|-
+| 
+| [[Steven Ultrino]]
+| 
+| 
+|-
+| [[File:Aaron_Vega_official_photo.jpg|center|60px]]
+| [[Aaron Vega]]
+| August 25, 1970
+| 
+|-
+| [[File:John_Velis.jpg|center|60px]]
+| [[John Velis]]
+| January 26, 1979
+| 
+|-
+| 
+| [[David Vieira (politician)]]
+| 
+| 
+|-
+| 
+| [[RoseLee Vincent]]
+| 
+| 
+|-
+| [[File:Joseph_F._Wagner.jpg|center|60px]]
+| [[Joseph Wagner (Massachusetts politician)]]
+| May 7, 1960
+| 
+|-
+| 
+| [[Chris Walsh (politician)]]
+| May 20, 1951
+| 
+|-
+| [[File:1987_Thomas_P_Walsh_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Thomas Walsh (Massachusetts politician)]]
+| July 15, 1960
+| 
+|-
+| 
+| [[Tim Whelan (politician)]]
+| 
+| 
+|-
+| 
+| [[Donald Wong]]
+| January 15, 1952
+| 
+|-
+| [[File:Jonathan_D_Zlotnik.jpg|center|60px]]
+| [[Jonathan Zlotnik]]
+| May 7, 1990
+| 
+|-
+|}
+
+==See also==
+* [[115th United States Congress]]
+* [[List of Massachusetts General Courts]]
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+* {{citation |work=malegislature.gov |url=https://malegislature.gov/Laws/SessionLaws |title=Session Laws }} (2017, 2018)
+* {{cite web |url= https://malegislature.gov/Events/List/1-1-2017/1-6-2019/ |title=Hearings & Events: 2017-2018 |work=malegislature.gov }} (includes some video)
+* Ballotpedia. [https://ballotpedia.org/2018_Massachusetts_legislative_session 2018 Massachusetts legislative session]
+
+{{MA General Courts}}
+{{MassGenCourtDistricts}}
+{{Massachusetts government}}
+
+{{DEFAULTSORT:2017-2018 Massachusetts legislature}}
+[[Category:Political history of Massachusetts]]
+[[Category:Massachusetts legislative sessions]]
+[[Category:2017 U.S. legislative sessions|massachusetts]]
+[[Category:2017 in Massachusetts]]
+[[Category:2018 U.S. legislative sessions|massachusetts]]
+[[Category:2018 in Massachusetts]]

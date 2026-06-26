@@ -1,0 +1,34 @@
+{
+  "slug": "Mary_Keefe",
+  "ballotpedia_url": "https://ballotpedia.org/Mary_Keefe",
+  "name": "Mary Keefe",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 15th Worcester District",
+  "date_assumed_office": "January 2, 2013",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "College of Wooster"
+    },
+    {
+      "level": "Law",
+      "institution": "Capital University Law School"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/MSK1",
+    "Official Facebook": "https://www.facebook.com/Mary.Keefe.Worcester",
+    "Official Instagram": "https://www.instagram.com/rep.marykeefe/",
+    "Personal Facebook": "https://www.facebook.com/mary.keefe.54",
+    "Personal X": "https://x.com/MaryKeefeMA",
+    "Personal Instagram": "https://www.instagram.com/maryskeefe/"
+  },
+  "tenure": "2013 - Present",
+  "term_ends": "2027",
+  "years_in_position": "13",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Mary_Keefe.jpg",
+  "fetched_at": "2026-06-05T15:41:11.197761+00:00"
+}

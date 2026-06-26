@@ -1,0 +1,34 @@
+{
+  "slug": "Michael_Kushmerek",
+  "ballotpedia_url": "https://ballotpedia.org/Michael_Kushmerek",
+  "name": "Michael Kushmerek",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 3rd Worcester District",
+  "date_assumed_office": "January 6, 2021",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "Fitchburg State University, 2008"
+    },
+    {
+      "level": "Graduate",
+      "institution": "Fitchburg State University, 2013"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/MPK1",
+    "Official Facebook": "https://www.facebook.com/StateRepMikeKushmerek",
+    "Campaign Instagram": "https://www.instagram.com/mikekushmerek/",
+    "Personal Facebook": "https://www.facebook.com/mkushmerek",
+    "Personal YouTube": "https://www.youtube.com/@michaelkushmerek7887",
+    "Personal LinkedIn": "https://www.linkedin.com/in/mkushmerek/"
+  },
+  "tenure": "2021 - Present",
+  "term_ends": "2027",
+  "years_in_position": "5",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Michael-Kushmerek.jpg",
+  "fetched_at": "2026-06-05T15:34:48.825826+00:00"
+}

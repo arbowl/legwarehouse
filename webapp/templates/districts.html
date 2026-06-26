@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Districts &mdash; GC{{ session }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Districts</h1>
+<p class="page-sub">{{ districts | length }} districts</p>
+
+<form class="search-form" method="get" action="/districts">
+  <input type="hidden" name="session" value="{{ session }}">
+  <input type="text" name="q" value="{{ q }}" placeholder="Search by name&hellip;" autofocus>
+  <button type="submit">Search</button>
+</form>
+
+<div class="card card-flush">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Chamber</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for d in districts %}
+      <tr>
+        <td><a href="/districts/{{ d.id }}?session={{ session }}">{{ d.name }}</a></td>
+        <td>
+          {% if d.chamber %}
+            <span class="badge {% if d.chamber == 'House' %}badge-house{% elif d.chamber == 'Senate' %}badge-senate{% else %}badge-joint{% endif %}">{{ d.chamber }}</span>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

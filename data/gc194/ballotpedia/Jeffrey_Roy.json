@@ -1,0 +1,44 @@
+{
+  "slug": "Jeffrey_Roy",
+  "ballotpedia_url": "https://ballotpedia.org/Jeffrey_Roy",
+  "name": "Jeffrey Roy",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 10th Norfolk District",
+  "date_assumed_office": "January 2, 2013",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "Bates College, 1983"
+    },
+    {
+      "level": "Bachelor's",
+      "institution": "Bates College"
+    },
+    {
+      "level": "Law",
+      "institution": "Boston College Law School, 1986"
+    },
+    {
+      "level": "Law",
+      "institution": "Boston College Law School"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/JNR1",
+    "Official Facebook": "https://www.facebook.com/RepJeffRoy/",
+    "Official YouTube": "https://www.youtube.com/@jeffroyforstaterep",
+    "Campaign website": "https://jeffreyroy.com",
+    "Personal website": "https://roylawgroup.wordpress.com/meet-the-lawyers/jeffrey-n-roy/",
+    "Personal Facebook": "https://www.facebook.com/jeffreyroy",
+    "Personal Instagram": "https://www.instagram.com/jeffreynroy/",
+    "Personal LinkedIn": "https://www.linkedin.com/in/jeffreyroy/"
+  },
+  "tenure": "2013 - Present",
+  "term_ends": "2027",
+  "years_in_position": "13",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/JeffreyRoy.jpg",
+  "fetched_at": "2026-06-05T15:38:41.542217+00:00"
+}

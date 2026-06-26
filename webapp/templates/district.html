@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block title %}{{ dist.name }} &mdash; GC{{ session }}{% endblock %}
+
+{% block head %}
+{% if dist.lat and dist.lon %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+{% endif %}
+{% endblock %}
+
+{% block content %}
+<h1 class="page-title">{{ dist.name }}</h1>
+<div class="page-sub meta-row">
+  {% if dist.chamber %}
+    <span class="badge {% if dist.chamber == 'House' %}badge-house{% elif dist.chamber == 'Senate' %}badge-senate{% else %}badge-joint{% endif %}">{{ dist.chamber }}</span>
+  {% endif %}
+  {% if dist.distance %}
+    <span style="color:var(--muted)">{{ "%.1f" | format(dist.distance | float) }} mi from State House</span>
+  {% endif %}
+</div>
+
+<div class="{% if dist.lat and dist.lon %}two-col{% endif %}">
+  <div>
+    {% if legislator %}
+    <div class="card">
+      <div class="card-title">Representative</div>
+      <div style="margin-bottom:6px">
+        <a href="/legislators/{{ legislator.id }}?session={{ session }}" style="font-size:16px;font-weight:600">{{ legislator.name }}</a>
+      </div>
+      {% if legislator.party == "D" %}<span class="badge badge-dem">Democrat</span>
+      {% elif legislator.party == "R" %}<span class="badge badge-rep">Republican</span>
+      {% elif legislator.party %}<span class="badge badge-ind">{{ legislator.party }}</span>
+      {% endif %}
+    </div>
+    {% else %}
+    <div class="card" style="color:var(--muted)">No representative on record for GC{{ session }}.</div>
+    {% endif %}
+  </div>
+  {% if dist.lat and dist.lon %}
+  <div id="map"></div>
+  {% endif %}
+</div>
+{% set has_acs = extras.get('total_population') or extras.get('median_household_income') %}
+{% set has_ocpf = extras.get('ocpf_district_total_receipts') %}
+{% if has_acs or has_ocpf %}
+<div class="two-grid" style="margin-top:16px">
+  {% if has_acs %}
+  <div class="card">
+    <div class="card-title">Demographics (ACS)</div>
+    <table class="facts">
+      <tbody>
+        {% if extras.get('total_population') %}
+        <tr><td>Population</td><td>{{ extras.get('total_population') | intfmt }}</td></tr>
+        {% endif %}
+        {% if extras.get('median_household_income') %}
+        <tr><td>Median Income</td><td>{{ extras.get('median_household_income') | dollars }}</td></tr>
+        {% endif %}
+        {% if extras.get('median_age') %}
+        <tr><td>Median Age</td><td>{{ "%.1f" | format(extras.get('median_age') | float) }}</td></tr>
+        {% endif %}
+        {% if extras.get('bachelors_degree_holders') %}
+        <tr><td>Bachelor's Degree</td><td>{{ extras.get('bachelors_degree_holders') | intfmt }}</td></tr>
+        {% endif %}
+        {% if extras.get('non_hispanic_white_population') %}
+        <tr><td>Non-Hispanic White</td><td>{{ extras.get('non_hispanic_white_population') | intfmt }}</td></tr>
+        {% endif %}
+        {% if extras.get('total_commuters') %}
+        <tr><td>Commuters</td><td>{{ extras.get('total_commuters') | intfmt }}</td></tr>
+        {% endif %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+  {% if has_ocpf %}
+  <div class="card">
+    <div class="card-title">Campaign Finance (GC{{ session }})</div>
+    <table class="facts">
+      <tbody>
+        <tr><td>Total Raised</td><td>{{ extras.get('ocpf_district_total_receipts') | dollars }}</td></tr>
+        <tr><td>Total Spent</td><td>{{ extras.get('ocpf_district_total_expenditures') | dollars }}</td></tr>
+        {% if extras.get('ocpf_challenger_count') %}
+        <tr><td>Challengers</td><td>{{ extras.get('ocpf_challenger_count') | intfmt }}</td></tr>
+        {% endif %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if dist.lat and dist.lon %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  const map = L.map('map').setView([{{ dist.lat | float }}, {{ dist.lon | float }}], 11);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+  }).addTo(map);
+  L.marker([{{ dist.lat | float }}, {{ dist.lon | float }}])
+    .addTo(map)
+    .bindPopup('{{ dist.name | replace("'", "\\'") }}')
+    .openPopup();
+</script>
+{% endif %}
+{% endblock %}

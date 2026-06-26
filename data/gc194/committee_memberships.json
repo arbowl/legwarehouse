@@ -1,0 +1,5768 @@
+{
+  "session": 194,
+  "fetched_at": "2026-06-04T00:21:06.211461+00:00",
+  "errors": [],
+  "memberships": [
+    {
+      "member_id": "MJB0",
+      "legislator_name": "Michael Barrett",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MJB0",
+      "legislator_name": "Michael Barrett",
+      "committee_code": "S51",
+      "committee_name": "Senate Committee on Climate Change and Global Warming",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MJB0",
+      "legislator_name": "Michael Barrett",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJB0",
+      "legislator_name": "Michael Barrett",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDB0",
+      "legislator_name": "Michael Brady",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "WNB0",
+      "legislator_name": "William Brownsberger",
+      "committee_code": "S65",
+      "committee_name": "Senate Committee on the Census",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "WNB0",
+      "legislator_name": "William Brownsberger",
+      "committee_code": "S31",
+      "committee_name": "Senate Committee on Bills in the Third Reading",
+      "role": "Member"
+    },
+    {
+      "member_id": "WNB0",
+      "legislator_name": "William Brownsberger",
+      "committee_code": "S29",
+      "committee_name": "Senate Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "WNB0",
+      "legislator_name": "William Brownsberger",
+      "committee_code": "S50",
+      "committee_name": "Senate Committee on Steering and Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "WNB0",
+      "legislator_name": "William Brownsberger",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "WNB0",
+      "legislator_name": "William Brownsberger",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "WNB0",
+      "legislator_name": "William Brownsberger",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "S31",
+      "committee_name": "Senate Committee on Bills in the Third Reading",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_C0",
+      "legislator_name": "Nick Collins",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "S50",
+      "committee_name": "Senate Committee on Steering and Policy",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "S51",
+      "committee_name": "Senate Committee on Climate Change and Global Warming",
+      "role": "Member"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "JMC0",
+      "legislator_name": "Joanne Comerford",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "CSC0",
+      "legislator_name": "Cynthia Creem",
+      "committee_code": "S51",
+      "committee_name": "Senate Committee on Climate Change and Global Warming",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "CSC0",
+      "legislator_name": "Cynthia Creem",
+      "committee_code": "S66",
+      "committee_name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "CSC0",
+      "legislator_name": "Cynthia Creem",
+      "committee_code": "S56",
+      "committee_name": "Senate Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "CSC0",
+      "legislator_name": "Cynthia Creem",
+      "committee_code": "S50",
+      "committee_name": "Senate Committee on Steering and Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "CSC0",
+      "legislator_name": "Cynthia Creem",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "CSC0",
+      "legislator_name": "Cynthia Creem",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "S66",
+      "committee_name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "S53",
+      "committee_name": "Senate Committee on Personnel and Administration",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "S56",
+      "committee_name": "Senate Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "S29",
+      "committee_name": "Senate Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "BPC0",
+      "legislator_name": "Brendan Crighton",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJC0",
+      "legislator_name": "John Cronin",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAC0",
+      "legislator_name": "Julian Cyr",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JAC0",
+      "legislator_name": "Julian Cyr",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JAC0",
+      "legislator_name": "Julian Cyr",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAC0",
+      "legislator_name": "Julian Cyr",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAC0",
+      "legislator_name": "Julian Cyr",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAC0",
+      "legislator_name": "Julian Cyr",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "SND0",
+      "legislator_name": "Sal DiDomenico",
+      "committee_code": "S31",
+      "committee_name": "Senate Committee on Bills in the Third Reading",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "SND0",
+      "legislator_name": "Sal DiDomenico",
+      "committee_code": "S56",
+      "committee_name": "Senate Committee on Ethics",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "SND0",
+      "legislator_name": "Sal DiDomenico",
+      "committee_code": "S53",
+      "committee_name": "Senate Committee on Personnel and Administration",
+      "role": "Member"
+    },
+    {
+      "member_id": "SND0",
+      "legislator_name": "Sal DiDomenico",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "SND0",
+      "legislator_name": "Sal DiDomenico",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "SND0",
+      "legislator_name": "Sal DiDomenico",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "S55",
+      "committee_name": "Senate Committee on Intergovernmental Affairs",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "S53",
+      "committee_name": "Senate Committee on Personnel and Administration",
+      "role": "Member"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "KAD0",
+      "legislator_name": "Kelly Dooner",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "S55",
+      "committee_name": "Senate Committee on Intergovernmental Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "WJD0",
+      "legislator_name": "William Driscoll",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "S66",
+      "committee_name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "S53",
+      "committee_name": "Senate Committee on Personnel and Administration",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PJD0",
+      "legislator_name": "Peter Durant",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "LME0",
+      "legislator_name": "Lydia Edwards",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "LME0",
+      "legislator_name": "Lydia Edwards",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "LME0",
+      "legislator_name": "Lydia Edwards",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "LME0",
+      "legislator_name": "Lydia Edwards",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "LME0",
+      "legislator_name": "Lydia Edwards",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "LME0",
+      "legislator_name": "Lydia Edwards",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "LME0",
+      "legislator_name": "Lydia Edwards",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBE0",
+      "legislator_name": "James Eldridge",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "S29",
+      "committee_name": "Senate Committee on Rules",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "S65",
+      "committee_name": "Senate Committee on the Census",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "RCF0",
+      "legislator_name": "Ryan Fattman",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Assistant Vice Chair"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Assistant Vice Chair"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "S53",
+      "committee_name": "Senate Committee on Personnel and Administration",
+      "role": "Member"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "PRF0",
+      "legislator_name": "Paul Feeney",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAF0",
+      "legislator_name": "Dylan Fernandes",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "DAF0",
+      "legislator_name": "Dylan Fernandes",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "DAF0",
+      "legislator_name": "Dylan Fernandes",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "DAF0",
+      "legislator_name": "Dylan Fernandes",
+      "committee_code": "S55",
+      "committee_name": "Senate Committee on Intergovernmental Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAF0",
+      "legislator_name": "Dylan Fernandes",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAF0",
+      "legislator_name": "Dylan Fernandes",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAF0",
+      "legislator_name": "Dylan Fernandes",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "BRF0",
+      "legislator_name": "Barry Finegold",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "BRF0",
+      "legislator_name": "Barry Finegold",
+      "committee_code": "S55",
+      "committee_name": "Senate Committee on Intergovernmental Affairs",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "BRF0",
+      "legislator_name": "Barry Finegold",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "BRF0",
+      "legislator_name": "Barry Finegold",
+      "committee_code": "S65",
+      "committee_name": "Senate Committee on the Census",
+      "role": "Member"
+    },
+    {
+      "member_id": "BRF0",
+      "legislator_name": "Barry Finegold",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "BRF0",
+      "legislator_name": "Barry Finegold",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "CFF0",
+      "legislator_name": "Cindy Friedman",
+      "committee_code": "S50",
+      "committee_name": "Senate Committee on Steering and Policy",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "CFF0",
+      "legislator_name": "Cindy Friedman",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "CFF0",
+      "legislator_name": "Cindy Friedman",
+      "committee_code": "S29",
+      "committee_name": "Senate Committee on Rules",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "CFF0",
+      "legislator_name": "Cindy Friedman",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "CFF0",
+      "legislator_name": "Cindy Friedman",
+      "committee_code": "S56",
+      "committee_name": "Senate Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "CFF0",
+      "legislator_name": "Cindy Friedman",
+      "committee_code": "S53",
+      "committee_name": "Senate Committee on Personnel and Administration",
+      "role": "Member"
+    },
+    {
+      "member_id": "CFF0",
+      "legislator_name": "Cindy Friedman",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "S51",
+      "committee_name": "Senate Committee on Climate Change and Global Warming",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "S66",
+      "committee_name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_G0",
+      "legislator_name": "Adam G\u00f3mez",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PDJ0",
+      "legislator_name": "Patricia Jehlen",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "PDJ0",
+      "legislator_name": "Patricia Jehlen",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "PDJ0",
+      "legislator_name": "Patricia Jehlen",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "PDJ0",
+      "legislator_name": "Patricia Jehlen",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "PDJ0",
+      "legislator_name": "Patricia Jehlen",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "PDJ0",
+      "legislator_name": "Patricia Jehlen",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFK0",
+      "legislator_name": "John Keenan",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "S66",
+      "committee_name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "role": "Member"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "RKK0",
+      "legislator_name": "Robyn Kennedy",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "jml0",
+      "legislator_name": "Jason Lewis",
+      "committee_code": "S56",
+      "committee_name": "Senate Committee on Ethics",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "jml0",
+      "legislator_name": "Jason Lewis",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "jml0",
+      "legislator_name": "Jason Lewis",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "jml0",
+      "legislator_name": "Jason Lewis",
+      "committee_code": "S29",
+      "committee_name": "Senate Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "jml0",
+      "legislator_name": "Jason Lewis",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "jml0",
+      "legislator_name": "Jason Lewis",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "jml0",
+      "legislator_name": "Jason Lewis",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBL0",
+      "legislator_name": "Joan Lovely",
+      "committee_code": "S29",
+      "committee_name": "Senate Committee on Rules",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JBL0",
+      "legislator_name": "Joan Lovely",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JBL0",
+      "legislator_name": "Joan Lovely",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JBL0",
+      "legislator_name": "Joan Lovely",
+      "committee_code": "S51",
+      "committee_name": "Senate Committee on Climate Change and Global Warming",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBL0",
+      "legislator_name": "Joan Lovely",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBL0",
+      "legislator_name": "Joan Lovely",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBL0",
+      "legislator_name": "Joan Lovely",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "S65",
+      "committee_name": "Senate Committee on the Census",
+      "role": "Member"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "PWM0",
+      "legislator_name": "Paul Mark",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "S66",
+      "committee_name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "role": "Member"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "S65",
+      "committee_name": "Senate Committee on the Census",
+      "role": "Member"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "L%20M0",
+      "legislator_name": "Liz Miranda",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MCM0",
+      "legislator_name": "Mark Montigny",
+      "committee_code": "S55",
+      "committee_name": "Senate Committee on Intergovernmental Affairs",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MCM0",
+      "legislator_name": "Mark Montigny",
+      "committee_code": "S48",
+      "committee_name": "Senate Committee on Post Audit and Oversight",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MCM0",
+      "legislator_name": "Mark Montigny",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MCM0",
+      "legislator_name": "Mark Montigny",
+      "committee_code": "S65",
+      "committee_name": "Senate Committee on the Census",
+      "role": "Member"
+    },
+    {
+      "member_id": "MCM0",
+      "legislator_name": "Mark Montigny",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "S55",
+      "committee_name": "Senate Committee on Intergovernmental Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "MOM0",
+      "legislator_name": "Michael Moore",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "S51",
+      "committee_name": "Senate Committee on Climate Change and Global Warming",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "S56",
+      "committee_name": "Senate Committee on Ethics",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PMO",
+      "legislator_name": "Patrick O'Connor",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRO0",
+      "legislator_name": "Jacob Oliveira",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "S66",
+      "committee_name": "Senate Committee on Juvenile and Emerging Adult Justice",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "S50",
+      "committee_name": "Senate Committee on Steering and Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "PMP0",
+      "legislator_name": "Pavel Payano",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "S65",
+      "committee_name": "Senate Committee on the Census",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "RLR0",
+      "legislator_name": "Rebecca Rausch",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJR0",
+      "legislator_name": "Michael Rodrigues",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MJR0",
+      "legislator_name": "Michael Rodrigues",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MJR0",
+      "legislator_name": "Michael Rodrigues",
+      "committee_code": "S31",
+      "committee_name": "Senate Committee on Bills in the Third Reading",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MFR0",
+      "legislator_name": "Michael Rush",
+      "committee_code": "S53",
+      "committee_name": "Senate Committee on Personnel and Administration",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MFR0",
+      "legislator_name": "Michael Rush",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MFR0",
+      "legislator_name": "Michael Rush",
+      "committee_code": "S30",
+      "committee_name": "Senate Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MFR0",
+      "legislator_name": "Michael Rush",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "MFR0",
+      "legislator_name": "Michael Rush",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "MFR0",
+      "legislator_name": "Michael Rush",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "MFR0",
+      "legislator_name": "Michael Rush",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "S31",
+      "committee_name": "Senate Committee on Bills in the Third Reading",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "S50",
+      "committee_name": "Senate Committee on Steering and Policy",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "S56",
+      "committee_name": "Senate Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "S29",
+      "committee_name": "Senate Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "BET0",
+      "legislator_name": "Bruce Tarr",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "JCV0",
+      "legislator_name": "John Velis",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JCV0",
+      "legislator_name": "John Velis",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JCV0",
+      "legislator_name": "John Velis",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JCV0",
+      "legislator_name": "John Velis",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "JCV0",
+      "legislator_name": "John Velis",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "JCV0",
+      "legislator_name": "John Velis",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "JCV0",
+      "legislator_name": "John Velis",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_A1",
+      "legislator_name": "James Arciero",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JCD1",
+      "legislator_name": "James Arena-DeRosa",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "JCD1",
+      "legislator_name": "James Arena-DeRosa",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "JCD1",
+      "legislator_name": "James Arena-DeRosa",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "JCD1",
+      "legislator_name": "James Arena-DeRosa",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBA1",
+      "legislator_name": "Jennifer Balinsky Armini",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JBA1",
+      "legislator_name": "Jennifer Balinsky Armini",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBA1",
+      "legislator_name": "Jennifer Balinsky Armini",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "JBA1",
+      "legislator_name": "Jennifer Balinsky Armini",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "SBA1",
+      "legislator_name": "Shirley Arriaga",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "SBA1",
+      "legislator_name": "Shirley Arriaga",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "SBA1",
+      "legislator_name": "Shirley Arriaga",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "SBA1",
+      "legislator_name": "Shirley Arriaga",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "SBA1",
+      "legislator_name": "Shirley Arriaga",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMA1",
+      "legislator_name": "Brian Ashe",
+      "committee_code": "H36",
+      "committee_name": "House Committee on Bills in the Third Reading",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "BMA1",
+      "legislator_name": "Brian Ashe",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMA1",
+      "legislator_name": "Brian Ashe",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMA1",
+      "legislator_name": "Brian Ashe",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "BJA1",
+      "legislator_name": "Bruce Ayers",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "BJA1",
+      "legislator_name": "Bruce Ayers",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "BJA1",
+      "legislator_name": "Bruce Ayers",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "BJA1",
+      "legislator_name": "Bruce Ayers",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "MLB1",
+      "legislator_name": "Michelle Badger",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "MLB1",
+      "legislator_name": "Michelle Badger",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "MLB1",
+      "legislator_name": "Michelle Badger",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "MLB1",
+      "legislator_name": "Michelle Badger",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "CPB2",
+      "legislator_name": "Christine Barber",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "J_B1",
+      "legislator_name": "John Barrett",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "DRB1",
+      "legislator_name": "Donald Berthiaume",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DRB1",
+      "legislator_name": "Donald Berthiaume",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DRB1",
+      "legislator_name": "Donald Berthiaume",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "DRB1",
+      "legislator_name": "Donald Berthiaume",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_B1",
+      "legislator_name": "David Biele",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "D_B1",
+      "legislator_name": "David Biele",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_B1",
+      "legislator_name": "David Biele",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_B1",
+      "legislator_name": "David Biele",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_B1",
+      "legislator_name": "David Biele",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "NAG1",
+      "legislator_name": "Nicholas Boldyga",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "NAG1",
+      "legislator_name": "Nicholas Boldyga",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "NAG1",
+      "legislator_name": "Nicholas Boldyga",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "NAG1",
+      "legislator_name": "Nicholas Boldyga",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "HLB1",
+      "legislator_name": "Hannah Bowen",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "HLB1",
+      "legislator_name": "Hannah Bowen",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "HLB1",
+      "legislator_name": "Hannah Bowen",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "HLB1",
+      "legislator_name": "Hannah Bowen",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "AFC1",
+      "legislator_name": "Antonio Cabral",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "DFC1",
+      "legislator_name": "Daniel Cahill",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "S_C1",
+      "legislator_name": "Simon Cataldo",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "S_C1",
+      "legislator_name": "Simon Cataldo",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_C1",
+      "legislator_name": "Simon Cataldo",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_C1",
+      "legislator_name": "Simon Cataldo",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSC1",
+      "legislator_name": "Michael Chaisson",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MSC1",
+      "legislator_name": "Michael Chaisson",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSC1",
+      "legislator_name": "Michael Chaisson",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSC1",
+      "legislator_name": "Michael Chaisson",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSC1",
+      "legislator_name": "Michael Chaisson",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSC1",
+      "legislator_name": "Michael Chaisson",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "T_C1",
+      "legislator_name": "Tackey Chan",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "M_C2",
+      "legislator_name": "Michelle Ciccolo",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "M_C2",
+      "legislator_name": "Michelle Ciccolo",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C2",
+      "legislator_name": "Michelle Ciccolo",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C2",
+      "legislator_name": "Michelle Ciccolo",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C1",
+      "legislator_name": "Mike Connolly",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C1",
+      "legislator_name": "Mike Connolly",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C1",
+      "legislator_name": "Mike Connolly",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "R_C1",
+      "legislator_name": "Rob Consalvo",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "R_C1",
+      "legislator_name": "Rob Consalvo",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "R_C1",
+      "legislator_name": "Rob Consalvo",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "R_C1",
+      "legislator_name": "Rob Consalvo",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C3",
+      "legislator_name": "Manny Cruz",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C3",
+      "legislator_name": "Manny Cruz",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C3",
+      "legislator_name": "Manny Cruz",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C3",
+      "legislator_name": "Manny Cruz",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_C3",
+      "legislator_name": "Manny Cruz",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJC1",
+      "legislator_name": "Mark Cusack",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MJC1",
+      "legislator_name": "Mark Cusack",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJC1",
+      "legislator_name": "Mark Cusack",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "LSD1",
+      "legislator_name": "Leigh Davis",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "LSD1",
+      "legislator_name": "Leigh Davis",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "LSD1",
+      "legislator_name": "Leigh Davis",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "LSD1",
+      "legislator_name": "Leigh Davis",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSD1",
+      "legislator_name": "Michael Day",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MSD1",
+      "legislator_name": "Michael Day",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "MCD1",
+      "legislator_name": "Marjorie Decker",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "DFD1",
+      "legislator_name": "David DeCoste",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DFD1",
+      "legislator_name": "David DeCoste",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DFD1",
+      "legislator_name": "David DeCoste",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DFD1",
+      "legislator_name": "David DeCoste",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "DFD1",
+      "legislator_name": "David DeCoste",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "KAD1",
+      "legislator_name": "Kip Diggs",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Assistant Vice Chair"
+    },
+    {
+      "member_id": "KAD1",
+      "legislator_name": "Kip Diggs",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Assistant Vice Chair"
+    },
+    {
+      "member_id": "KAD1",
+      "legislator_name": "Kip Diggs",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "KAD1",
+      "legislator_name": "Kip Diggs",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "KAD1",
+      "legislator_name": "Kip Diggs",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_D2",
+      "legislator_name": "Mindy Domb",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "K_D1",
+      "legislator_name": "Kate Donaghue",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "K_D1",
+      "legislator_name": "Kate Donaghue",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_D1",
+      "legislator_name": "Kate Donaghue",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_D1",
+      "legislator_name": "Kate Donaghue",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "DMD1",
+      "legislator_name": "Daniel Donahue",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "PJD1",
+      "legislator_name": "Paul Donato",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "PJD1",
+      "legislator_name": "Paul Donato",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "PJD1",
+      "legislator_name": "Paul Donato",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "MMD1",
+      "legislator_name": "Michelle DuBois",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MMD1",
+      "legislator_name": "Michelle DuBois",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "MMD1",
+      "legislator_name": "Michelle DuBois",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "PAD1",
+      "legislator_name": "Patricia Duffy",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "PAD1",
+      "legislator_name": "Patricia Duffy",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "PAD1",
+      "legislator_name": "Patricia Duffy",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PAD1",
+      "legislator_name": "Patricia Duffy",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "PAD1",
+      "legislator_name": "Patricia Duffy",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "RME1",
+      "legislator_name": "Rodney Elliott",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "RME1",
+      "legislator_name": "Rodney Elliott",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "RME1",
+      "legislator_name": "Rodney Elliott",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "RME1",
+      "legislator_name": "Rodney Elliott",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "RME1",
+      "legislator_name": "Rodney Elliott",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "TFB1",
+      "legislator_name": "Tricia Farley-Bouvier",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "KNF1",
+      "legislator_name": "Kimberly Ferguson",
+      "committee_code": "H36",
+      "committee_name": "House Committee on Bills in the Third Reading",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KNF1",
+      "legislator_name": "Kimberly Ferguson",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "KNF1",
+      "legislator_name": "Kimberly Ferguson",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "LMF1",
+      "legislator_name": "Lisa Field",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "LMF1",
+      "legislator_name": "Lisa Field",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "LMF1",
+      "legislator_name": "Lisa Field",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "LMF1",
+      "legislator_name": "Lisa Field",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJF1",
+      "legislator_name": "Michael Finn",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "CAF1",
+      "legislator_name": "Carole Fiola",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "CAF1",
+      "legislator_name": "Carole Fiola",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "CAF1",
+      "legislator_name": "Carole Fiola",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "CRF1",
+      "legislator_name": "Christopher Flanagan",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "CRF1",
+      "legislator_name": "Christopher Flanagan",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "CRF1",
+      "legislator_name": "Christopher Flanagan",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "CRF1",
+      "legislator_name": "Christopher Flanagan",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "BFR1",
+      "legislator_name": "Brandy Fluker-Reid",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "BFR1",
+      "legislator_name": "Brandy Fluker-Reid",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "BFR1",
+      "legislator_name": "Brandy Fluker-Reid",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "PKF1",
+      "legislator_name": "Paul Frost",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "PKF1",
+      "legislator_name": "Paul Frost",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "PKF1",
+      "legislator_name": "Paul Frost",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "PKF1",
+      "legislator_name": "Paul Frost",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "DCG2",
+      "legislator_name": "Dennis Gallagher",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "DCG2",
+      "legislator_name": "Dennis Gallagher",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "DCG2",
+      "legislator_name": "Dennis Gallagher",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "WCG1",
+      "legislator_name": "William Galvin",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "WCG1",
+      "legislator_name": "William Galvin",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "S_G1",
+      "legislator_name": "Sean Garballey",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JAG2",
+      "legislator_name": "Judith Garcia",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JAG2",
+      "legislator_name": "Judith Garcia",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAG2",
+      "legislator_name": "Judith Garcia",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAG2",
+      "legislator_name": "Judith Garcia",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAG2",
+      "legislator_name": "Judith Garcia",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMG1",
+      "legislator_name": "Colleen Garry",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMG1",
+      "legislator_name": "Colleen Garry",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMG1",
+      "legislator_name": "Colleen Garry",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMG1",
+      "legislator_name": "Colleen Garry",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRG2",
+      "legislator_name": "John Gaskey",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "JRG2",
+      "legislator_name": "John Gaskey",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRG2",
+      "legislator_name": "John Gaskey",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRG2",
+      "legislator_name": "John Gaskey",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRG2",
+      "legislator_name": "John Gaskey",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "CLG1",
+      "legislator_name": "Carmine Gentile",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "CLG1",
+      "legislator_name": "Carmine Gentile",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "CLG1",
+      "legislator_name": "Carmine Gentile",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "CLG1",
+      "legislator_name": "Carmine Gentile",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAG1",
+      "legislator_name": "Jessica Giannino",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JAG1",
+      "legislator_name": "Jessica Giannino",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "JAG1",
+      "legislator_name": "Jessica Giannino",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "H_G1",
+      "legislator_name": "Homar G\u00f3mez",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "H_G1",
+      "legislator_name": "Homar G\u00f3mez",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "H_G1",
+      "legislator_name": "Homar G\u00f3mez",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "H_G1",
+      "legislator_name": "Homar G\u00f3mez",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_G1",
+      "legislator_name": "Carlos Gonz\u00e1lez",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_G1",
+      "legislator_name": "Carlos Gonz\u00e1lez",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_G1",
+      "legislator_name": "Carlos Gonz\u00e1lez",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_G1",
+      "legislator_name": "Carlos Gonz\u00e1lez",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_G1",
+      "legislator_name": "Carlos Gonz\u00e1lez",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "KIG1",
+      "legislator_name": "Kenneth Gordon",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "KIG1",
+      "legislator_name": "Kenneth Gordon",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "DWG1",
+      "legislator_name": "Danielle Gregoire",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "DWG1",
+      "legislator_name": "Danielle Gregoire",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "DWG1",
+      "legislator_name": "Danielle Gregoire",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "DWG1",
+      "legislator_name": "Danielle Gregoire",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "RMH1",
+      "legislator_name": "Richard Haggerty",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "RMH2",
+      "legislator_name": "Ryan Hamilton",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "RMH2",
+      "legislator_name": "Ryan Hamilton",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "RMH2",
+      "legislator_name": "Ryan Hamilton",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "RMH2",
+      "legislator_name": "Ryan Hamilton",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "RMH2",
+      "legislator_name": "Ryan Hamilton",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JKH1",
+      "legislator_name": "James Hawkins",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JKH1",
+      "legislator_name": "James Hawkins",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JKH1",
+      "legislator_name": "James Hawkins",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "JKH1",
+      "legislator_name": "James Hawkins",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "JKH1",
+      "legislator_name": "James Hawkins",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_H1",
+      "legislator_name": "Christopher Hendricks",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "C_H1",
+      "legislator_name": "Christopher Hendricks",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_H1",
+      "legislator_name": "Christopher Hendricks",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_H1",
+      "legislator_name": "Christopher Hendricks",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_H1",
+      "legislator_name": "Natalie Higgins",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "N_H1",
+      "legislator_name": "Natalie Higgins",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_H1",
+      "legislator_name": "Natalie Higgins",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_H1",
+      "legislator_name": "Natalie Higgins",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "N_H1",
+      "legislator_name": "Natalie Higgins",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_H1",
+      "legislator_name": "Kate Hogan",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_H1",
+      "legislator_name": "Kate Hogan",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_H1",
+      "legislator_name": "Kate Hogan",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_H1",
+      "legislator_name": "Kate Hogan",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "REH1",
+      "legislator_name": "Russell Holmes",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "REH1",
+      "legislator_name": "Russell Holmes",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "REH1",
+      "legislator_name": "Russell Holmes",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "REH1",
+      "legislator_name": "Russell Holmes",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "REH1",
+      "legislator_name": "Russell Holmes",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "KGH1",
+      "legislator_name": "Kevin Honan",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "TTH1",
+      "legislator_name": "Tara Hong",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "TTH1",
+      "legislator_name": "Tara Hong",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "TTH1",
+      "legislator_name": "Tara Hong",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "TTH1",
+      "legislator_name": "Tara Hong",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "SSH1",
+      "legislator_name": "Steven Howitt",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "SSH1",
+      "legislator_name": "Steven Howitt",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "SSH1",
+      "legislator_name": "Steven Howitt",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "SSH1",
+      "legislator_name": "Steven Howitt",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "djh1",
+      "legislator_name": "Daniel Hunt",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "BHJ1",
+      "legislator_name": "Bradley Jones",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "HEK1",
+      "legislator_name": "Hannah Kane",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "HEK1",
+      "legislator_name": "Hannah Kane",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "HEK1",
+      "legislator_name": "Hannah Kane",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "HEK1",
+      "legislator_name": "Hannah Kane",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "HEK1",
+      "legislator_name": "Hannah Kane",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_K2",
+      "legislator_name": "Kristin Kassner",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_K2",
+      "legislator_name": "Kristin Kassner",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_K2",
+      "legislator_name": "Kristin Kassner",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_K2",
+      "legislator_name": "Kristin Kassner",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "K_K2",
+      "legislator_name": "Kristin Kassner",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PJK1",
+      "legislator_name": "Patrick Kearney",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PJK1",
+      "legislator_name": "Patrick Kearney",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "PJK1",
+      "legislator_name": "Patrick Kearney",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "PJK1",
+      "legislator_name": "Patrick Kearney",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSK1",
+      "legislator_name": "Mary Keefe",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MSK1",
+      "legislator_name": "Mary Keefe",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSK1",
+      "legislator_name": "Mary Keefe",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSK1",
+      "legislator_name": "Mary Keefe",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "SPK1",
+      "legislator_name": "Sally Kerans",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "SPK1",
+      "legislator_name": "Sally Kerans",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "SPK1",
+      "legislator_name": "Sally Kerans",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "SPK1",
+      "legislator_name": "Sally Kerans",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "SPK1",
+      "legislator_name": "Sally Kerans",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_K1",
+      "legislator_name": "Meghan Kilcoyne",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "M_K1",
+      "legislator_name": "Meghan Kilcoyne",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_K1",
+      "legislator_name": "Meghan Kilcoyne",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_K1",
+      "legislator_name": "Meghan Kilcoyne",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "M_K1",
+      "legislator_name": "Meghan Kilcoyne",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MPK1",
+      "legislator_name": "Michael Kushmerek",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "MPK1",
+      "legislator_name": "Michael Kushmerek",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "MPK1",
+      "legislator_name": "Michael Kushmerek",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "KPL1",
+      "legislator_name": "Kathleen LaNatra",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JJL2",
+      "legislator_name": "John Lawn",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "DAL1",
+      "legislator_name": "David LeBoeuf",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAL1",
+      "legislator_name": "David LeBoeuf",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAL1",
+      "legislator_name": "David LeBoeuf",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAL1",
+      "legislator_name": "David LeBoeuf",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "JPL1",
+      "legislator_name": "Jack Lewis",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "DPL1",
+      "legislator_name": "David Linsky",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "DPL1",
+      "legislator_name": "David Linsky",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "DPL1",
+      "legislator_name": "David Linsky",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "DPL1",
+      "legislator_name": "David Linsky",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "KLG1",
+      "legislator_name": "Kate Lipper-Garabedian",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "KLG1",
+      "legislator_name": "Kate Lipper-Garabedian",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_L1",
+      "legislator_name": "Jay Livingstone",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MTL1",
+      "legislator_name": "Marc Lombardo",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MTL1",
+      "legislator_name": "Marc Lombardo",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MTL1",
+      "legislator_name": "Marc Lombardo",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "MTL1",
+      "legislator_name": "Marc Lombardo",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "H_L1",
+      "legislator_name": "Hadley Luddy",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "H_L1",
+      "legislator_name": "Hadley Luddy",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "H_L1",
+      "legislator_name": "Hadley Luddy",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "WFM1",
+      "legislator_name": "William MacGregor",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "WFM1",
+      "legislator_name": "William MacGregor",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "WFM1",
+      "legislator_name": "William MacGregor",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "WFM1",
+      "legislator_name": "William MacGregor",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "ACM1",
+      "legislator_name": "Adrian Madaro",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JJM2",
+      "legislator_name": "John Mahoney",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JJM2",
+      "legislator_name": "John Mahoney",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMM1",
+      "legislator_name": "Christopher Markey",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMM1",
+      "legislator_name": "Christopher Markey",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMM1",
+      "legislator_name": "Christopher Markey",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Member"
+    },
+    {
+      "member_id": "CMM1",
+      "legislator_name": "Christopher Markey",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJM1",
+      "legislator_name": "John Marsi",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "JJM1",
+      "legislator_name": "John Marsi",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJM1",
+      "legislator_name": "John Marsi",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJM1",
+      "legislator_name": "John Marsi",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJM1",
+      "legislator_name": "John Marsi",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "jwm1",
+      "legislator_name": "Joseph McGonagle",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JDM1",
+      "legislator_name": "Joseph McKenna",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "JDM1",
+      "legislator_name": "Joseph McKenna",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "JDM1",
+      "legislator_name": "Joseph McKenna",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JDM1",
+      "legislator_name": "Joseph McKenna",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "JDM1",
+      "legislator_name": "Joseph McKenna",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "P_M1",
+      "legislator_name": "Paul McMurtry",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "RAM1",
+      "legislator_name": "Rita Mendes",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "RAM1",
+      "legislator_name": "Rita Mendes",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "RAM1",
+      "legislator_name": "Rita Mendes",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "RAM1",
+      "legislator_name": "Rita Mendes",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "RAM1",
+      "legislator_name": "Rita Mendes",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_M1",
+      "legislator_name": "Joan Meschino",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_M1",
+      "legislator_name": "Joan Meschino",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_M1",
+      "legislator_name": "Joan Meschino",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_M1",
+      "legislator_name": "Joan Meschino",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMM1",
+      "legislator_name": "Aaron Michlewitz",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "AMM1",
+      "legislator_name": "Aaron Michlewitz",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "TWM1",
+      "legislator_name": "Thomas Moakley",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "TWM1",
+      "legislator_name": "Thomas Moakley",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "TWM1",
+      "legislator_name": "Thomas Moakley",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "TWM1",
+      "legislator_name": "Thomas Moakley",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "TWM1",
+      "legislator_name": "Thomas Moakley",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_M1",
+      "legislator_name": "Samantha Monta\u00f1o",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "S_M1",
+      "legislator_name": "Samantha Monta\u00f1o",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_M1",
+      "legislator_name": "Samantha Monta\u00f1o",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_M1",
+      "legislator_name": "Samantha Monta\u00f1o",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_M1",
+      "legislator_name": "Samantha Monta\u00f1o",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "FAM1",
+      "legislator_name": "Frank Moran",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "FAM1",
+      "legislator_name": "Frank Moran",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFM1",
+      "legislator_name": "John Moran",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFM1",
+      "legislator_name": "John Moran",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFM1",
+      "legislator_name": "John Moran",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFM1",
+      "legislator_name": "John Moran",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "JFM1",
+      "legislator_name": "John Moran",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJM1",
+      "legislator_name": "Michael Moran",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJM1",
+      "legislator_name": "Michael Moran",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "DKM1",
+      "legislator_name": "David Muradian",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "DKM1",
+      "legislator_name": "David Muradian",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "DKM1",
+      "legislator_name": "David Muradian",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "DKM1",
+      "legislator_name": "David Muradian",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "JMM1",
+      "legislator_name": "James Murphy",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "BWM1",
+      "legislator_name": "Brian Murray",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "TTN1",
+      "legislator_name": "Tram Nguyen",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "TTN1",
+      "legislator_name": "Tram Nguyen",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJO1",
+      "legislator_name": "James O'Day",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "JJO1",
+      "legislator_name": "James O'Day",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "NJO1",
+      "legislator_name": "Norman Orrall",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "NJO1",
+      "legislator_name": "Norman Orrall",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "NJO1",
+      "legislator_name": "Norman Orrall",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "NJO1",
+      "legislator_name": "Norman Orrall",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "SJO1",
+      "legislator_name": "Steven Ouellette",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "SJO1",
+      "legislator_name": "Steven Ouellette",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "SJO1",
+      "legislator_name": "Steven Ouellette",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "SJO1",
+      "legislator_name": "Steven Ouellette",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "SCO1",
+      "legislator_name": "Steven Owens",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "SCO1",
+      "legislator_name": "Steven Owens",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "SCO1",
+      "legislator_name": "Steven Owens",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "SCO1",
+      "legislator_name": "Steven Owens",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "SCO1",
+      "legislator_name": "Steven Owens",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "FEP1",
+      "legislator_name": "Francisco Paulino",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "FEP1",
+      "legislator_name": "Francisco Paulino",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "FEP1",
+      "legislator_name": "Francisco Paulino",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "KWP1",
+      "legislator_name": "Kelly Pease",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "KWP1",
+      "legislator_name": "Kelly Pease",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "KWP1",
+      "legislator_name": "Kelly Pease",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "KWP1",
+      "legislator_name": "Kelly Pease",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "KWP1",
+      "legislator_name": "Kelly Pease",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "AHP1",
+      "legislator_name": "Alice Peisch",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "AHP1",
+      "legislator_name": "Alice Peisch",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "AHP1",
+      "legislator_name": "Alice Peisch",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "AHP1",
+      "legislator_name": "Alice Peisch",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Member"
+    },
+    {
+      "member_id": "ERP1",
+      "legislator_name": "Edward Philips",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "ERP1",
+      "legislator_name": "Edward Philips",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "ERP1",
+      "legislator_name": "Edward Philips",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMP1",
+      "legislator_name": "Bridget Plouffe",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMP1",
+      "legislator_name": "Bridget Plouffe",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMP1",
+      "legislator_name": "Bridget Plouffe",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMP1",
+      "legislator_name": "Bridget Plouffe",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "BMP1",
+      "legislator_name": "Bridget Plouffe",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "APR1",
+      "legislator_name": "Adrianne Ramos",
+      "committee_code": "J28",
+      "committee_name": "Joint Committee on Housing",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "APR1",
+      "legislator_name": "Adrianne Ramos",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "APR1",
+      "legislator_name": "Adrianne Ramos",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "APR1",
+      "legislator_name": "Adrianne Ramos",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "O_R1",
+      "legislator_name": "Orlando Ramos",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "O_R1",
+      "legislator_name": "Orlando Ramos",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "O_R1",
+      "legislator_name": "Orlando Ramos",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "O_R1",
+      "legislator_name": "Orlando Ramos",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "O_R1",
+      "legislator_name": "Orlando Ramos",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_R1",
+      "legislator_name": "Sean Reid",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_R1",
+      "legislator_name": "Sean Reid",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_R1",
+      "legislator_name": "Sean Reid",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_R1",
+      "legislator_name": "Sean Reid",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "EAR1",
+      "legislator_name": "Estela Reyes",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "EAR1",
+      "legislator_name": "Estela Reyes",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "EAR1",
+      "legislator_name": "Estela Reyes",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "EAR1",
+      "legislator_name": "Estela Reyes",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_R1",
+      "legislator_name": "David Robertson",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "D_R1",
+      "legislator_name": "David Robertson",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_R1",
+      "legislator_name": "David Robertson",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_R1",
+      "legislator_name": "David Robertson",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "DMR1",
+      "legislator_name": "David Rogers",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "JHR1",
+      "legislator_name": "John Rogers",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JHR1",
+      "legislator_name": "John Rogers",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "JHR1",
+      "legislator_name": "John Rogers",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Member"
+    },
+    {
+      "member_id": "JNR1",
+      "legislator_name": "Jeffrey Roy",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "JNR1",
+      "legislator_name": "Jeffrey Roy",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Member"
+    },
+    {
+      "member_id": "djr1",
+      "legislator_name": "Daniel Ryan",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "L_S1",
+      "legislator_name": "Lindsay Sabadosa",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "L_S1",
+      "legislator_name": "Lindsay Sabadosa",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "L_S1",
+      "legislator_name": "Lindsay Sabadosa",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "L_S1",
+      "legislator_name": "Lindsay Sabadosa",
+      "committee_code": "J27",
+      "committee_name": "Joint Committee on Transportation",
+      "role": "Member"
+    },
+    {
+      "member_id": "L_S1",
+      "legislator_name": "Lindsay Sabadosa",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMS3",
+      "legislator_name": "Amy Sangiolo",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMS3",
+      "legislator_name": "Amy Sangiolo",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMS3",
+      "legislator_name": "Amy Sangiolo",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMS3",
+      "legislator_name": "Amy Sangiolo",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "ALS1",
+      "legislator_name": "Aaron Saunders",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "ALS1",
+      "legislator_name": "Aaron Saunders",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "ALS1",
+      "legislator_name": "Aaron Saunders",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "ALS1",
+      "legislator_name": "Aaron Saunders",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "AJS1",
+      "legislator_name": "Adam Scanlon",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "AJS1",
+      "legislator_name": "Adam Scanlon",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "AJS1",
+      "legislator_name": "Adam Scanlon",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "AJS1",
+      "legislator_name": "Adam Scanlon",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "MRS1",
+      "legislator_name": "Margaret Scarsdale",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MRS1",
+      "legislator_name": "Margaret Scarsdale",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "MRS1",
+      "legislator_name": "Margaret Scarsdale",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "MRS1",
+      "legislator_name": "Margaret Scarsdale",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "MRS1",
+      "legislator_name": "Margaret Scarsdale",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "G_S1",
+      "legislator_name": "Greg Schwartz",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "G_S1",
+      "legislator_name": "Greg Schwartz",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "G_S1",
+      "legislator_name": "Greg Schwartz",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "G_S1",
+      "legislator_name": "Greg Schwartz",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "G_S1",
+      "legislator_name": "Greg Schwartz",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAS1",
+      "legislator_name": "Danillo Sena",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAS1",
+      "legislator_name": "Danillo Sena",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "DAS1",
+      "legislator_name": "Danillo Sena",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_S1",
+      "legislator_name": "Dawne Shand",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_S1",
+      "legislator_name": "Dawne Shand",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_S1",
+      "legislator_name": "Dawne Shand",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "D_S1",
+      "legislator_name": "Dawne Shand",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_S1",
+      "legislator_name": "Alan Silvia",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_S1",
+      "legislator_name": "Alan Silvia",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_S1",
+      "legislator_name": "Alan Silvia",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_S1",
+      "legislator_name": "Alan Silvia",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "A_S1",
+      "legislator_name": "Alan Silvia",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "TMS2",
+      "legislator_name": "Todd Smola",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "TMS2",
+      "legislator_name": "Todd Smola",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "TMS2",
+      "legislator_name": "Todd Smola",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "TMS2",
+      "legislator_name": "Todd Smola",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJS3",
+      "legislator_name": "Michael Soter",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MJS3",
+      "legislator_name": "Michael Soter",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MJS3",
+      "legislator_name": "Michael Soter",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "MJS3",
+      "legislator_name": "Michael Soter",
+      "committee_code": "J50",
+      "committee_name": "Joint Committee on Cannabis Policy",
+      "role": "Member"
+    },
+    {
+      "member_id": "PSS1",
+      "legislator_name": "Priscila Sousa",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "PSS1",
+      "legislator_name": "Priscila Sousa",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "PSS1",
+      "legislator_name": "Priscila Sousa",
+      "committee_code": "J15",
+      "committee_name": "Joint Committee on Election Laws",
+      "role": "Member"
+    },
+    {
+      "member_id": "PSS1",
+      "legislator_name": "Priscila Sousa",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "PSS1",
+      "legislator_name": "Priscila Sousa",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "TMS1",
+      "legislator_name": "Thomas Stanley",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "AMS2",
+      "legislator_name": "Alyson Sullivan-Almeida",
+      "committee_code": "J13",
+      "committee_name": "Joint Committee on Children, Families and Persons with Disabilities",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "AMS2",
+      "legislator_name": "Alyson Sullivan-Almeida",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMS2",
+      "legislator_name": "Alyson Sullivan-Almeida",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMS2",
+      "legislator_name": "Alyson Sullivan-Almeida",
+      "committee_code": "J19",
+      "committee_name": "Joint Committee on the Judiciary",
+      "role": "Member"
+    },
+    {
+      "member_id": "AMS2",
+      "legislator_name": "Alyson Sullivan-Almeida",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "KPS1",
+      "legislator_name": "Kenneth Sweezey",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KPS1",
+      "legislator_name": "Kenneth Sweezey",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "KPS1",
+      "legislator_name": "Kenneth Sweezey",
+      "committee_code": "H45",
+      "committee_name": "House Committee on Human Resources and Employee Engagement",
+      "role": "Member"
+    },
+    {
+      "member_id": "KPS1",
+      "legislator_name": "Kenneth Sweezey",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "KPS1",
+      "legislator_name": "Kenneth Sweezey",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDS1",
+      "legislator_name": "Mark Sylvia",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDS1",
+      "legislator_name": "Mark Sylvia",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDS1",
+      "legislator_name": "Mark Sylvia",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    },
+    {
+      "member_id": "MDS1",
+      "legislator_name": "Mark Sylvia",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_T1",
+      "legislator_name": "Joshua Tarsky",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_T1",
+      "legislator_name": "Joshua Tarsky",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_T1",
+      "legislator_name": "Joshua Tarsky",
+      "committee_code": "J23",
+      "committee_name": "Joint Committee on Public Service",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_T1",
+      "legislator_name": "Joshua Tarsky",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_T2",
+      "legislator_name": "Justin Thurber",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "J_T2",
+      "legislator_name": "Justin Thurber",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "J_T2",
+      "legislator_name": "Justin Thurber",
+      "committee_code": "H51",
+      "committee_name": "House Committee on Climate Action and Sustainability",
+      "role": "Member"
+    },
+    {
+      "member_id": "J_T2",
+      "legislator_name": "Justin Thurber",
+      "committee_code": "J16",
+      "committee_name": "Joint Committee on Public Health",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRT1",
+      "legislator_name": "Jeffrey Turco",
+      "committee_code": "J31",
+      "committee_name": "Joint Committee on Veterans and Federal Affairs",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JRT1",
+      "legislator_name": "Jeffrey Turco",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRT1",
+      "legislator_name": "Jeffrey Turco",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "JRT1",
+      "legislator_name": "Jeffrey Turco",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_T1",
+      "legislator_name": "Chynah Tyler",
+      "committee_code": "J25",
+      "committee_name": "Joint Committee on State Administration and Regulatory Oversight",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "C_T1",
+      "legislator_name": "Chynah Tyler",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_T1",
+      "legislator_name": "Chynah Tyler",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_T1",
+      "legislator_name": "Chynah Tyler",
+      "committee_code": "J37",
+      "committee_name": "Joint Committee on Telecommunications, Utilities and Energy",
+      "role": "Member"
+    },
+    {
+      "member_id": "C_T1",
+      "legislator_name": "Chynah Tyler",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "S_G2",
+      "legislator_name": "Steven Ultrino",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "E_U1",
+      "legislator_name": "Erika Uyterhoeven",
+      "committee_code": "H54",
+      "committee_name": "House Committee on Federal Funding, Policy and Accountability",
+      "role": "Member"
+    },
+    {
+      "member_id": "E_U1",
+      "legislator_name": "Erika Uyterhoeven",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "E_U1",
+      "legislator_name": "Erika Uyterhoeven",
+      "committee_code": "J32",
+      "committee_name": "Joint Committee on Bonding, Capital Expenditures and State Assets",
+      "role": "Member"
+    },
+    {
+      "member_id": "E_U1",
+      "legislator_name": "Erika Uyterhoeven",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Member"
+    },
+    {
+      "member_id": "AXV1",
+      "legislator_name": "Andres Vargas",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "MSV1",
+      "legislator_name": "Marcus Vaughn",
+      "committee_code": "H53",
+      "committee_name": "House Committee on Operations, Facilities and Security",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MSV1",
+      "legislator_name": "Marcus Vaughn",
+      "committee_code": "H46",
+      "committee_name": "House Committee on Post Audit and Oversight",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MSV1",
+      "legislator_name": "Marcus Vaughn",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "MSV1",
+      "legislator_name": "Marcus Vaughn",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSV1",
+      "legislator_name": "Marcus Vaughn",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "MSV1",
+      "legislator_name": "Marcus Vaughn",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "DTV1",
+      "legislator_name": "David Vieira",
+      "committee_code": "H38",
+      "committee_name": "House Committee on Ethics",
+      "role": "Member"
+    },
+    {
+      "member_id": "DTV1",
+      "legislator_name": "David Vieira",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Member"
+    },
+    {
+      "member_id": "DTV1",
+      "legislator_name": "David Vieira",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "T_V1",
+      "legislator_name": "Tommy Vitolo",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "T_V1",
+      "legislator_name": "Tommy Vitolo",
+      "committee_code": "J33",
+      "committee_name": "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+      "role": "Member"
+    },
+    {
+      "member_id": "T_V1",
+      "legislator_name": "Tommy Vitolo",
+      "committee_code": "J17",
+      "committee_name": "Joint Committee on Consumer Protection and Professional Licensure",
+      "role": "Member"
+    },
+    {
+      "member_id": "T_V1",
+      "legislator_name": "Tommy Vitolo",
+      "committee_code": "J24",
+      "committee_name": "Joint Committee on Health Care Financing",
+      "role": "Member"
+    },
+    {
+      "member_id": "TJW1",
+      "legislator_name": "Thomas Walsh",
+      "committee_code": "H36",
+      "committee_name": "House Committee on Bills in the Third Reading",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "RGW1",
+      "legislator_name": "Richard Wells",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "RGW1",
+      "legislator_name": "Richard Wells",
+      "committee_code": "J10",
+      "committee_name": "Joint Committee on Municipalities and Regional Government",
+      "role": "Member"
+    },
+    {
+      "member_id": "RGW1",
+      "legislator_name": "Richard Wells",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "RGW1",
+      "legislator_name": "Richard Wells",
+      "committee_code": "J26",
+      "committee_name": "Joint Committee on Revenue",
+      "role": "Member"
+    },
+    {
+      "member_id": "SLG1",
+      "legislator_name": "Susannah Whipps",
+      "committee_code": "J46",
+      "committee_name": "Joint Committee on Aging and Independence",
+      "role": "Member"
+    },
+    {
+      "member_id": "SLG1",
+      "legislator_name": "Susannah Whipps",
+      "committee_code": "J29",
+      "committee_name": "Joint Committee on Higher Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "SLG1",
+      "legislator_name": "Susannah Whipps",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Member"
+    },
+    {
+      "member_id": "BLW1",
+      "legislator_name": "Bud Williams",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Chairperson"
+    },
+    {
+      "member_id": "DHW1",
+      "legislator_name": "Donald Wong",
+      "committee_code": "H33",
+      "committee_name": "House Committee on Rules",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DHW1",
+      "legislator_name": "Donald Wong",
+      "committee_code": "J34",
+      "committee_name": "Joint Committee on Racial Equity, Civil Rights, and Inclusion",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DHW1",
+      "legislator_name": "Donald Wong",
+      "committee_code": "J40",
+      "committee_name": "Joint Committee on Rules",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DHW1",
+      "legislator_name": "Donald Wong",
+      "committee_code": "J30",
+      "committee_name": "Joint Committee on Tourism, Arts and Cultural Development",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "DHW1",
+      "legislator_name": "Donald Wong",
+      "committee_code": "J43",
+      "committee_name": "Joint Committee on Labor and Workforce Development",
+      "role": "Member"
+    },
+    {
+      "member_id": "CJW1",
+      "legislator_name": "Christopher Worrell",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "CJW1",
+      "legislator_name": "Christopher Worrell",
+      "committee_code": "H52",
+      "committee_name": "House Committee on Steering, Policy and Scheduling",
+      "role": "Member"
+    },
+    {
+      "member_id": "CJW1",
+      "legislator_name": "Christopher Worrell",
+      "committee_code": "J14",
+      "committee_name": "Joint Committee on Education",
+      "role": "Member"
+    },
+    {
+      "member_id": "CJW1",
+      "legislator_name": "Christopher Worrell",
+      "committee_code": "J11",
+      "committee_name": "Joint Committee on Financial Services",
+      "role": "Member"
+    },
+    {
+      "member_id": "SGX1",
+      "legislator_name": "Steven Xiarhos",
+      "committee_code": "J52",
+      "committee_name": "Joint Committee on Emergency Preparedness and Management",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "SGX1",
+      "legislator_name": "Steven Xiarhos",
+      "committee_code": "J18",
+      "committee_name": "Joint Committee on Mental Health, Substance Use and Recovery",
+      "role": "Ranking Minority"
+    },
+    {
+      "member_id": "SGX1",
+      "legislator_name": "Steven Xiarhos",
+      "committee_code": "H34",
+      "committee_name": "House Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "SGX1",
+      "legislator_name": "Steven Xiarhos",
+      "committee_code": "J22",
+      "committee_name": "Joint Committee on Public Safety and Homeland Security",
+      "role": "Member"
+    },
+    {
+      "member_id": "SGX1",
+      "legislator_name": "Steven Xiarhos",
+      "committee_code": "J39",
+      "committee_name": "Joint Committee on Ways and Means",
+      "role": "Member"
+    },
+    {
+      "member_id": "JDZ1",
+      "legislator_name": "Jonathan Zlotnik",
+      "committee_code": "J47",
+      "committee_name": "Joint Committee on Community Development and Small Businesses",
+      "role": "Vice Chair"
+    },
+    {
+      "member_id": "JDZ1",
+      "legislator_name": "Jonathan Zlotnik",
+      "committee_code": "J45",
+      "committee_name": "Joint Committee on Agriculture and Fisheries",
+      "role": "Member"
+    },
+    {
+      "member_id": "JDZ1",
+      "legislator_name": "Jonathan Zlotnik",
+      "committee_code": "J12",
+      "committee_name": "Joint Committee on Economic Development and Emerging Technologies",
+      "role": "Member"
+    },
+    {
+      "member_id": "JDZ1",
+      "legislator_name": "Jonathan Zlotnik",
+      "committee_code": "J21",
+      "committee_name": "Joint Committee on Environment and Natural Resources",
+      "role": "Member"
+    }
+  ]
+}

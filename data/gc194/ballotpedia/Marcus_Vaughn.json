@@ -1,0 +1,35 @@
+{
+  "slug": "Marcus_Vaughn",
+  "ballotpedia_url": "https://ballotpedia.org/Marcus_Vaughn",
+  "name": "Marcus Vaughn",
+  "party": "Republican",
+  "district_label": "Massachusetts House of Representatives 9th Norfolk District",
+  "date_assumed_office": "January 4, 2023",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "Syracuse University, 2008"
+    },
+    {
+      "level": "Graduate",
+      "institution": "California State University, 2014"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/MSV1",
+    "Campaign website": "https://www.vaughn4staterep.com",
+    "Campaign Facebook": "https://www.facebook.com/StateRepMarcusVaughn",
+    "Campaign X": "https://x.com/RepVaughn",
+    "Campaign Instagram": "https://www.instagram.com/repvaughn",
+    "Personal Facebook": "https://www.facebook.com/marcus.vaughn.376",
+    "Personal LinkedIn": "https://www.linkedin.com/in/marcussvaughn/"
+  },
+  "tenure": "2023 - Present",
+  "term_ends": "2027",
+  "years_in_position": "3",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/_MarcusVaughn.jpg",
+  "fetched_at": "2026-06-05T15:38:06.477149+00:00"
+}

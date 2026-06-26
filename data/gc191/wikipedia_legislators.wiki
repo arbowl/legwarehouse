@@ -1,0 +1,1419 @@
+{{Short description|191st Massachusetts General Court}}
+{{Use American English|date=February 2025}}
+{{Use mdy dates|date=June 2020}}
+{{Infobox legislative term
+| name                  = 191st<br>Massachusetts General Court
+| image                 = File:Massachusetts state house.jpg
+| image_size            = 
+| alt                   = The front of the Massachusetts State House in bright daylight
+| caption               = [[Massachusetts State House]] in 2017
+| body               = [[Massachusetts General Court]]
+| election              = [[2018 Massachusetts general election|2018 election]]
+| term_start            = {{Start date|2019|01|2}}
+| term_end              = {{End date|2021|01|6}}
+| before                = [[2017–2018 Massachusetts legislature|190th]]
+| after                 = [[2021–2022 Massachusetts legislature|192nd]]
+| chamber1              = [[Massachusetts Senate]]
+| membership1           = 40
+| chamber1_leader1_type = [[President of the Massachusetts Senate|Senate President]]
+| chamber1_leader1      = [[Karen Spilka]] (D)
+| chamber1_leader2_type = Senate Majority Leader
+| chamber1_leader2      = [[Cynthia Stone Creem]] (D)
+| chamber1_leader3_type = Senate Minority Leader
+| chamber1_leader3      = [[Bruce Tarr]] (R)
+| control1              = [[Massachusetts Democratic Party|Democratic]]
+| chamber2              = [[Massachusetts House of Representatives]]
+| membership2           = 160
+| chamber2_leader1_type = [[List of Speakers of the Massachusetts House of Representatives|House Speaker]]
+| chamber2_leader1      = [[Robert DeLeo (politician)|Robert DeLeo]] (D)
+| chamber2_leader2_type = House Majority Leader
+| chamber2_leader2      = [[Ronald Mariano|Ron Mariano]] (D)
+| chamber2_leader3_type = House Minority Leader
+| chamber2_leader3      = [[Bradley Jones Jr.|Brad Jones]] (R)
+| control2              = [[Massachusetts Democratic Party|Democratic]]
+}}
+
+The '''191st Massachusetts General Court''' was the meeting of the legislative branch of the [[Government of Massachusetts|state government of Massachusetts]], composed of the Senate and the House of Representatives.<ref>{{cite web |archive-url= https://web.archive.org/web/20190110154204/https://malegislature.gov/ |url= https://malegislature.gov/ |title= Malegislature.gov |archive-date= January 10, 2019 }}</ref> It convened in [[Boston]] at the [[Massachusetts State House]], on January 2, 2019, and ended on January 6, 2021, during the fifth and sixth years of the [[Governor of Massachusetts|governorship]] of [[Charlie Baker]]. [[Massachusetts Senate#Current districts and members|Senate]] and [[Massachusetts House of Representatives#Districts|House]] districts were [[Redistricting|drawn]] based on the [[2010 United States Census|2010 Census]].
+
+In the 2018 elections, the Democratic Party increased its majorities in both chambers, flipping two seats from the [[Massachusetts Republican Party|Republicans]] in the House and one in the Senate.<ref>{{Cite web|url=https://commonwealthmagazine.org/politics/dems-pick-up-a-couple-seats-on-beacon-hill/|title = Dems pick up three seats on Beacon Hill|date = November 7, 2018}}</ref> Although Republican Governor Charlie Baker easily won re-election to a second term, the Democrats maintained veto-proof [[supermajority|supermajorities]] in the legislature.<ref>{{Cite web|url=https://www.wbur.org/news/2018/11/07/massachusetts-state-house-democrats-super-majorities|title = Democrats Further Solidify Super-Majorities in the Mass. House and Senate}}</ref>
+
+The session was notable for the wide range of flash-point issues discussed; among these were [[climate change]], [[Police reform in the United States|police reform]], [[COVID-19 pandemic in Massachusetts|the state's response to the COVID-19 pandemic]], healthcare reform, and education funding.<ref>{{Cite web|date=May 26, 2021|title=End of Session Report, 2019-2020 Legislative Session|url=https://malegislature.gov/cc/Reports/senate-session-report-2019-2020.pdf|url-status=live|access-date=May 26, 2021|website=Massachusetts Legislature|archive-url=https://web.archive.org/web/20210526150008/https://malegislature.gov/cc/Reports/senate-session-report-2019-2020.pdf |archive-date=May 26, 2021 }}</ref> Other notable legislation included a [[COVID-19 pandemic in Massachusetts|pandemic]]-related [[Postal voting in the United States|vote-by-mail]] law.<ref>{{citation |work=Boston Globe |url=https://www.bostonglobe.com/2020/07/29/metro/its-election-month-not-election-day-dawn-mail-in-voting-remixes-political-calendar/ |date= July 29, 2020 |title= A new law allows Mass. residents to vote by mail. Here's how that's already changing things }}</ref> Notable bills include a proposal for a commission focused on "state agency automated decision-making, [[artificial intelligence]], transparency, fairness, and individual rights."<ref>{{citation |url=https://epic.org/state-policy/ai/ |author=(([[Electronic Privacy Information Center]])) |location=Washington, DC |work=Epic.org |title=State Artificial Intelligence Policy |access-date=September 5, 2020 }}</ref><ref>{{citation |url=https://malegislature.gov/Bills/191/H2701 |title=Bill H.2701 |work=malegislature.gov |access-date=September 5, 2020 |publisher=191st General Court of the Commonwealth of Massachusetts }}</ref>
+
+==Party summary==
+===Senate===
+{| class="wikitable" style="text-align:center"
+|- style="vertical-align:bottom"
+! rowspan=3 | Affiliation
+! colspan=3 | Party<div style="font-size:80%">(shading indicates majority caucus)</div>
+! rowspan=3 | Total
+! rowspan=3 | Vacant
+
+|- style="height:5px"
+| style="background-color:{{party color|Democratic Party (US)}}" |
+| style="background-color:{{party color|Independent (US)}}" |
+| style="background-color:{{party color|Republican Party (US)}}" |
+
+|-
+! [[Democratic Party (United States)|Democratic]]
+! [[Independent (United States)|Independent]]
+! [[Republican Party (United States)|Republican]]
+
+|-
+! End of [[190th Massachusetts General Court (2017–2018)|previous General Court]]
+| {{Party shading/Democratic}} |31
+| 0
+| 7
+! 38
+| 2
+
+|-
+| colspan=8 |
+
+|-
+! Begin (January 2, 2019)
+| {{Party shading/Democratic}} |34
+| rowspan=4 | 0
+| 6
+! 40
+| 0
+
+|-
+! November 29, 2019{{efn |name=fn1 |In Plymouth and Barnstable district: Senator [[Vinny deMacedo]] (R) resigned to take a job in higher education.}}
+| {{Party shading/Democratic}} |34
+| 5
+! 39
+| 1
+
+|-
+! January 6, 2020{{efn |name=fn2 |In 2nd Hampden and Hampshire district: Senator [[Donald Humason Jr.|Don Humason]] (R) resigned to serve as Mayor of [[Westfield, Massachusetts|Westfield]].}}
+| {{Party shading/Democratic}} |34
+| rowspan=2 | 4
+! 38
+| 2
+
+|-
+! May 28, 2020{{efn |name=fn3 |In Plymouth and Barnstable district: [[Susan Moran]] (D) assumed office to continue Vinny deMacedo's term.}}{{efn |name=fn4 |In 2nd Hampden and Hampshire district: [[John Velis]] (D) assumed office to continue Don Humason's term.}}
+| {{Party shading/Democratic}} |36
+! 40
+| 0
+
+|-
+! Latest voting share
+! {{Party shading/Democratic}} | {{Percentage|36|40|1|pad=yes}}<!--1 decimal place-->
+! {{Percentage|0|40|1|pad=yes}}<!--1 decimal place-->
+! {{Percentage|4|40|1|pad=yes}}<!--1 decimal place-->
+! colspan=2 |
+
+|}
+
+{{clear}}
+
+===House of Representatives===
+{| class="wikitable" style="text-align:center"
+|- style="vertical-align:bottom"
+! rowspan=3 | Affiliation
+! colspan=3 | Party<div style="font-size:80%">(shading indicates majority caucus)</div>
+! rowspan=3 | Total
+! rowspan=3 | Vacant
+
+|- style="height:5px"
+| style="background-color:{{party color|Democratic Party (US)}}" |
+| style="background-color:{{party color|Independent (US)}}" |
+| style="background-color:{{party color|Republican Party (US)}}" |
+
+|-
+! [[Democratic Party (United States)|Democratic]]
+! [[Independent (United States)|Independent]]
+! [[Republican Party (United States)|Republican]]
+
+|-
+! End of [[190th Massachusetts General Court (2017–2018)|previous General Court]]
+| {{Party shading/Democratic}} |119
+| 1
+| 34
+! 154
+| 6
+
+|-
+| colspan=8 |
+
+|-
+! Begin (January 2, 2019)
+| {{Party shading/Democratic}} |127
+| rowspan=7 | 1
+| rowspan=2 | 32
+! 160
+| 0
+
+|-
+! November 15, 2019{{efn | In 32nd Middlesex district: Rep. [[Paul A. Brodeur|Paul Brodeur]] (D) resigned to serve as Mayor of [[Melrose, Massachusetts|Melrose]].}}
+| {{Party shading/Democratic}} |126
+! 159
+| 1
+
+|-
+! January 6, 2020{{efn | In 3rd Bristol district: Rep. [[Shaunna O'Connell]] (R) resigned to serve as Mayor of [[Taunton, Massachusetts|Taunton]].}}
+| {{Party shading/Democratic}} |126
+| rowspan=5 | 31
+! 158
+| 2
+
+|-
+! January 8, 2020{{efn | In 37th Middlesex district: Rep. [[Jennifer Benson|Jen Benson]] (D) resigned to serve as President of the Alliance for Business Leadership.}}
+| {{Party shading/Democratic}} |125
+! 157
+| 3
+
+|-
+! March 25, 2020{{efn | In 32nd Middlesex district: [[Kate Lipper-Garabedian]] (D) assumed office to continue Paul Brodeur's term.}}
+| {{Party shading/Democratic}} |126
+! 158
+| 2
+
+|-
+! May 28, 2020{{efn | In 4th Hampden district: Rep. [[John Velis]] (D) resigned to serve as state senator for the 2nd Hampden and Hampshire district.}}
+| {{Party shading/Democratic}} |125
+! 157
+| 3
+
+|-
+! June 10, 2020{{efn | [[Carol Doherty]] (D) and [[Danillo Sena|Dan Sena]] (D) assumed office to continue Shaunna O'Connell and Jen Benson's terms, respectively.}}
+| {{Party shading/Democratic}} |127
+! 159
+| 1
+
+|-
+! Latest voting share
+! {{Party shading/Democratic}} | {{Percentage|127|159|1|pad=yes}}<!--1 decimal place-->
+! {{Percentage|1|159|1|pad=yes}}<!--1 decimal place-->
+! {{Percentage|31|159|1|pad=yes}}<!--1 decimal place-->
+! colspan=2 |
+
+|}
+
+==Members==
+===Senators===
+{| class="wikitable sortable" style="text-align:left"
+! Portrait
+! Name
+! colspan=2 | Party
+! District
+! Residence
+! Assumed office
+
+|-
+| [[File:Michael J Barrett.jpg|75px]]
+| {{sortname|Michael J.|Barrett}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M3}}[[Massachusetts Senate's 3rd Middlesex district|3rd Middlesex]]
+| [[Lexington, Massachusetts|Lexington]]
+| {{dts|2013}}
+
+|-
+| [[File:Joseph A Boncore.jpg|75px]]
+| {{sortname|Joseph|Boncore}}<br>
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|SM1}}[[Massachusetts Senate's 1st Suffolk and Middlesex district|1st Suffolk and Middlesex]]
+| [[Winthrop, Massachusetts|Winthrop]]
+| {{dts|2016}}*
+
+|-
+| [[File:Michael-D-Brady.jpg|75px]]
+| {{sortname|Michael|Brady|Michael Brady (politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|PBr2}}[[Massachusetts Senate's 2nd Plymouth and Bristol district|2nd Plymouth and Bristol]]
+| [[Brockton, Massachusetts|Brockton]]
+| {{dts|2015}}*
+
+|-
+| [[File:William N. Brownsberger.jpg|75px]]
+| {{sortname|William|Brownsberger}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|SM2}}[[Massachusetts Senate's 2nd Suffolk and Middlesex district|2nd Suffolk and Middlesex]]
+| [[Belmont, Massachusetts|Belmont]]
+| {{dts|2012}}*
+
+|-
+| [[File:Harriette L. Chandler.jpg|75px]]
+| {{sortname|Harriette|Chandler|Harriette L. Chandler}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|W1}}[[Massachusetts Senate's 1st Worcester district|1st Worcester]]
+| [[Worcester, Massachusetts|Worcester]]
+| {{dts|2001}}
+
+|-
+| [[File:Sonia Chang Diaz.jpg|75px]]
+| {{sortname|Sonia|Chang-Díaz}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|S2}}[[Massachusetts Senate's 2nd Suffolk district|2nd Suffolk]]
+| [[Boston, Massachusetts|Boston]]
+| {{dts|2009}}
+
+|-
+| [[File:Nick Collins.jpg|75px]]
+| {{sortname|Nick|Collins|Nick Collins (politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|S1}}[[Massachusetts Senate's 1st Suffolk district|1st Suffolk]]
+| [[Boston, Massachusetts|Boston]]
+| {{dts|2018}}*
+
+|-
+| [[File:Joanne Comerford.jpg|75px]]
+| {{sortname|Joanne|Comerford|Jo Comerford}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts Senate's Hampshire, Franklin and Worcester district|Hampshire, Franklin and Worcester district]]
+| [[Northampton, Massachusetts|Northampton]]
+| {{dts|2019}}
+
+|-
+| [[File:Cynthia S. Creem.jpg|75px]]
+| {{sortname|Cynthia|Creem|Cynthia Stone Creem}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|MN1}}[[Massachusetts Senate's 1st Middlesex and Norfolk district|1st Middlesex and Norfolk]]
+| [[Newton, Massachusetts|Newton]]
+| {{dts|1999}}
+
+|-
+| [[File:Brendan Crighton.jpg|75px]]
+| {{sortname|Brendan|Crighton}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|E3}}[[Massachusetts Senate's 3rd Essex district|3rd Essex]]
+| [[Lynn, Massachusetts|Lynn]]
+| {{dts|2018}}*
+
+|-
+| [[File:Julian Cyr.jpg|75px]]
+| {{sortname|Julian|Cyr}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| [[Massachusetts Senate's Cape and Islands district|Cape and Islands]]
+| [[Truro, Massachusetts|Truro]]
+| {{dts|2017}}
+
+|-
+| [[File:Sal DiDomenico.jpg|75px]]
+| {{sortname|Sal|DiDomenico}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| [[Massachusetts Senate's Middlesex and Suffolk district|Middlesex and Suffolk]]
+| [[Everett, Massachusetts|Everett]]
+| {{dts|2010}}*
+
+|-
+| [[File:Diana DiZoglio.jpg|75px]]
+| {{sortname|Diana|DiZoglio}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|E1}}[[Massachusetts Senate's 1st Essex district|1st Essex]]
+| [[Methuen, Massachusetts|Methuen]]
+| {{dts|2019}}
+
+|-
+| [[File:James B. Eldridge (State Portrait).jpg|75px]]
+| {{sortname|James|Eldridge|Jamie Eldridge}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|MW}}[[Massachusetts Senate's Middlesex and Worcester district|Middlesex and Worcester]]
+| [[Acton, Massachusetts|Acton]]
+| {{dts|2009}}
+
+|-
+| [[File:Ryan Fattman.jpg|75px]]
+| {{sortname|Ryan|Fattman}}
+| style="background-color:{{party color|Republican Party (United States)}}" |&nbsp;
+| Republican
+| {{hs|WN}}[[Massachusetts Senate's Worcester and Norfolk district|Worcester and Norfolk]]
+| [[Webster, Massachusetts|Webster]]
+| {{dts|2015}}
+
+|-
+| [[File:Massachusetts State Senator Paul R. Feeney.png|75px]]
+| {{sortname|Paul|Feeney}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BrN}}[[Massachusetts Senate's Bristol and Norfolk district|Bristol and Norfolk]]
+| [[Foxborough, Massachusetts|Foxborough]]
+| {{dts|2017}}*<ref>{{cite web|url=https://patch.com/massachusetts/foxborough/feeney-beats-ventura-shortsleeve-state-senate-race/|title=Feeney Beats Ventura, Shortsleeve In State Senate Race |publisher=Patch |author=Daniel Libon |date=October 17, 2017}}</ref>
+
+|-
+| [[File:Barry Finegold.jpg|75px]]
+| {{sortname|Barry|Finegold}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|EM2}}[[Massachusetts Senate's 2nd Essex and Middlesex district|2nd Essex and Middlesex]]
+| [[Andover, Massachusetts|Andover]]
+| {{dts|2019}}
+
+|-
+| [[File:Cindy Friedman.jpg|75px]]
+| {{sortname|Cindy|Friedman}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M4}}[[Massachusetts Senate's 4th Middlesex district|4th Middlesex]]
+| [[Arlington, Massachusetts|Arlington]]
+| {{dts|2017}}*
+
+|-
+| [[File:Anne Gobi.jpg|75px]]
+| {{sortname|Anne|Gobi}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|WHdHsM}}[[Massachusetts Senate's Worcester, Hampden, Hampshire and Middlesex district|Worcester, Hampden, Hampshire and Middlesex]]
+| [[Spencer, Massachusetts|Spencer]]
+| {{dts|2015}}
+
+|-
+| [[File:Adam Hinds.jpg|75px]]
+| {{sortname|Adam|Hinds|Adam G. Hinds}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BeHsFHd}}[[Massachusetts Senate's Berkshire, Hampshire, Franklin, and Hampden district|Berkshire, Hampshire, Franklin, and Hampden]]
+| [[Pittsfield, Massachusetts|Pittsfield]]
+| {{dts|2017}}
+
+|-
+| [[File:Patricia Jehlen.jpg|75px]]
+| {{sortname|Patricia|Jehlen|Patricia D. Jehlen}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M2}}[[Massachusetts Senate's 2nd Middlesex district|2nd Middlesex]]
+| [[Somerville, Massachusetts|Somerville]]
+| {{dts|2005}}*
+
+|-
+| [[File:John Keenan.jpg|75px]]
+| {{sortname|John|Keenan|John F. Keenan (state senator)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NP}}[[Massachusetts Senate's Norfolk and Plymouth district|Norfolk and Plymouth]]
+| [[Quincy, Massachusetts|Quincy]]
+| {{dts|2011}}
+
+|-
+| [[File:Edward J Kennedy MA government photo.jpg|75px]]
+| {{sortname|Edward|Kennedy|Edward J. Kennedy}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts 1st Middlesex District|1st Middlesex]]
+| [[Lowell, Massachusetts|Lowell]]
+| {{dts|2019}}
+
+|-
+| [[File:eric lesser old.jpg|75px]]
+| {{sortname|Eric|Lesser}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts Senate's 1st Hampden and Hampshire district|1st Hampden and Hampshire]]
+| [[Longmeadow, Massachusetts|Longmeadow]]
+| {{dts|2015}}
+
+|-
+| [[File:Jason M. Lewis.jpg|75px]]
+| {{sortname|Jason|Lewis|Jason Lewis (Massachusetts politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M5}}[[Massachusetts Senate's 5th Middlesex district|5th Middlesex]]
+| [[Winchester, Massachusetts|Winchester]] 
+| {{dts|2014}}*
+
+|-
+| [[File:Joan Lovely.jpg|75px]]
+| {{sortname|Joan|Lovely}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|E2}}[[Massachusetts Senate's 2nd Essex district|2nd Essex]]
+| [[Salem, Massachusetts|Salem]]
+| {{dts|2013}}
+
+|-
+| [[File:Senator-Mark-Montigny-170x200.jpg|75px]]
+| {{sortname|Mark|Montigny}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BrP2}}[[Massachusetts Senate's 2nd Bristol and Plymouth district|2nd Bristol and Plymouth]]
+| [[New Bedford, Massachusetts|New Bedford]]
+| {{dts|1993}}
+
+|-
+| [[File:Michael Moore headshot.jpg|75px]]
+| {{sortname|Michael|Moore|Michael O. Moore}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|W2}}[[Massachusetts Senate's 2nd Worcester district|2nd Worcester]]
+| [[Millbury, Massachusetts|Millbury]]
+| {{dts|2009}}
+
+|-
+| [[File:Susan Moran.jpg|75px]]
+| {{sortname|Susan|Moran}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs2}}[[Massachusetts Senate's Plymouth and Barnstable district|Plymouth and Barnstable]]
+| [[Falmouth, Massachusetts|Falmouth]]
+| {{dts|2020}}*
+
+|-
+| [[File:Plymouth & Norfolk State Senator Patrick M. O'Connor.png|75px]]
+| {{sortname|Patrick|O'Connor|Patrick O'Connor (Massachusetts politician)}}
+| style="background-color:{{party color|Republican Party (United States)}}" |&nbsp;
+| Republican
+| {{hs|PN}}[[Massachusetts Senate's Plymouth and Norfolk district|Plymouth and Norfolk]]
+| [[Weymouth, Massachusetts|Weymouth]]
+| {{dts|2016}}*
+
+|-
+| [[File:Marc Pacheco.jpg|75px]]
+| {{sortname|Marc|Pacheco}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|PBr1}}[[Massachusetts Senate's 1st Plymouth and Bristol district|1st Plymouth and Bristol]]
+| [[Taunton, Massachusetts|Taunton]]
+| {{dts|1993}}
+
+|-
+| [[File:Rebecca Rausch.jpg|75px]]
+| {{sortname|Rebecca|Rausch|Becca Rausch}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NBrM}}[[Massachusetts Senate's Norfolk, Bristol and Middlesex district|Norfolk, Bristol and Middlesex]]
+| [[Needham, Massachusetts|Needham]]
+| {{dts|2019}}
+
+|-
+| [[File:Michael Rodrigues.jpg|75px]]
+| {{sortname|Michael|Rodrigues|Michael Rodrigues (politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BrP1}}[[Massachusetts Senate's 1st Bristol and Plymouth district|1st Bristol and Plymouth]]
+| [[Westport, Massachusetts|Westport]]
+| {{dts|2011}}
+
+|-
+| [[File:Mike Rush.jpg|75px]]
+| {{sortname|Michael|Rush|Mike Rush}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NS}}[[Massachusetts Senate's Norfolk and Suffolk district|Norfolk and Suffolk]]
+| [[Boston, Massachusetts|Boston]]
+| {{dts|2011}}
+
+|-
+| [[File:Karen E. Spilka.jpg|75px]]
+| {{sortname|Karen|Spilka}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|MN2}}[[Massachusetts Senate's 2nd Middlesex and Norfolk district|2nd Middlesex and Norfolk]]
+| [[Ashland, Massachusetts|Ashland]]
+| {{dts|2005}}
+
+|-
+| [[File:Bruce-tarr.jpg|75px]]
+| {{sortname|Bruce|Tarr}}
+| style="background-color:{{party color|Republican Party (United States)}}" |&nbsp;
+| Republican
+| {{hs|EM1}}[[Massachusetts Senate's 1st Essex and Middlesex district|1st Essex and Middlesex]]
+| [[Gloucester, Massachusetts|Gloucester]]
+| {{dts|1995}}
+
+|-
+| [[File:Walter Timilty.jpg|75px]]
+| {{sortname|Walter|Timilty}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NBrP}}[[Massachusetts Senate's Norfolk, Bristol and Plymouth district|Norfolk, Bristol and Plymouth]]
+| [[Milton, Massachusetts|Milton]]
+| {{dts|2017}}
+
+|-
+| [[File:Dean Tran.jpg|75px]]
+| {{sortname|Dean|Tran}}
+| style="background-color:{{party color|Republican Party (United States)}}" |&nbsp;
+| Republican
+| {{hs|WHdHsM}}[[Massachusetts Senate's Worcester and Middlesex district|Worcester and Middlesex]]
+| [[Fitchburg, Massachusetts|Fitchburg]]
+| {{dts|2017}}*
+
+|-
+| [[File:John Velis.jpg|75px]]
+| {{sortname|John|Velis}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp; 
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts Senate's 2nd Hampden and Hampshire district|2nd Hampden and Hampshire]]
+| [[Westfield, Massachusetts|Westfield]]
+| {{dts|2020}}*
+
+|-
+| [[File:James T. Welch.jpg|75px]]
+| {{sortname|James|Welch|James T. Welch}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|Hd}}[[Massachusetts Senate's Hampden district|Hampden]]
+| [[West Springfield, Massachusetts|West Springfield]]
+| {{dts|2011}}
+
+|}
+*<nowiki>*</nowiki>Originally elected in a special election
+
+===Representatives===
+{| class='wikitable sortable' style="width:60%"
+! portrait
+! name <ref name=HouseMembers />
+! data-sort-type=date | date of birth
+! district <ref name=HouseMembers>{{cite web |archive-url= https://web.archive.org/web/20190108200354/https://malegislature.gov/Legislators/Members/House |url= https://malegislature.gov/Legislators/Members/House |title= House Members |work=Malegislature.gov |archive-date= January 8, 2019 }}</ref>
+|-
+| 
+| [[James Arciero]]
+| August 27, 1974
+| [[Massachusetts House of Representatives' 2nd Middlesex district|2nd Middlesex]]
+|-
+| 
+| [[Brian Ashe]]
+| April 23, 1963
+| 
+|-
+| [[File:2005_Bruce_Ayers_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Bruce Ayers]]
+| April 17, 1962
+| 
+|-
+| [[File:2005_Ruth_Balser_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Ruth Balser]]
+| October 30, 1948
+| 
+|-
+| 
+| [[Christine Barber]]
+| 
+| 
+|-
+| 
+| [[John Barrett (Massachusetts politician)]]
+| 1947
+| 
+|-
+| 
+| [[F. Jay Barrows]]
+| April 5, 1956
+| 
+|-
+| 
+| [[Donnie Berthiaume]]
+| 
+| 
+|-
+| 
+| [[David Biele]]
+| 
+| 
+|-
+| 
+| [[Natalie Blais]]
+| 
+| 
+|-
+| [[File:Nicholas_Boldyga.jpg|center|60px]]
+| [[Nicholas Boldyga]]
+| 
+| 
+|-
+| [[File:1995_Antonio_Cabral_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Antonio Cabral]]
+| January 26, 1955
+| 
+|-
+| 
+| [[Daniel Cahill]]
+| 
+| 
+|-
+| 
+| [[Linda Dean Campbell]]
+| 
+| 
+|-
+| 
+| [[Peter Capano]]
+| 
+| 
+|-
+| 
+| [[Daniel R. Carey]]
+| 
+| 
+|-
+| 
+| [[Gerard Cassidy]]
+| 
+| 
+|-
+| 
+| [[Tackey Chan]]
+| August 10, 1973
+| 
+|-
+| 
+| [[Michelle Ciccolo]]
+| 
+| 
+|-
+| [[File:Mike_Connolly_%28politician%29.jpg|center|60px]]
+| [[Mike Connolly (Massachusetts politician)]]
+| June 3, 1980
+| 
+|-
+| 
+| [[Edward F. Coppinger]]
+| 
+| 
+|-
+| 
+| [[William Crocker Jr.]]
+| 2000
+| 
+|-
+| 
+| [[Claire D. Cronin]]
+| 
+| 
+|-
+| 
+| [[Dan Cullinane]]
+| 
+| 
+|-
+| 
+| [[Mark Cusack]]
+| 1984
+| 
+|-
+| 
+| [[Josh S. Cutler]]
+| January 22, 1971
+| 
+|-
+| 
+| [[Angelo D'Emilia]]
+| 
+| 
+|-
+| 
+| [[Michael S. Day]]
+| 
+| 
+|-
+| 
+| [[Marjorie Decker]]
+| 
+| 
+|-
+| 
+| [[David DeCoste]]
+| 
+| 
+|-
+| [[File:Rdeleo.jpg|center|60px]]
+| [[Robert DeLeo (politician)]]
+| March 27, 1950
+| 
+|-
+| 
+| [[Marcos Devers]]
+| October 25, 1950
+| 
+|-
+| 
+| [[Carol Doherty]]
+| 
+| 
+|-
+| 
+| [[Mindy Domb]]
+| 1959
+| 
+|-
+| 
+| [[Dan Donahue]]
+| May 1, 1987
+| 
+|-
+| [[File:Paul_J._Donato.jpg|center|60px]]
+| [[Paul Donato]]
+| October 27, 1941
+| 
+|-
+| 
+| [[Shawn Dooley]]
+| 
+| 
+|-
+| 
+| [[William Driscoll]]
+| 
+| 
+|-
+| 
+| [[Michelle DuBois]]
+| April 14, 1973
+| 
+|-
+| 
+| [[Peter Durant]]
+| 
+| 
+|-
+| 
+| [[Carolyn Dykema]]
+| December 26, 1967
+| 
+|-
+| 
+| [[Lori Ehrlich]]
+| June 9, 1963
+| 
+|-
+| 
+| [[Nika Elugardo]]
+| July 31, 1973
+| 
+|-
+| 
+| [[Tricia Farley-Bouvier]]
+| 
+| 
+|-
+| 
+| [[Kimberly Ferguson]]
+| 
+| 
+|-
+| 
+| [[Dylan Fernandes]]
+| 
+| 
+|-
+| 
+| [[Ann-Margaret Ferrante]]
+| June 26, 1972
+| 
+|-
+| 
+| [[Michael Finn]]
+| March 24, 1970
+| 
+|-
+| 
+| [[Carole Fiola]]
+| 
+| 
+|-
+| [[File:2005_Paul_Frost_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Paul Frost]]
+| April 25, 1970
+| 
+|-
+| [[File:1995_William_C_Galvin_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[William C. Galvin]]
+| October 18, 1956
+| 
+|-
+| 
+| [[Sean Garballey]]
+| February 22, 1985
+| 
+|-
+| 
+| [[Denise Garlick]]
+| 
+| 
+|-
+| [[File:1995_Colleen_Garry_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Colleen Garry]]
+| July 21, 1962
+| 
+|-
+| 
+| [[Carmine Gentile]]
+| 
+| 
+|-
+| [[File:Susan_Gifford.jpg|center|60px]]
+| [[Susan Williams Gifford]]
+| November 3, 1959
+| 
+|-
+| [[File:State_Rep_Tom_Golden_%28512061811%29_%28cropped%29.jpg|center|60px]]
+| [[Thomas Golden Jr.]]
+| March 5, 1971
+| 
+|-
+| 
+| [[Carlos Gonzalez (legislator)]]
+| 
+| 
+|-
+| 
+| [[Ken Gordon (Massachusetts politician)|Ken Gordon (American politician)]]
+| November 4, 1959
+| 
+|-
+| [[File:Tami_bike.png|center|60px]]
+| [[Tami Gouveia]]
+| 
+| 
+|-
+| 
+| [[Danielle Gregoire]]
+| 
+| 
+|-
+| [[File:Patricia_A._Haddad.jpg|center|60px]]
+| [[Patricia Haddad]]
+| May 7, 1950
+| 
+|-
+| 
+| [[Richard Haggerty]]
+| 
+| 
+|-
+| 
+| [[Sheila Harrington]]
+| 1960
+| 
+|-
+| 
+| [[Jim Hawkins (politician)]]
+| October 17, 1949
+| 
+|-
+| 
+| [[Stephan Hay]]
+| 
+| 
+|-
+| 
+| [[Jon Hecht]]
+| 
+| 
+|-
+| 
+| [[Christopher Hendricks]]
+| 
+| 
+|-
+| 
+| [[Natalie Higgins]]
+| July 24, 1988
+| 
+|-
+| [[File:Bradford_Hill_in_2012.jpg|center|60px]]
+| [[Bradford Hill]]
+| January 22, 1967
+| 
+|-
+| 
+| [[Kate Hogan]]
+| January 15, 1957
+| 
+|-
+| [[File:Russell_Holmes_at_Boston_Foundation.jpg|center|60px]]
+| [[Russell Holmes]]
+| August 17, 1969
+| 
+|-
+| [[File:Kevin Honan (Massachusetts State Rep) at the opening of the Auerbach Center in Boston (June 19, 2018).jpg|center|60px]]
+| [[Kevin Honan]]
+| June 5, 1958
+| 
+|-
+| 
+| [[Steve Howitt]]
+| 
+| 
+|-
+| 
+| [[Daniel J. Hunt]]
+| 
+| 
+|-
+| 
+| [[Randy Hunt (politician)]]
+| August 24, 1957
+| 
+|-
+| [[File:1995_Bradley_Jones_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Bradley Jones Jr.]]
+| January 9, 1965
+| 
+|-
+| [[File:1995_Louis_Kafka_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Louis Kafka]]
+| November 28, 1945
+| 
+|-
+| [[File:The_Series_-_Worcester_05_%2823129474852%29_%281%29.jpg|center|60px]]
+| [[Hannah Kane]]
+| 1971
+| 
+|-
+| 
+| [[Patrick J. Kearney]]
+| 
+| 
+|-
+| 
+| [[Mary Keefe]]
+| 
+| 
+|-
+| 
+| [[James Kelcourse]]
+| 
+| 
+|-
+| [[File:1995_Kay_Khan_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Kay Khan]]
+| June 22, 1941
+| 
+|-
+| 
+| [[Kathleen LaNatra]]
+| 
+| 
+|-
+| 
+| [[John J. Lawn]]
+| 
+| 
+|-
+| 
+| [[David LeBoeuf]]
+| 1989
+| 
+|-
+| [[File:2014_Susannah_Whipps_Lee.jpg|center|60px]]
+| [[Susannah Whipps]]
+| 
+| 
+|-
+| 
+| [[Jack Patrick Lewis]]
+| 
+| 
+|-
+| [[File:David_Linsky_portrait.jpg|center|60px]]
+| [[David Linsky]]
+| October 16, 1957
+| 
+|-
+| 
+| [[Kate Lipper-Garabedian]]
+| 
+| 
+|-
+| [[File:Jay_Livingstone_2013.jpg|center|60px]]
+| [[Jay Livingstone]]
+| 
+| 
+|-
+| 
+| [[Marc Lombardo]]
+| 
+| 
+|-
+| [[File:Adrian C. Madaro (Massachusetts State Rep) at the opening of the Auerbach Center in Boston (June 19, 2018).jpeg|60px]]
+| [[Adrian Madaro]]
+| 1988
+| 
+|-
+| 
+| [[John J. Mahoney]]
+| 
+| 
+|-
+| [[File:2003_Elizabeth_Malia_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Liz Malia]]
+| September 30, 1949
+| 
+|-
+| [[File:Ronald_Mariano.jpg|center|60px]]
+| [[Ronald Mariano]]
+| October 31, 1946
+| 
+|-
+| 
+| [[Paul Mark]]
+| 
+| 
+|-
+| 
+| [[Christopher Markey]]
+| 
+| 
+|-
+| 
+| [[Joe McGonagle]]
+| 
+| 
+|-
+| [[File:Massachusetts_State_Representative_Joseph_McKenna.jpg|center|60px]]
+| [[Joseph D. McKenna]]
+| 
+| 
+|-
+| [[File:Paul_McMurtry.jpg|center|60px]]
+| [[Paul McMurtry]]
+| October 28, 1965
+| 
+|-
+| 
+| [[Joan Meschino]]
+| 
+| 
+|-
+| 
+| [[Aaron Michlewitz]]
+| 1978
+| 
+|-
+| 
+| [[Christina Minicucci]]
+| 
+| 
+|-
+| 
+| [[Liz Miranda]]
+| June 29, 1981
+| 
+|-
+| [[File:Lenny_Mirra_Profile.jpg|center|60px]]
+| [[Lenny Mirra]]
+| February 23, 1964
+| 
+|-
+| [[File:Rady_Mom.jpg|center|60px]]
+| [[Rady Mom]]
+| 1970
+| 
+|-
+| 
+| [[Frank A. Moran]]
+| 
+| 
+|-
+| [[File:2005_Michael_Moran_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Michael Moran (Massachusetts politician)]]
+| February 23, 1971
+| 
+|-
+| [[File:David_Muradian.jpg|center|60px]]
+| [[David Muradian]]
+| November 21, 1982
+| 
+|-
+| 
+| [[Matt Muratore]]
+| 
+| 
+|-
+| [[File:2005_James_Murphy_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[James M. Murphy]]
+| November 15, 1969
+| 
+|-
+| 
+| [[Brian Murray (politician)]]
+| 
+| 
+|-
+| [[File:2005_David_Nangle_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[David Nangle]]
+| December 18, 1960
+| 
+|-
+| [[File:Harold_Naughton.jpg|center|60px]]
+| [[Harold Naughton Jr.]]
+| July 4, 1960
+| 
+|-
+| [[File:Tram_Nguyen.jpg|center|60px]]
+| [[Tram Nguyen]]
+| June 22, 1986
+| 
+|-
+| [[File:James_ODay_Headshot.jpg|center|60px]]
+| [[Jim O'Day]]
+| May 23, 1954
+| 
+|-
+| 
+| [[Norman Orrall]]
+| 
+| 
+|-
+| 
+| [[Jerry Parisella]]
+| 
+| 
+|-
+| 
+| [[Sarah Peake]]
+| October 4, 1957
+| 
+|-
+| [[File:2005_Alice_Peisch_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Alice Peisch]]
+| October 4, 1954
+| 
+|-
+| [[File:1995_Thomas_Petrolati_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Thomas Petrolati]]
+| March 16, 1957
+| 
+|-
+| [[File:PignatelliNeal.jpeg|center|60px]]
+| [[William "Smitty" Pignatelli]]
+| August 31, 1959
+| 
+|-
+| [[File:2003_Elizabeth_Poirier_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Elizabeth Poirier]]
+| October 27, 1942
+| 
+|-
+| [[File:Denise_Provost_at_Assembly_station_opening%2C_September_2014.JPG|center|60px]]
+| [[Denise Provost]]
+| March 9, 1951
+| 
+|-
+| 
+| [[Angelo Puppolo]]
+| 
+| 
+|-
+| 
+| [[Dave Robertson (Massachusetts politician)]]
+| 
+| 
+|-
+| 
+| [[Maria Robinson]]
+| March 25, 1987
+| 
+|-
+| 
+| [[Dave Rogers (Massachusetts politician)]]
+| 
+| 
+|-
+| [[File:John_Rogers_%282014%29.jpg|center|60px]]
+| [[John H. Rogers]]
+| October 22, 1964
+| 
+|-
+| [[File:JeffreyRoy.jpg|center|60px]]
+| [[Jeffrey Roy]]
+| September 8, 1961
+| 
+|-
+| [[File:Daniel_Ryan%2C_August_1%2C_2014_%2814801478474%29_%28cropped%29.jpg|center|60px]]
+| [[Daniel Joseph Ryan]]
+| 
+| 
+|-
+| 
+| [[Lindsay Sabadosa]]
+| 
+| 
+|-
+| 
+| [[Jon Santiago]]
+| 
+| 
+|-
+| [[File:1983_Angelo_Scaccia_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Angelo Scaccia]]
+| September 29, 1942
+| 
+|-
+| 
+| [[Paul Schmid]]
+| 
+| 
+|-
+| 
+| [[Danillo Sena]]
+| September 7, 1986
+| 
+|-
+| 
+| [[Alan Silvia]]
+| October 19, 1951
+| 
+|-
+| [[File:2005_Todd_Smola_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Todd Smola]]
+| 1977
+| 
+|-
+| 
+| [[Michael Soter]]
+| 
+| 
+|-
+| [[File:TedSpeliotis.jpg|center|60px]]
+| [[Theodore C. Speliotis]]
+| August 20, 1953
+| 
+|-
+| [[File:2003_Thomas_Stanley_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Thomas M. Stanley]]
+| March 23, 1964
+| 
+|-
+| [[File:1995_William_Straus_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[William M. Straus]]
+| June 26, 1956
+| 
+|-
+| [[File:Alyson_Sullivan_Headshot.jpg|center|60px]]
+| [[Alyson Sullivan]]
+| February 7, 1988
+| 
+|-
+| 
+| [[Jose Tosado]]
+| December 18, 1953
+| 
+|-
+| 
+| [[Paul Tucker (politician)]]
+| 
+| 
+|-
+| 
+| [[Chynah Tyler]]
+| 
+| 
+|-
+| 
+| [[Steven Ultrino]]
+| 
+| 
+|-
+| 
+| [[Andy Vargas]]
+| 
+| 
+|-
+| [[File:Aaron_Vega_official_photo.jpg|center|60px]]
+| [[Aaron Vega]]
+| August 25, 1970
+| 
+|-
+| [[File:John_Velis.jpg|center|60px]]
+| [[John Velis]]
+| January 26, 1979
+| 
+|-
+| 
+| [[David Vieira (politician)]]
+| 
+| 
+|-
+| 
+| [[RoseLee Vincent]]
+| 
+| 
+|-
+| 
+| [[Tommy Vitolo]]
+| 1978
+| 
+|-
+| [[File:Joseph_F._Wagner.jpg|center|60px]]
+| [[Joseph Wagner (Massachusetts politician)]]
+| May 7, 1960
+| 
+|-
+| [[File:1987_Thomas_P_Walsh_Massachusetts_House_of_Representatives.png|center|60px]]
+| [[Thomas Walsh (Massachusetts politician)]]
+| July 15, 1960
+| 
+|-
+| 
+| [[Tim Whelan (politician)]]
+| 
+| 
+|-
+| 
+| [[Bud Williams]]
+| 
+| 
+|-
+| 
+| [[Donald Wong]]
+| January 15, 1952
+| 
+|-
+| [[File:Jonathan_D_Zlotnik.jpg|center|60px]]
+| [[Jonathan Zlotnik]]
+| May 7, 1990
+| 
+|-
+|}
+
+==See also==
+* [[2018 Massachusetts general election]]
+* [[2020 Massachusetts general election]]
+* [[List of current Massachusetts House of Representatives committees]]
+* [[COVID-19 pandemic in Massachusetts]]
+* [[116th United States Congress]]
+* [[List of Massachusetts General Courts]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{reflist|2}}
+
+==Further reading==
+* {{citation |url=https://boston.cbslocal.com/2019/07/21/state-lawmakers-reach-compromise-budget-massachusetts-statehouse/ |title= State Lawmakers Reach Compromise On $43.1 Billion State Budget |date=July 21, 2019 |author=State House News Service |work= [[Cbslocal.com]] }}
+* {{citation |archive-url=https://web.archive.org/web/20191030030750/https://www.politico.com/newsletters/massachusetts-playbook/2019/10/24/house-passes-ed-funding-bill-should-baker-break-up-with-the-gop-turf-war-on-beacon-hill-487502 |url=https://www.politico.com/newsletters/massachusetts-playbook/2019/10/24/house-passes-ed-funding-bill-should-baker-break-up-with-the-gop-turf-war-on-beacon-hill-487502 |archive-date=October 30, 2019 |title= House passes Ed Funding bill |author=Stephanie Murray |date=October 24, 2019 |publisher=[[Politico.com]] |work=Massachusetts Playbook }}
+* {{citation |url=https://www.bostonglobe.com/metro/2020/01/01/state-house-outlook-seven-issues-watch-over-seven-months/ApXzjkf2SIIqheYi7UAGEK/story.html |work=Boston Globe |title= 2020 State House outlook: Seven issues to watch over seven months |author=State House News Service |date= January 1, 2020 }}
+* {{citation |work=Boston Globe |url=https://www.bostonglobe.com/2020/04/07/nation/grandma-can-get-zoom-mass-lawmakers-cant-get-live-stream-work/ |title=Grandma can get on Zoom, but Mass. lawmakers can't get livestreaming to work |quote=Key economic hearing postponed after ‘unexpected technical issues’ |author= Matt Stout |date= April 7, 2020 }}
+* {{citation |work=Boston Globe |url=https://www.bostonglobe.com/2020/06/25/metro/should-massachusetts-legislature-be-subject-states-public-records-law/ |title= Should the Massachusetts Legislature be subject to the state's public records law? |date= June 25, 2020 |author=John Laidler }}
+* {{citation |author=State House News Service |title=House, Senate Agree On Road Funding, MBTA Board |url=https://www.wbur.org/news/2020/06/26/fiscal-mangement-control-board-road-bridge-funding-mass-legislature |date= June 26, 2020 |work=[[Wbur.org]] }}
+* {{citation |author=State House News Service |title=Mass. House Approves Juneteenth State Holiday |url=https://www.wbur.org/news/2020/06/26/state-holiday-juneteenth-massachusetts-house |date= June 26, 2020 |work=Wbur.org }}
+* {{citation |work=Boston Globe |title='Never seen anything like this:' State lawmakers face multiple crises and a time crunch |author= Matt Stout |date= July 13, 2020 |url=https://www.bostonglobe.com/2020/07/13/nation/never-seen-anything-like-this-state-lawmakers-face-multiple-crises-time-crunch/ }}
+* {{citation |url= https://www.bostonglobe.com/2020/10/18/metro/we-should-be-embarrassed-quiet-extended-session-legislatures-unfinished-work-will-bleed-past-election-day/ |title= 'We should be embarrassed': In quiet extended session, Legislature's unfinished work will bleed past Election Day |author= Matt Stout |date= October 18, 2020 |work= Boston Globe }}
+
+==External links==
+{{commons category}}
+* [https://malegislature.gov/cc/Reports/senate-session-report-2019-2020.pdf End of Session Report], ''malegislature.gov'' (2019, 2020)
+*{{citation |work=malegislature.gov |url=https://malegislature.gov/Laws/SessionLaws |title=Session Laws }} (2019, 2020)
+* {{cite web |url= https://ballotpedia.org/2019_Massachusetts_legislative_session |title=2019 Massachusetts legislative session |work=Ballotpedia.org }}
+* {{cite web |url= https://malegislature.gov/Events/List/1-1-2019/1-6-2021/ |title=Hearings & Events: 2019-2020 |work=malegislature.gov }} (includes some video)
+* {{citation |url=https://www.youtube.com/watch?v=pdK162GDXdc |title=Forum on Climate Change Legislation in Massachusetts |date= January 14, 2020 |publisher= Arlington Community Media Inc. |author=Arlington Democrats |via=YouTube }}
+
+{{MassGenCourtDistricts}}
+{{MA General Courts}}
+{{Massachusetts government}}
+
+{{DEFAULTSORT:2019-2020 Massachusetts legislature}}
+[[Category:Political history of Massachusetts]]
+[[Category:Massachusetts legislative sessions]]
+[[Category:2019 U.S. legislative sessions|Massachusetts]]
+[[Category:2019 in Massachusetts]]
+[[Category:2020 U.S. legislative sessions|Massachusetts]]
+[[Category:2020 in Massachusetts]]

@@ -1,0 +1,2366 @@
+{{Short description|192nd Massachusetts General Court}}
+{{Use American English|date=February 2025}}
+{{Use mdy dates|date=January 2025}}
+
+{{Infobox legislative term
+| name = 192nd Massachusetts General Court
+| image = File:Massachusetts state house.jpg
+| caption = [[Massachusetts State House]] (2017)
+| body = [[Massachusetts General Court]]
+| meeting_place = [[Massachusetts State House]]
+| election = [[2020 Massachusetts general election|2020 election]]
+| term_start = {{Start date|2021|01|06}}
+| term_end = {{End date|2023|01|04}}
+| before = [[2019–2020 Massachusetts legislature|191st]]
+| after = [[2023–2024 Massachusetts legislature|193rd]]
+| website = {{URL|https://malegislature.gov/}}
+| chamber1 = [[Massachusetts Senate|Senate]]
+| chamber1_image = File:Massachusetts State House Senate chambers.jpg
+| membership1 = 40
+| control1 = Democratic
+| chamber1_leader1_type = [[President of the Massachusetts Senate|President of the Senate]]
+| chamber1_leader1 = [[Karen Spilka|Karen E. Spilka]]
+| chamber1_leader2_type = Majority Leader
+| chamber1_leader2 = [[Cynthia Stone Creem]]
+| chamber1_leader3_type = President Pro Tempore
+| chamber1_leader3 = [[Will Brownsberger|William N. Brownsberger]]
+| chamber1_leader4_type = Minority Leader
+| chamber1_leader4 = [[Bruce Tarr|Bruce E. Tarr]]
+| chamber2 = [[Massachusetts House of Representatives|House of Representatives]]
+| chamber2_image = File:Massachusetts House of Representatives 01.jpg
+| membership2 = 160
+| control2 = Democratic
+| chamber2_leader1_type = [[List of Speakers of the Massachusetts House of Representatives|Speaker of the House]]
+| chamber2_leader1 = [[Ronald Mariano]]
+| chamber2_leader2_type = Majority Leader
+| chamber2_leader2 = Vacant
+| chamber2_leader3_type = Speaker Pro Tempore
+| chamber2_leader3 = [[Kate Hogan]]
+| chamber2_leader4_type = Minority Leader
+| chamber2_leader4 = [[Bradley Jones Jr.|Bradley H. Jones, Jr.]]
+| session1_start = {{Start date|2021|01|06}}
+| session1_end = {{End date|2022|01|05}}
+| session2_start = {{Start date|2022|01|05}}
+| session2_end = {{Start date|2023|01|04}}
+}}
+The '''192nd Massachusetts General Court''' was a meeting of the legislative branch of the [[Government of Massachusetts|state government]] of [[Massachusetts]]. It consisted of elected members of the [[Massachusetts Senate|Senate]] and [[Massachusetts House of Representatives|House of Representatives]]. It first convened in [[Boston]] at the [[Massachusetts State House]] on January 6, 2021,<ref>{{cite book|date=January 6, 2021|title=Journal of the House|url=https://malegislature.gov/Journal/House/192/01-06-2021|location=Boston|publisher=Office of the Clerk of the House|page=1}}</ref> during the [[Governor of Massachusetts|governorship]] of [[Charlie Baker]]. The 192nd term ended in early 2023. Will Brownsberger, Michael Moran, and Dan Hunt oversaw decennial [[Redistricting in the United States|redistricting]] based on the [[2020 United States census|2020 census]].<ref>{{citation |url=https://www.wbur.org/news/2021/02/15/census-data-delay-redistricting-timeline |title=U.S. Census Data Delay Throws Redistricting Timeline Off Course |date=February 15, 2021 |author=Michael P. Norton |work=Wbur.org }}</ref>
+
+Also in 2021, legislators debated whether or not to increase [[Open government|public access to information]] about their own proceedings.<ref name=transparency>{{citation |work=Boston Globe |title=Months later, Beacon Hill has no agreement on contested transparency rules |author=Emma Platoff |date= July 4, 2021 |url=https://www.bostonglobe.com/2021/07/04/metro/months-later-beacon-hill-has-no-agreement-contested-transparency-rules/ |archiveurl=https://web.archive.org/web/20210705114710/https://www.bostonglobe.com/2021/07/04/metro/months-later-beacon-hill-has-no-agreement-contested-transparency-rules/ |archivedate=July 5, 2021 }}</ref>{{refn|group=nb|"Massachusetts is the only state where the judicial branch, Legislature, and governor’s office all claim exemptions from [[Massachusetts Public Records Law|public records laws]]. The state has ranked toward the bottom nationally on measures of openness and transparency."<ref name=transparency />}} Other notable discussion topics include [[progressive taxation]],<ref>{{citation |archiveurl=https://web.archive.org/web/20210705120052/https://commonwealthmagazine.org/state-government/legislature-passes-fair-share-amendment-again/ |archivedate=July 5, 2021 |url=https://commonwealthmagazine.org/state-government/legislature-passes-fair-share-amendment-again/ |title=Legislature passes Fair Share amendment again |author=Shira Shoenberg |date=June 9, 2021 |work=[[Commonwealthmagazine.org]] }}</ref> the [[Gig worker|gig economy]],<ref>{{citation |work=Boston Globe |author=Matt Stout |url=https://www.bostonglobe.com/2021/06/22/metro/mass-poised-be-ground-zero-high-stakes-gig-economy-battle-potential-ballot-question-looms/ |title=Mass. poised to be 'ground zero' for high-stakes gig economy battle as potential ballot question looms |date=June 22, 2021 }}</ref> [[Climate change mitigation|climate change]],<ref>{{citation |url=https://www.bostonglobe.com/2021/06/27/metro/house-introduces-bill-compel-harvard-divest-fossil-fuels/ |title=House introduces bill to compel Harvard to divest of fossil fuels |author= Kate Lusignan |work=Boston Globe |date= June 27, 2021 }}</ref> spending of [[American Rescue Plan Act of 2021|federal aid]],<ref>{{citation |title=As Pandemic Fades, Massachusetts Lawmakers Take More Active Role |date=July 12, 2021 |author=Steve Brown |url=https://www.wbur.org/news/2021/07/12/governor-charlie-baker-legislature-pandemic |work=Wbur.org }}</ref> [[Driver's licenses in the United States|driver's licenses]],<ref>{{citation |url=https://www.bostonglobe.com/2021/06/23/metro/lawmakers-have-long-considered-drivers-licenses-undocumented-immigrants-is-this-year-bill-passes/ |work=Boston Globe |title=Lawmakers have long considered driver's licenses for undocumented immigrants. Is this the year the bill passes? |author= Jasper Goodman |date=June 23, 2021 }}</ref> [[Animal welfare#Farmed animals|animal welfare]],<ref>{{citation |url=https://www.bostonglobe.com/2021/06/25/metro/warning-coming-egg-mageddon-lawmakers-move-alter-animal-welfare-ballot-measure-passed-by-huge-majority-voters/ |title=Warning of a coming 'Egg-mageddon,' Mass. lawmakers move to alter animal welfare ballot measure passed in 2016 |author= Jasper Goodman |date=June 25, 2021 |work=Boston Globe }}</ref> and [[civil asset forfeiture]].<ref>{{citation |url=https://www.wbur.org/news/2021/08/30/worcester-da-civil-forfeitures-reform-calls |title=Lawmakers Call For Reforms To Civil Forfeiture After WBUR And ProPublica Investigation |date= August 30, 2021 |author1= Shannon Dooling |author2=Saurabh Datar |work=Wbur.org }}</ref>
+
+==Leadership==
+===Senate===
+<ref>{{cite web|url=https://malegislature.gov/Legislators/Leadership/Senate|title=Senate Leadership|date=2021|website=The 192nd General Court of the Commonwealth of Massachusetts|publisher=The General Court of the Commonwealth of Massachusetts|access-date=March 5, 2021}}</ref>
+{| class=wikitable
+! Position
+! Leader
+! District
+! Party
+|-
+! [[President of the Massachusetts Senate|President of the Senate]]
+| [[Karen E. Spilka]]
+|[[Massachusetts Senate's 2nd Middlesex and Norfolk district|Second Middlesex and Norfolk]]
+|rowspan="10" {{party shading/Democratic}} | [[Democratic Party (United States)|Democratic]]
+|-
+! [[Majority Leader]]
+| [[Cynthia Stone Creem]]
+| [[Massachusetts Senate's 1st Middlesex and Norfolk district|First Middlesex and Norfolk]]
+|-
+! [[President pro tempore|President Pro Tempore]]
+| [[William N. Brownsberger]]
+| [[Massachusetts Senate's 2nd Suffolk and Middlesex district|Second Suffolk and Middlesex]]
+|-
+! [[Emeritus|Senate President Emerita]]
+| [[Harriette L. Chandler]]
+| [[Massachusetts Senate's 1st Worcester district|First Worcester]]
+|-
+!rowspan="3" | Assistant [[Majority Leader]]
+| [[Joan Lovely]]
+| [[Massachusetts Senate's 2nd Essex district|Second Essex]]
+|-
+| [[Michael J. Barrett]]
+| [[Massachusetts Senate's 3rd Middlesex district|Third Middlesex]]
+|-
+| [[Sal N. DiDomenico]]
+| [[Massachusetts Senate's Middlesex and Suffolk district|Middlesex and Suffolk]]
+|-
+! Senate [[Majority Whip]]
+| [[Michael F. Rush]]
+| [[Massachusetts Senate's Norfolk and Suffolk district|Norfolk and Suffolk]]
+|-
+! Assistant [[Majority Whip]]
+| [[Julian Cyr]]
+| [[Massachusetts Senate's Cape and Islands district|Cape and Islands]]
+|-
+! Senate [[Ways and Means]] Chair
+| [[Michael J. Rodrigues]]
+| [[Massachusetts Senate's 1st Bristol and Plymouth district|First Bristol and Plymouth]]
+|-
+![[Minority Leader]]
+| [[Bruce Tarr|Bruce E. Tarr]]
+|[[Massachusetts Senate's 1st Essex and Middlesex district|First Essex and Middlesex]]
+|rowspan="3" {{party shading/Republican}} | [[Republican Party (United States)|Republican]]
+|-
+!rowspan="2" | Assistant Minority Leader
+| [[Patrick O'Connor (Massachusetts politician)|Patrick M. O'Connor]]
+| [[Massachusetts Senate's Plymouth and Norfolk district|Plymouth and Norfolk]]
+|-
+|[[Ryan Fattman|Ryan C. Fattman]]
+| [[Massachusetts Senate's Worcester and Norfolk district|Worcester and Norfolk]]
+|}
+
+===House===
+<ref>{{cite web
+ |url= https://malegislature.gov/Legislators/Leadership/House
+ |title= House Leadership
+ |date= 2021
+ |website= The 192nd General Court of the Commonwealth of Massachusetts
+ |publisher= The General Court of the Commonwealth of Massachusetts
+ |access-date= February 12, 2021}}</ref>
+{| class=wikitable
+! Position !! Representative !! Municipality !! Party 
+|-
+| [[List of speakers of the Massachusetts House of Representatives|'''Speaker of the House''']] || |[[Ronald Mariano]]
+|[[Quincy, Massachusetts|Quincy]] || rowspan="10" {{party shading/Democratic}} | [[Massachusetts Democratic Party|Democratic]]
+|-
+|'''[[Majority Leader]]'''
+|
+|
+|-
+|'''Speaker Pro Tempore'''
+| [[Kate Hogan]]
+|[[Stow, Massachusetts|Stow]]
+|-
+|'''Assistant Majority Leader'''
+|[[Michael Moran (Massachusetts politician)|Michael J. Moran]]
+|[[Brighton, Boston|Brighton]]
+|-
+| rowspan="2" | '''Second Assistant Majority Leader'''
+| |[[Joseph Wagner (Massachusetts politician)|Joseph F. Wagner]]
+|[[Chicopee, Massachusetts|Chicopee]]
+|-
+|[[Sarah K. Peake]]
+|[[Provincetown, Massachusetts|Provincetown]]
+|-
+|'''First Division Chair'''
+|[[James J. O'Day]]
+|[[West Boylston, Massachusetts|West Boylston]]
+|-
+|'''Second Division Chair'''
+|[[Ruth B. Balser]]
+|[[Newton, Massachusetts|Newton]]
+|-
+|'''Third Division Chair'''
+|[[Frank A. Moran]]
+|[[Lawrence, Massachusetts|Lawrence]]
+|-
+|'''[[Ways and means committee|House Ways and Means]] Chair'''
+|[[Aaron Michlewitz]]
+|[[Boston]]
+|-
+|'''[[Minority Leader]]'''||[[Bradley Jones Jr.|Bradley H. Jones, Jr.]]|| [[North Reading, Massachusetts|North Reading]] || rowspan="5" {{party shading/Republican}} |[[Massachusetts Republican Party|Republican]]
+|-
+|'''First Assistant Minority Leader'''||[[Kimberly N. Ferguson]]
+|[[Holden, Massachusetts|Holden]]
+|-
+|'''Second Assistant Minority Leader'''||[[Paul K. Frost]]
+|[[Auburn, Massachusetts|Auburn]]
+|-
+|rowspan="2" |'''Third Assistant Minority Leader'''||[[Susan Williams Gifford]]
+|[[Wareham, Massachusetts|Wareham]]
+|-
+|[[F. Jay Barrows]]
+|[[Mansfield, Massachusetts|Mansfield]]
+|}
+
+==Members==
+===Senators===
+[[File:Massachusetts 192nd General Court Senate Composition January 2021.svg|thumb|Senate party composition by municipality at the beginning of the 192nd General Court.]]
+[[File:Massachusetts State Senate January 2021.svg|thumb|State Senate districts by the party of the senator]]
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name <ref>{{citation |author=Commonwealth of Massachusetts, Elections Division |title=2020 State Senate General Election |url=https://electionstats.state.ma.us/elections/search/date:2020-11-03/office_id:9/stage:General |work=Sec.state.ma.us |access-date=December 14, 2020}}</ref>
+! colspan=2 | Party
+! District <ref name=SenateMembers>{{cite web |archive-url= https://web.archive.org/web/20210125235126/https://malegislature.gov/Legislators/Members/Senate |url= https://malegislature.gov/Legislators/Members/Senate |title= Senate Members |work=Malegislature.gov |archive-date= January 25, 2021 }}</ref>
+! Residence
+! Assumed office
+
+|-
+| [[File:Michael J Barrett.jpg|75px]]
+| {{sortname|Michael J.|Barrett}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M3}}[[Massachusetts Senate's 3rd Middlesex district|3rd Middlesex]]
+| [[Lexington, Massachusetts|Lexington]]
+| {{dts|2013}}
+
+|-
+| [[File:Joseph A Boncore.jpg|75px]]
+| {{sortname|Joseph|Boncore}}<br>(''until September 9, 2021'')
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|SM1}}[[Massachusetts Senate's 1st Suffolk and Middlesex district|1st Suffolk and Middlesex]]
+| [[Winthrop, Massachusetts|Winthrop]]
+| {{dts|2016}}*
+
+|-
+| [[File:Michael-D-Brady.jpg|75px]]
+| {{sortname|Michael|Brady|Michael Brady (politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|PBr2}}[[Massachusetts Senate's 2nd Plymouth and Bristol district|2nd Plymouth and Bristol]]
+| [[Brockton, Massachusetts|Brockton]]
+| {{dts|2015}}*
+
+|-
+| [[File:William N. Brownsberger.jpg|75px]]
+| {{sortname|William|Brownsberger}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|SM2}}[[Massachusetts Senate's 2nd Suffolk and Middlesex district|2nd Suffolk and Middlesex]]
+| [[Belmont, Massachusetts|Belmont]]
+| {{dts|2012}}*
+
+|-
+| [[File:Harriette L. Chandler.jpg|75px]]
+| {{sortname|Harriette|Chandler|Harriette L. Chandler}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|W1}}[[Massachusetts Senate's 1st Worcester district|1st Worcester]]
+| [[Worcester, Massachusetts|Worcester]]
+| {{dts|2001}}
+
+|-
+| [[File:Sonia Chang Diaz (1).jpg|75px]]
+| {{sortname|Sonia|Chang-Díaz}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|S2}}[[Massachusetts Senate's 2nd Suffolk district|2nd Suffolk]]
+| [[Boston, Massachusetts|Boston]]
+| {{dts|2009}}
+
+|-
+| [[File:Nick Collins (1).jpg|75px]]
+| {{sortname|Nick|Collins|Nick Collins (politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|S1}}[[Massachusetts Senate's 1st Suffolk district|1st Suffolk]]
+| [[Boston, Massachusetts|Boston]]
+| {{dts|2018}}*
+
+|-
+| [[File:Joanne Comerford.jpg|75px]]
+| {{sortname|Joanne|Comerford|Jo Comerford}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts Senate's Hampshire, Franklin and Worcester district|Hampshire, Franklin and Worcester]]
+| [[Northampton, Massachusetts|Northampton]]
+| {{dts|2019}}
+
+|-
+| [[File:Cynthia S. Creem.jpg|75px]]
+| {{sortname|Cynthia|Creem|Cynthia Stone Creem}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|MN1}}[[Massachusetts Senate's 1st Middlesex and Norfolk district|1st Middlesex and Norfolk]]
+| [[Newton, Massachusetts|Newton]]
+| {{dts|1999}}
+
+|-
+| [[File:Brendan Crighton.jpg|75px]]
+| {{sortname|Brendan|Crighton}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|E3}}[[Massachusetts Senate's 3rd Essex district|3rd Essex]]
+| [[Lynn, Massachusetts|Lynn]]
+| {{dts|2018}}*
+
+|-
+| [[File:John Cronin.jpg|75px]]
+| {{sortname|John|Cronin|John J. Cronin}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|WHdHsM}}[[Massachusetts Senate's Worcester and Middlesex district|Worcester and Middlesex]]
+| [[Lunenburg, Massachusetts|Lunenburg]]
+| {{dts|2021}}
+
+|-
+| [[File:Julian Cyr.jpg|75px]]
+| {{sortname|Julian|Cyr}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| [[Massachusetts Senate's Cape and Islands district|Cape and Islands]]
+| [[Truro, Massachusetts|Truro]]
+| {{dts|2017}}
+
+|-
+| [[File:Sal DiDomenico.jpg|75px]]
+| {{sortname|Sal|DiDomenico}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| [[Massachusetts Senate's Middlesex and Suffolk district|Middlesex and Suffolk]]
+| [[Everett, Massachusetts|Everett]]
+| {{dts|2010}}*
+
+|-
+| [[File:Diana DiZoglio 2021.jpg|75px]]
+| {{sortname|Diana|DiZoglio}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|E1}}[[Massachusetts Senate's 1st Essex district|1st Essex]]
+| [[Methuen, Massachusetts|Methuen]]
+| {{dts|2019}}
+
+|-
+| [[File:Lydia Edwards.jpg|75px]]
+| {{sortname|Lydia|Edwards}} (''since January 20, 2022'')
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|SM1}}[[Massachusetts Senate's First Suffolk and Middlesex district|First Suffolk and Middlesex]]
+| [[Boston, Massachusetts|Boston]]
+| {{dts|2022}}*
+
+|-
+| [[File:James B. Eldridge (State Portrait).jpg|75px]]
+| {{sortname|James|Eldridge|Jamie Eldridge}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|MW}}[[Massachusetts Senate's Middlesex and Worcester district|Middlesex and Worcester]]
+| [[Acton, Massachusetts|Acton]]
+| {{dts|2009}}
+
+|-
+| [[File:Ryan Fattman.jpg|75px]]
+| {{sortname|Ryan|Fattman}}
+| style="background-color:{{party color|Republican Party (United States)}}" |&nbsp;
+| Republican
+| {{hs|WN}}[[Massachusetts Senate's Worcester and Norfolk district|Worcester and Norfolk]]
+| [[Webster, Massachusetts|Webster]]
+| {{dts|2015}}
+
+|-
+| [[File:Massachusetts State Senator Paul R. Feeney.png|75px]]
+| {{sortname|Paul|Feeney}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BrN}}[[Massachusetts Senate's Bristol and Norfolk district|Bristol and Norfolk]]
+| [[Foxborough, Massachusetts|Foxborough]]
+| {{dts|2017}}*<ref>{{cite web|url=https://patch.com/massachusetts/foxborough/feeney-beats-ventura-shortsleeve-state-senate-race/|title=Feeney Beats Ventura, Shortsleeve In State Senate Race |publisher=Patch |author=Daniel Libon |date=October 17, 2017}}</ref>
+
+|-
+| [[File:Barry Finegold.jpg|75px]]
+| {{sortname|Barry|Finegold}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|EM2}}[[Massachusetts Senate's 2nd Essex and Middlesex district|2nd Essex and Middlesex]]
+| [[Andover, Massachusetts|Andover]]
+| {{dts|2019}}
+
+|-
+| [[File:Cindy Friedman.jpg|75px]]
+| {{sortname|Cindy|Friedman}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M4}}[[Massachusetts Senate's 4th Middlesex district|4th Middlesex]]
+| [[Arlington, Massachusetts|Arlington]]
+| {{dts|2017}}*
+
+|-
+| [[File:Anne Gobi.jpg|75px]]
+| {{sortname|Anne|Gobi}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|WHdHsM}}[[Massachusetts Senate's Worcester, Hampden, Hampshire and Middlesex district|Worcester, Hampden, Hampshire and Middlesex]]
+| [[Spencer, Massachusetts|Spencer]]
+| {{dts|2015}}
+
+|-
+| [[File:Adam Gomez.jpg|75px]]
+| {{sortname|Adam|Gomez}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|Hd}}[[Massachusetts Senate's Hampden district|Hampden]]
+| [[Springfield, Massachusetts|Springfield]]
+| {{dts|2021}}
+
+|-
+| [[File:Adam Hinds.jpg|75px]]
+| {{sortname|Adam|Hinds|Adam G. Hinds}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BeHsFHd}}[[Massachusetts Senate's Berkshire, Hampshire, Franklin, and Hampden district|Berkshire, Hampshire, Franklin, and Hampden]]
+| [[Pittsfield, Massachusetts|Pittsfield]]
+| {{dts|2017}}
+
+|-
+| [[File:Patricia Jehlen.jpg|75px]]
+| {{sortname|Patricia|Jehlen|Patricia D. Jehlen}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M2}}[[Massachusetts Senate's 2nd Middlesex district|2nd Middlesex]]
+| [[Somerville, Massachusetts|Somerville]]
+| {{dts|2005}}*
+
+|-
+| [[File:John Keenan.jpg|75px]]
+| {{sortname|John|Keenan|John F. Keenan (state senator)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NP}}[[Massachusetts Senate's Norfolk and Plymouth district|Norfolk and Plymouth]]
+| [[Quincy, Massachusetts|Quincy]]
+| {{dts|2011}}
+
+|-
+| [[File:Edward J Kennedy MA government photo.jpg|75px]]
+| {{sortname|Edward|Kennedy|Edward J. Kennedy}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts 1st Middlesex District|1st Middlesex]]
+| [[Lowell, Massachusetts|Lowell]]
+| {{dts|2019}}
+
+|-
+| [[File:Eric Lesser.jpg|75px]]
+| {{sortname|Eric|Lesser}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts Senate's 1st Hampden and Hampshire district|1st Hampden and Hampshire]]
+| [[Longmeadow, Massachusetts|Longmeadow]]
+| {{dts|2015}}
+
+|-
+| [[File:Jason M. Lewis.jpg|75px]]
+| {{sortname|Jason|Lewis|Jason Lewis (Massachusetts politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|M5}}[[Massachusetts Senate's 5th Middlesex district|5th Middlesex]]
+| [[Winchester, Massachusetts|Winchester]] 
+| {{dts|2014}}*
+
+|-
+| [[File:Joan Lovely.jpg|75px]]
+| {{sortname|Joan|Lovely}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|E2}}[[Massachusetts Senate's 2nd Essex district|2nd Essex]]
+| [[Salem, Massachusetts|Salem]]
+| {{dts|2013}}
+
+|-
+| [[File:Senator-Mark-Montigny-170x200.jpg|75px]]
+| {{sortname|Mark|Montigny}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BrP2}}[[Massachusetts Senate's 2nd Bristol and Plymouth district|2nd Bristol and Plymouth]]
+| [[New Bedford, Massachusetts|New Bedford]]
+| {{dts|1993}}
+
+|-
+| [[File:Michael Moore headshot.jpg|75px]]
+| {{sortname|Michael|Moore|Michael O. Moore}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|W2}}[[Massachusetts Senate's 2nd Worcester district|2nd Worcester]]
+| [[Millbury, Massachusetts|Millbury]]
+| {{dts|2009}}
+
+|-
+| [[File:Susan L. Moran.jpg|75px]]
+| {{sortname|Susan|Moran}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|HdHs2}}[[Massachusetts Senate's Plymouth and Barnstable district|Plymouth and Barnstable]]
+| [[Falmouth, Massachusetts|Falmouth]]
+| {{dts|2020}}*
+
+|-
+| [[File:Plymouth & Norfolk State Senator Patrick M. O'Connor.png|75px]]
+| {{sortname|Patrick|O'Connor|Patrick O'Connor (Massachusetts politician)}}
+| style="background-color:{{party color|Republican Party (United States)}}" |&nbsp;
+| Republican
+| {{hs|PN}}[[Massachusetts Senate's Plymouth and Norfolk district|Plymouth and Norfolk]]
+| [[Weymouth, Massachusetts|Weymouth]]
+| {{dts|2016}}*
+
+|-
+| [[File:Marc Pacheco.jpg|75px]]
+| {{sortname|Marc|Pacheco}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|PBr1}}[[Massachusetts Senate's 1st Plymouth and Bristol district|1st Plymouth and Bristol]]
+| [[Taunton, Massachusetts|Taunton]]
+| {{dts|1993}}
+
+|-
+| [[File:Rebecca L. Rausch.jpg|75px]]
+| {{sortname|Rebecca|Rausch|Becca Rausch}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NBrM}}[[Massachusetts Senate's Norfolk, Bristol and Middlesex district|Norfolk, Bristol and Middlesex]]
+| [[Needham, Massachusetts|Needham]]
+| {{dts|2019}}
+
+|-
+| [[File:Michael Rodrigues.jpg|75px]]
+| {{sortname|Michael|Rodrigues|Michael Rodrigues (politician)}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|BrP1}}[[Massachusetts Senate's 1st Bristol and Plymouth district|1st Bristol and Plymouth]]
+| [[Westport, Massachusetts|Westport]]
+| {{dts|2011}}
+
+|-
+| [[File:Mike Rush.jpg|75px]]
+| {{sortname|Michael|Rush|Mike Rush}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NS}}[[Massachusetts Senate's Norfolk and Suffolk district|Norfolk and Suffolk]]
+| [[Boston, Massachusetts|Boston]]
+| {{dts|2011}}
+
+|-
+| [[File:Karen E. Spilka.jpg|75px]]
+| {{sortname|Karen|Spilka}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|MN2}}[[Massachusetts Senate's 2nd Middlesex and Norfolk district|2nd Middlesex and Norfolk]]
+| [[Ashland, Massachusetts|Ashland]]
+| {{dts|2005}}
+
+|-
+| [[File:Bruce-tarr.jpg|75px]]
+| {{sortname|Bruce|Tarr}}
+| style="background-color:{{party color|Republican Party (United States)}}" |&nbsp;
+| Republican
+| {{hs|EM1}}[[Massachusetts Senate's 1st Essex and Middlesex district|1st Essex and Middlesex]]
+| [[Gloucester, Massachusetts|Gloucester]]
+| {{dts|1995}}
+
+|-
+| [[File:Walter Timilty.jpg|75px]]
+| {{sortname|Walter|Timilty}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp;
+| Democratic
+| {{hs|NBrP}}[[Massachusetts Senate's Norfolk, Bristol and Plymouth district|Norfolk, Bristol and Plymouth]]
+| [[Milton, Massachusetts|Milton]]
+| {{dts|2017}}
+
+|-
+| [[File:John Velis.jpg|75px]]
+| {{sortname|John|Velis}}
+| style="background-color:{{party color|Democratic Party (United States)}}" |&nbsp; 
+| Democratic
+| {{hs|HdHs1}}[[Massachusetts Senate's 2nd Hampden and Hampshire district|2nd Hampden and Hampshire]]
+| [[Westfield, Massachusetts|Westfield]]
+| {{dts|2020}}*
+
+|}
+*<nowiki>*</nowiki>Originally elected in a special election
+
+===Representatives===
+The following is a complete list of Members of the House of Representatives in the 192nd General Court, by district:
+
+====Barnstable, Dukes and Nantucket====
+'''6 Representatives (3 Democrats, 3 Republicans)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name <ref>{{citation |author=Commonwealth of Massachusetts, Elections Division |title=2020 State Representative General Election |url=https://electionstats.state.ma.us/elections/search/date:2020-11-03/office_id:8/stage:General |work=Sec.state.ma.us |access-date=December 14, 2020}}</ref>
+! colspan=2 | Party
+! Residence
+! District <ref name=HouseMembers>{{cite web |archive-url= https://web.archive.org/web/20210125023416/https://malegislature.gov/Legislators/Members/House |url= https://malegislature.gov/Legislators/Members/House |title= House Members |work=Malegislature.gov |archive-date= January 25, 2021 }}</ref>
+! District description
+! First elected
+
+|-
+| 
+| [[Tim Whelan (politician)|Tim Whelan]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Brewster, Massachusetts|Brewster]]
+| [[Massachusetts House of Representatives' 1st Barnstable district|1st Barnstable]]
+| Precinct 1 of Barnstable, precincts 1 and 2 of Brewster, Dennis, and precincts 1–4 and 7 of Yarmouth, [[Barnstable County, Massachusetts|Barnstable County]].
+| [[Massachusetts House of Representatives elections, 2014|2014]]
+
+|-
+| [[File:Kip A. Diggs.jpg|75px]]
+| [[Kip Diggs|Kip A. Diggs]]<ref name=new19>{{citation |url=https://www.masslive.com/politics/2020/11/here-are-the-19-new-senators-and-representatives-joining-the-massachusetts-legislature-in-2021.html |title=Here are the 19 new senators and representatives joining the Massachusetts Legislature in 2021 |date= November 9, 2020 |work= [[Masslive.com]] |author=Chris Lisinski }}</ref>
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Barnstable, Massachusetts|Barnstable]]
+| [[Massachusetts House of Representatives' 2nd Barnstable district|2nd Barnstable]]
+| Precincts 2–10 and 13 of Barnstable, and precincts 5 and 6 of Yarmouth, [[Barnstable County, Massachusetts|Barnstable County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| 
+| [[David Vieira (politician)|David Vieira]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Falmouth, Massachusetts|Falmouth]]
+| [[Massachusetts House of Representatives' 3rd Barnstable district|3rd Barnstable]]
+| Precincts 3–6 of Bourne, precincts 3, 4, 7, 8 and 9 of Falmouth, and Mashpee, [[Barnstable County, Massachusetts|Barnstable County]]
+| [[Massachusetts House of Representatives elections, 2010|2010]]
+
+|-
+| [[File:Sarah K. Peake.jpg|75px]]
+| [[Sarah K. Peake]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Provincetown, Massachusetts|Provincetown]]
+| [[Massachusetts House of Representatives' 4th Barnstable district|4th Barnstable]]
+| Precinct 3 of Brewster, Chatham, Eastham, Harwich, Orleans, Provincetown, Truro and Wellfleet, [[Barnstable County, Massachusetts|Barnstable County]]
+| [[Massachusetts House of Representatives elections, 2006|2006]]
+
+|-
+| 
+| [[Steven Xiarhos]]<ref name=new19 />
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Barnstable, Massachusetts|Barnstable]]
+| [[Massachusetts House of Representatives' 5th Barnstable district|5th Barnstable]]
+| Precincts 11 and 12, of Barnstable, precincts 1, 2, and 7 of Bourne, and Sandwich, [[Barnstable County, Massachusetts|Barnstable County]];<br/>Precinct 9 of Plymouth, [[Plymouth County, Massachusetts|Plymouth County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Dylan A. Fernandes.jpg|75px]]
+| [[Dylan A. Fernandes]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Falmouth, Massachusetts|Falmouth]]
+| [[Massachusetts House of Representatives' Barnstable, Dukes and Nantucket district|Barnstable, Dukes and Nantucket]]
+| Precincts 1, 2, 5 and 6, of Falmouth, in [[Barnstable County, Massachusetts|Barnstable County]];<br/>Chilmark, Edgartown, Aquinnah, Gosnold, Oak Bluffs, Tisbury and West Tisbury, all in [[Dukes County, Massachusetts|Dukes County]];<br/>Nantucket, [[Nantucket County, Massachusetts|Nantucket County]]
+| [[Massachusetts House of Representatives elections, 2016|2016]]
+|}
+
+====Berkshire====
+'''4 Representatives (4 Democrats)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:John Barrett III.jpg|75px]]
+| [[John Barrett (Massachusetts politician)|John Barrett, III]]<ref>{{cite news|url=http://www.berkshireeagle.com/stories/john-barrett-iii-wins-1st-berkshire-district-seat-in-statehouse,523995|title=John Barrett III wins 1st Berkshire District seat in Statehouse|work=[[the Berkshire Eagle]]|last= Palpini |first= Kristin |date=November 7, 2017}}</ref>
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[North Adams, Massachusetts|North Adams]]
+| [[Massachusetts House of Representatives' 1st Berkshire district|1st Berkshire]]
+| Adams, Cheshire, Clarksburg, Florida, Hancock, Lanesborough, New Ashford, North Adams, and Williamstown, all in [[Berkshire County, Massachusetts|Berkshire County]];
+| 2017
+
+|-
+| [[File:Paul W. Mark.jpg|75px]]
+| [[Paul W. Mark]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Peru, Massachusetts|Peru]]
+| [[Massachusetts House of Representatives' 2nd Berkshire district|2nd Berkshire]]
+| Dalton, Hinsdale, Peru, Savoy and Windsor, and precinct B of ward 1, of Pittsfield, [[Berkshire County, Massachusetts|Berkshire County]];<br/>Bernardston, Charlemont, Colrain, Greenfield, Hawley, Heath, Leyden, Monroe, Northfield, and Rowe, [[Franklin County, Massachusetts|Franklin County]]
+| [[Massachusetts House of Representatives elections, 2010|2010]]
+
+|-
+| [[File:Tricia Farley-Bouvier.jpg|75px]]
+| [[Tricia Farley-Bouvier]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Pittsfield, Massachusetts|Pittsfield]]
+| [[Massachusetts House of Representatives' 3rd Berkshire district|3rd Berkshire]]
+| Precinct A of ward 1, all precincts of wards 2–7, of Pittsfield, [[Berkshire County, Massachusetts|Berkshire County]]
+| 2011
+
+|-
+| [[File:William Smitty Pignatelli.jpeg |75px]]
+| [[William "Smitty" Pignatelli]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Lenox, Massachusetts|Lenox]]
+| [[Massachusetts House of Representatives' 4th Berkshire district|4th Berkshire]]
+| Alford, Becket, Egremont, Great Barrington, Lee, Lenox, Monterey, Mount Washington, New Marlborough, Otis, Richmond, Sandisfield, Sheffield, Stockbridge, Tyringham, Washington, and West Stockbridge, [[Berkshire County, Massachusetts|Berkshire County]];<br/>Blandford, Russell, and Tolland, [[Hampden County, Massachusetts|Hampden County]]
+| [[Massachusetts House of Representatives elections, 2002|2002]]
+|}
+
+====Bristol====
+'''14 Representatives (11 Democrats, 3 Republicans)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:F. Jay Barrows.jpg|75px]]
+| [[F. Jay Barrows]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Mansfield, Massachusetts|Mansfield]]
+| [[Massachusetts House of Representatives' 1st Bristol district|1st Bristol]]
+| Foxborough, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Precincts 2, 3 and 6, of Mansfield, and precincts 3, 4 and 5, of Norton, [[Bristol County, Massachusetts|Bristol County]]
+| [[Massachusetts House of Representatives elections, 2006|2006]]
+
+|-
+| [[File:James K. Hawkins.jpg|75px]]
+| [[James K. Hawkins]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Attleboro, Massachusetts|Attleboro]]
+| [[Massachusetts House of Representatives' 2nd Bristol district|2nd Bristol]]
+| Wards 1 and 2, precinct A of ward 3, and Wards 4, 5 and 6, of Attleboro, [[Bristol County, Massachusetts|Bristol County]]
+| 2018
+
+|-
+| [[File:Carol A. Doherty.jpg|75px]]
+| [[Carol Doherty|Carol A. Doherty]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Taunton, Massachusetts|Taunton]]
+| [[Massachusetts House of Representatives' 3rd Bristol district|3rd Bristol]]
+| Precinct 6 of Easton, and precinct A of ward 3, and all precincts in wards 1, 2, 5, 7 and 8, of Taunton, [[Bristol County, Massachusetts|Bristol County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Steven S. Howitt.jpg|75px]]
+| [[Steven S. Howitt]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Seekonk, Massachusetts|Seekonk]]
+| [[Massachusetts House of Representatives' 4th Bristol district|4th Bristol]]
+| Precincts 1 and 2 of Norton, Rehoboth and Seekonk, and precincts 4 and 5, of Swansea, [[Bristol County, Massachusetts|Bristol County]]
+| [[Massachusetts House of Representatives elections, 2010|2010]]
+
+|-
+| [[File:Patricia A. Haddad.jpg|75px]]
+| [[Patricia A. Haddad]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Somerset, Massachusetts|Somerset]]
+| [[Massachusetts House of Representatives' 5th Bristol district|5th Bristol]]
+| Dighton and Somerset, precincts 1, 2 and 3 of Swansea, and ward 6 of Taunton, [[Bristol County, Massachusetts|Bristol County]]
+| [[Massachusetts House of Representatives elections, 2000|2000]]
+
+|-
+| [[File:Carole A. Fiola.jpg|75px]]
+| [[Carole A. Fiola]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Fall River, Massachusetts|Fall River]]
+| [[Massachusetts House of Representatives' 6th Bristol district|6th Bristol]]
+| Precincts B and C of ward 5, precinct C of ward 6, all precincts of wards 7, 8, and 9, of Fall River, and precinct 1, of Freetown, [[Bristol County, Massachusetts|Bristol County]]
+| 2012
+|-
+| 
+| [[Alan Silvia]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Fall River, Massachusetts|Fall River]]
+| [[Massachusetts House of Representatives' 7th Bristol district|7th Bristol]]
+| Precincts B and C of ward 1, ward 2, ward 3, ward 4, and precinct A of ward 5, of Fall River, [[Bristol County, Massachusetts|Bristol County]]
+| 2012
+
+|-
+| 
+| [[Paul Schmid]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Westport, Massachusetts|Westport]]
+| [[Massachusetts House of Representatives' 8th Bristol district|8th Bristol]]
+| Precinct A of ward 1, precincts A and B of ward 6 of Fall River, precincts 2 and 3 of Freetown, precincts D, E and F of ward 1 of New Bedford, and Westport, [[Bristol County, Massachusetts|Bristol County]]
+| [[Massachusetts House of Representatives elections, 2010|2010]]
+
+|-
+| [[File:Christopher M. Markey.jpg|75px]]
+| [[Christopher M. Markey]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Dartmouth, Massachusetts|Dartmouth]]
+| [[Massachusetts House of Representatives' 9th Bristol district|9th Bristol]]
+| Dartmouth, and precincts D, E and F of ward 3, of New Bedford, [[Bristol County, Massachusetts|Bristol County]]
+| [[Massachusetts House of Representatives elections, 2010|2010]]
+
+|-
+| [[File:1995 William Straus Massachusetts House of Representatives.png|75px]]
+| [[William M. Straus]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Mattapoisett, Massachusetts|Mattapoisett]]
+| [[Massachusetts House of Representatives' 10th Bristol district|10th Bristol]]
+| Fairhaven, and precinct A of ward 3, and precinct D and E of ward 4, of New Bedford, [[Bristol County, Massachusetts|Bristol County]];<br/>Marion, Mattapoisett and Rochester, [[Plymouth County, Massachusetts|Plymouth County]]
+| [[Massachusetts House of Representatives elections, 1992|1992]]
+
+|-
+| [[File:Christopher Hendricks.jpg|75px]]
+| [[Christopher Hendricks]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[New Bedford, Massachusetts|New Bedford]]
+| [[Massachusetts House of Representatives' 11th Bristol district|11th Bristol]]
+| Acushnet, precincts A, B, and C, of ward 1 and all precincts of ward 2, and precincts B and C of ward 3, of New Bedford, [[Bristol County, Massachusetts|Bristol County]]
+| 2018
+
+|-
+| [[File:Norman J. Orrall.jpg|75px]]
+| [[Norman J. Orrall]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Lakeville, Massachusetts|Lakeville]]
+| [[Massachusetts House of Representatives' 12th Bristol district|12th Bristol]]
+| Berkley, precinct B of ward 3 and ward 4, of Taunton, [[Bristol County, Massachusetts|Bristol County]];<br/>Lakeville, and precincts 2, 4 and 5 of Middleborough, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2018
+
+|-
+| [[File:Antonio Cabral.jpg|75px]]
+| [[Antonio F. D. Cabral]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[New Bedford, Massachusetts|New Bedford]]
+| [[Massachusetts House of Representatives' 13th Bristol district|13th Bristol]]
+| Precincts A, B, C and F of ward 4, and wards 5 and 6, of New Bedford, [[Bristol County, Massachusetts|Bristol County]]
+| [[Massachusetts House of Representatives elections, 1990|1990]]
+
+|-
+| 
+| [[Adam Scanlon]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[North Attleborough, Massachusetts|North Attleborough]]
+| [[Massachusetts House of Representatives' 14th Bristol district|14th Bristol]]
+| Precinct B of ward 3, of Attleboro, precincts 1 and 5, of Mansfield, North Attleborough, [[Bristol County, Massachusetts|Bristol County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|}
+
+====Essex====
+'''18 Representatives (15 Democrats, 3 Republicans)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| 
+| ''Vacant''
+| 
+| 
+| 
+| [[Massachusetts House of Representatives' 1st Essex district|1st Essex]]
+| Amesbury and Salisbury, and Newburyport, [[Essex County, Massachusetts|Essex County]]
+|
+|-
+| [[File:Lenny Mirra.jpg|75px]]
+| [[Lenny Mirra]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[West Newbury, Massachusetts|West Newbury]]
+| [[Massachusetts House of Representatives' 2nd Essex district|2nd Essex]]
+| Precincts 2 and 3 of Boxford, Georgetown, Groveland, precinct 3 of ward 4 and precinct 3 of ward 7, of Haverhill, and Merrimac, Newbury, and West Newbury, [[Essex County, Massachusetts|Essex County]]
+| 2012
+
+|-
+| 
+| [[Andy Vargas]]<ref>{{cite news|url=http://www.whav.net/cms/andy-vargas-triumphs-over-shaun-toohey-in-haverhill-state-representative-race/|title=UPDATE: Andy Vargas Triumphs Over Shaun Toohey in Haverhill State Representative Race|work=[[WHAV]]|last= Corneau |first= Allison |date=November 7, 2017}}</ref>
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Haverhill, Massachusetts|Haverhill]] 
+| [[Massachusetts House of Representatives' 3rd Essex district|3rd Essex]]
+| Ward 1, precinct 3 of ward 2, ward 3, precincts 1 and 2 of ward 4, precincts 1 and 3 of ward 5, and ward 6, of Haverhill, [[Essex County, Massachusetts|Essex County]]
+| 2017
+
+|-
+| [[File:Jamie Zahlaway Belsito.jpg|75px]]
+| [[Jamie Belsito|Jamie Zahlaway Belsito]]
+| style="background-color:{{party color|Democratic Party (United States)}}" |
+| Democratic
+| [[Topsfield, Massachusetts|Topsfield]]
+| [[Massachusetts House of Representatives' 4th Essex district|4th Essex]]
+| Hamilton, Ipswich, Manchester-by-the-Sea, Rowley, Topsfield, and Wenham, [[Essex County, Massachusetts|Essex County]]
+| 2021
+
+|-
+| [[File:Ann-Margaret Ferrante.jpg|75px]]
+| [[Ann-Margaret Ferrante]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Gloucester, Massachusetts|Gloucester]]
+| [[Massachusetts House of Representatives' 5th Essex district|5th Essex]]
+| Essex and Rockport, and Gloucester, [[Essex County, Massachusetts|Essex County]]
+| 2008
+
+|-
+| [[File:Jerald A. Parisella.jpg|75px]]
+| [[Jerald A. Parisella]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Beverly, Massachusetts|Beverly]]
+| [[Massachusetts House of Representatives' 6th Essex district|6th Essex]]
+| Beverly, [[Essex County, Massachusetts|Essex County]]
+| 2010
+
+|-
+| 
+| [[Paul Tucker (politician)|Paul Tucker]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Salem, Massachusetts|Salem]]
+| [[Massachusetts House of Representatives' 7th Essex district|7th Essex]]
+| Salem, [[Essex County, Massachusetts|Essex County]]
+| 2014
+
+|-
+| [[File:Lori A. Ehrlich.jpg|75px]]
+| [[Lori A. Ehrlich]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Marblehead, Massachusetts|Marblehead]]
+| [[Massachusetts House of Representatives' 8th Essex district|8th Essex]]
+| Precinct 4 of ward 3, and precinct 4 of ward 4, of Lynn, and Marblehead and Swampscott, [[Essex County, Massachusetts|Essex County]]
+| 2006
+
+|-
+| 
+| [[Donald Wong]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Saugus, Massachusetts|Saugus]]
+| [[Massachusetts House of Representatives' 9th Essex district|9th Essex]]
+| Precincts 1 and 2 of ward 1, of Lynn, and precincts 1, 2, 4–9, of Saugus, [[Essex County, Massachusetts|Essex County]];<br/>Precincts 1, 2, 3 and 7, of Wakefield, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2010
+
+|-
+| [[File:Dan Cahill.jpg|75px]]
+| [[Daniel Cahill]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Lynn, Massachusetts|Lynn]]
+| [[Massachusetts House of Representatives' 10th Essex district|10th Essex]]
+| Precincts 3 and 4 of Ward 1, Ward 2, Precincts 1, 2 and 3 of Ward 3, Precincts 1 and 2 of Ward 4, and Precincts 2 and 3 of Ward 5, of Lynn. 
+| 2016
+
+|-
+| [[File:Peter Capano.jpg|75px]]
+| [[Peter Capano]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic 
+| [[Lynn, Massachusetts|Lynn]]
+| [[Massachusetts House of Representatives' 11th Essex district|11th Essex]]
+| Precinct 3 of ward 4, precincts 1 and 4 of ward 5, wards 6 and 7, of Lynn, and Nahant, [[Essex County, Massachusetts|Essex County]]
+| 2018
+
+|-
+| [[File:1987 Thomas P Walsh Massachusetts House of Representatives.png|75px]]
+| [[Thomas Walsh (Massachusetts politician)|Thomas Walsh]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Peabody, Massachusetts|Peabody]]
+| [[Massachusetts House of Representatives' 12th Essex district|12th Essex]]
+| Wards 1–4 and precincts 1 and 3 of ward 5 of Peabody, [[Essex County, Massachusetts|Essex County]]
+| 2016<br>1986
+
+|-
+| [[File:Sally P. Kerans.jpg|75px]]
+| [[Sally P. Kerans]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Danvers, Massachusetts|Danvers]]
+| [[Massachusetts House of Representatives' 13th Essex district|13th Essex]]
+| Danvers, precinct 2 of Middleton and, precinct 2 of ward 5 and ward 6, of Peabody, [[Essex County, Massachusetts|Essex County]]
+| [[2020 Massachusetts House of Representatives election|2020]]<br>[[Massachusetts House of Representatives elections, 1990|1990]]
+
+|-
+| [[File:Christina A. Minicucci.jpg|75px]]
+| [[Christina A. Minicucci]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[North Andover, Massachusetts|North Andover]]
+| [[Massachusetts House of Representatives' 14th Essex district|14th Essex]]
+| Precinct 2 of ward 7 in Haverhill, precincts 1 and 3 of ward A and precinct 1 of ward F, of Lawrence, precincts 3, 7, and 10 of Methuen, and precincts 1–5 of North Andover, [[Essex County, Massachusetts|Essex County]]
+| 2018
+
+|-
+| [[File:Linda Dean Campbell.jpg|75px]]
+| [[Linda Dean Campbell]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Methuen, Massachusetts|Methuen]]
+| [[Massachusetts House of Representatives' 15th Essex district|15th Essex]]
+| Precincts 1 and 2 of ward 2, precinct 2 of ward 5 and precinct 1 of ward 7 in Haverhill and precincts 1, 4, 5, 6, 8–12 of Methuen, [[Essex County, Massachusetts|Essex County]]
+| 2006
+
+|-
+| [[File:Marcos A. Devers.jpg|75px]]
+| [[Marcos A. Devers]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Lawrence, Massachusetts|Lawrence]]
+| [[Massachusetts House of Representatives' 16th Essex district|16th Essex]]
+| Precincts 2 and 4 of ward A, ward B, precinct 4 of ward C, precincts 2, 3 and 4 of ward E, and precincts 2, 3 and 4 of ward F, of Lawrence, [[Essex County, Massachusetts|Essex County]]
+| 2018<br>2010
+
+|-
+| [[File:Frank A. Moran.jpg|75px]]
+| [[Frank A. Moran]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Lawrence, Massachusetts|Lawrence]]
+| [[Massachusetts House of Representatives' 17th Essex district|17th Essex]]
+| Precincts 2, 3 and 4, of Andover, precincts 1, 2 and 3, of ward C, ward D, and precinct 1 of ward E, of Lawrence, and precinct 2 in Methuen, [[Essex County, Massachusetts|Essex County]]
+| 2012
+
+|-
+| [[File:Tram Nguyen headshot.jpg|75px]]
+| [[Tram Nguyen]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Andover, Massachusetts|Andover]]
+| [[Massachusetts House of Representatives' 18th Essex district|18th Essex]]
+| Precincts 1, 5–9, of Andover, precinct 1, of Boxford and precincts 6, 7 and 8, of North Andover, [[Essex County, Massachusetts|Essex County]];<br/>Precincts 3 and 3A of Tewksbury, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2018
+|}
+
+====Franklin====
+'''2 Representatives (1 Democrat, 1 Unenrolled)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:Natalie Blais.jpg|75px]]
+| [[Natalie M. Blais]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Sunderland, Massachusetts|Sunderland]]
+| [[Massachusetts House of Representatives' 1st Franklin district|1st Franklin]]
+| Chester, [[Hampden County, Massachusetts|Hampden County]];<br/>Ashfield, Buckland, Conway, Deerfield, Leverett, Montague, Shelburne, Shutesbury, Sunderland, and Whately, [[Franklin County, Massachusetts|Franklin County]];<br/>Chesterfield, Cummington, Goshen, Huntington, Middlefield, Plainfield, Williamsburg, and Worthington, [[Hampshire County, Massachusetts|Hampshire County]]
+| 2018
+
+|-
+| [[File:2014 Susannah Whipps Lee.jpg|75px]]
+| [[Susannah Whipps]]
+| style="background-color:{{party color|Independent (United States)}}" | 
+| Unenrolled
+| [[Athol, Massachusetts|Athol]]
+| [[Massachusetts House of Representatives' 2nd Franklin district|2nd Franklin]]
+| Erving, Gill, New Salem, Orange, Warwick, and Wendell, [[Franklin County, Massachusetts|Franklin County]];<br/>Precinct A of Belchertown, [[Hampshire County, Massachusetts|Hampshire County]];<br/>Athol, Petersham, Phillipston, Royalston, and Templeton [[Worcester County, Massachusetts|Worcester County]]
+| 2015
+|}
+
+====Hampden====
+'''12 Representatives (9 Democrats, 3 Republicans)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:2005 Todd Smola Massachusetts House of Representatives.png|75px]]
+| [[Todd Smola]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Palmer, Massachusetts|Palmer]]
+| [[Massachusetts House of Representatives' 1st Hampden district|1st Hampden]]
+| Brimfield, Holland, Palmer and Wales, [[Hampden County, Massachusetts|Hampden County]];<br/>Precincts B and C, in Ware, [[Hampshire County, Massachusetts|Hampshire County]];<br/>Sturbridge and Warren, [[Worcester County, Massachusetts|Worcester County]]
+| 2004
+
+|-
+| [[File:Brian Ashe.jpg|75px]]
+| [[Brian M. Ashe]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Longmeadow, Massachusetts|Longmeadow]]
+| [[Massachusetts House of Representatives' 2nd Hampden district|2nd Hampden]]
+| Precincts 2, 3 and 4, of East Longmeadow, Hampden, Longmeadow and Monson, [[Hampden County, Massachusetts|Hampden County]]
+| 2008
+
+|-
+| [[File:Nicholas A. Boldyga.jpg|75px]]
+| [[Nicholas A. Boldyga]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Southwick, Massachusetts|Southwick]]
+| [[Massachusetts House of Representatives' 3rd Hampden district|3rd Hampden]]
+| Agawam, Granville and Southwick, [[Hampden County, Massachusetts|Hampden County]]
+| 2011
+
+|-
+| [[File:Kelly Pease.jpg|75px]]
+| [[Kelly Pease|Kelly W. Pease]]<ref name=new19 />
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Westfield, Massachusetts|Westfield]]
+| [[Massachusetts House of Representatives' 4th Hampden district|4th Hampden]]
+| Westfield, [[Hampden County, Massachusetts|Hampden County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Patricia A. Duffy.jpg|75px]]
+| [[Patricia Duffy|Patricia A. Duffy]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Holyoke, Massachusetts|Holyoke]]
+| [[Massachusetts House of Representatives' 5th Hampden district|5th Hampden]]
+| Holyoke, [[Hampden County, Massachusetts|Hampden County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Michael J. Finn.jpg|75px]]
+| [[Michael J. Finn]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[West Springfield, Massachusetts|West Springfield]]
+| [[Massachusetts House of Representatives' 6th Hampden district|6th Hampden]]
+| Precinct A of ward 2, precinct A of ward 3, precinct A of ward 4, of Chicopee, precinct E of ward 2 of Springfield, and West Springfield, [[Hampden County, Massachusetts|Hampden County]]
+| 2011
+
+|-
+| [[File:Jacob R. Oliveira.jpg|75px]]
+| [[Jacob Oliveira|Jacob R. Oliveira]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Ludlow, Massachusetts|Ludlow]]
+| [[Massachusetts House of Representatives' 7th Hampden district|7th Hampden]]
+| Precinct B of ward 6, of Chicopee, Ludlow, precincts E, F and G of ward 8, of Springfield, [[Hampden County, Massachusetts|Hampden County]];<br/>Precincts B, C, and D, of Belchertown, [[Hampshire County, Massachusetts|Hampshire County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Joseph F. Wagner.jpg|75px]]
+| [[Joseph Wagner (Massachusetts politician)|Joseph Wagner]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Chicopee, Massachusetts|Chicopee]]
+| [[Massachusetts House of Representatives' 8th Hampden district|8th Hampden]]
+| Ward 1, precinct B of ward 2, precinct B of ward 3, precinct B of ward 4, precinct B of ward 5, precinct A of ward 6, wards 7, 8 and 9, of Chicopee, [[Hampden County, Massachusetts|Hampden County]]
+| 1990
+
+|-
+| 
+| [[Orlando Ramos]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Springfield, Massachusetts|Springfield]]
+| [[Massachusetts House of Representatives' 9th Hampden district|9th Hampden]]
+| Precincts A, B, C, D, F and G of ward 2, precincts C, D, G and H of ward 5, precincts F and H of ward 7, and precincts A, B, D and H of ward 8, of Springfield, and precinct A of ward 5 of Chicopee, [[Hampden County, Massachusetts|Hampden County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Carlos González.jpg|75px]]
+| [[Carlos González (American politician)|Carlos González]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Springfield, Massachusetts|Springfield]]
+| [[Massachusetts House of Representatives' 10th Hampden district|10th Hampden]]
+| Ward 1, precincts B, C, D, E, F, G and H of ward 3, and precincts A, B and F of ward 6, of Springfield, in [[Hampden County, Massachusetts|Hampden County]]
+| 2015
+
+|-
+| 
+| [[Bud Williams]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Springfield, Massachusetts|Springfield]]
+| [[Massachusetts House of Representatives' 11th Hampden district|11th Hampden]]
+| Precinct H of ward 2, precinct A of ward 3, ward 4, precincts A, B, E and F of ward 5, precinct E of ward 6, precinct A of ward 7, and precinct C of ward 8, of Springfield, in [[Hampden County, Massachusetts|Hampden County]]
+| 2017
+
+|-
+| 
+| [[Angelo Puppolo]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Springfield, Massachusetts|Springfield]]
+| [[Massachusetts House of Representatives' 12th Hampden district|12th Hampden]]
+| Precinct 1, of East Longmeadow, precincts C, D, G and H of ward 6, precincts B, C, D, E and G of ward 7, of Springfield, and Wilbraham, all in [[Hampden County, Massachusetts|Hampden County]]
+| 2006
+|}
+
+====Hampshire====
+'''3 Representatives (3 Democrats)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| 
+| [[Lindsay Sabadosa]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Northampton, Massachusetts|Northampton]] 
+| [[Massachusetts House of Representatives' 1st Hampshire district|1st Hampshire]]
+| Montgomery, in [[Hampden County, Massachusetts|Hampden County]];<br/>Hatfield, Northampton, Southampton and Westhampton, [[Hampshire County, Massachusetts|Hampshire County]]
+| 2018
+
+|-
+| [[File:Daniel R. Carey.jpg|75px]]
+| [[Daniel R. Carey]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Easthampton, Massachusetts|Easthampton]]
+| [[Massachusetts House of Representatives' 2nd Hampshire district|2nd Hampshire]]
+| Easthampton, precinct 2 of Granby, Hadley and South Hadley, [[Hampshire County, Massachusetts|Hampshire County]]
+| 2018
+
+|-
+| [[File:Mindy Domb.jpg|75px]]
+| [[Mindy Domb]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Amherst, Massachusetts|Amherst]]
+| [[Massachusetts House of Representatives' 3rd Hampshire district|3rd Hampshire]]
+| Amherst, precinct 1 of Granby and Pelham, [[Hampshire County, Massachusetts|Hampshire County]]
+| 2018
+|}
+
+====Middlesex====
+'''37 Representatives (34 Democrats, 3 Republicans)'''
+
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:Sheila Harrington.jpg|75px]]
+| [[Sheila C. Harrington]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Groton, Massachusetts|Groton]]
+| [[Massachusetts House of Representatives' 1st Middlesex district|1st Middlesex]]
+| Ashby, Dunstable, Groton, Pepperell, Townsend, and precinct 1 of Ayer, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2010
+
+|-
+| [[File:James Arciero.jpg|75px]]
+| [[James Arciero]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Westford, Massachusetts|Westford]]
+| [[Massachusetts House of Representatives' 2nd Middlesex district|2nd Middlesex]]
+| Precincts 5, 7 and 8, of Chelmsford and Littleton and Westford, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2009
+
+|-
+| [[File:Kate Hogan.jpg|75px]]
+| [[Kate Hogan]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Stow, Massachusetts|Stow]]
+| [[Massachusetts House of Representatives' 3rd Middlesex district|3rd Middlesex]]
+| Hudson, Maynard and Stow, all in [[Middlesex County, Massachusetts|Middlesex County]];<br/>Bolton, [[Worcester County, Massachusetts|Worcester County]]
+| 2009
+
+|-
+| [[File:Danielle W. Gregoire.jpg|75px]]
+| [[Danielle W. Gregoire]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Marlborough, Massachusetts|Marlborough]]
+| [[Massachusetts House of Representatives' 4th Middlesex district|4th Middlesex]]
+| Precinct 1 of ward 2, wards 3–6, and precinct 2 of ward 7, of Marlborough, [[Middlesex County, Massachusetts|Middlesex County]];<br/>Precincts 1 and 3 of Northborough, and precincts 1 and 3 of Westborough, [[Worcester County, Massachusetts|Worcester County]]
+| 2009-2011 <br> 2013
+
+|-
+| [[File:David Linsky portrait.jpg|75px]]
+| [[David Paul Linsky]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Natick, Massachusetts|Natick]]
+| [[Massachusetts House of Representatives' 5th Middlesex district|5th Middlesex]]
+| Natick and Sherborn, [[Middlesex County, Massachusetts|Middlesex County]];<br/>Precincts 2 and 3, of Millis, [[Norfolk County, Massachusetts|Norfolk County]]
+| 1999
+
+|-
+| 
+| [[Maria Robinson]]
+| style="background-color:{{party color|Democratic Party (United States)}}" |
+| Democratic
+| [[Framingham, Massachusetts|Framingham]]
+| [[Massachusetts House of Representatives' 6th Middlesex district|6th Middlesex]]
+| Precincts 1, 2, 4–7, 9–12 and 15, of Framingham, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2018
+
+|-
+| [[File:Jack Patrick Lewis.jpg|75px]]
+| [[Jack Patrick Lewis]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Ashland, Massachusetts|Ashland]]
+| [[Massachusetts House of Representatives' 7th Middlesex district|7th Middlesex]]
+| Ashland, and precincts 8, 13, 14, 16, 17 and 18, of Framingham, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2017
+
+|-
+| [[File:Carolyn C. Dykema.jpg|75px]]
+| [[Carolyn C. Dykema]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Holliston, Massachusetts|Holliston]]
+| [[Massachusetts House of Representatives' 8th Middlesex district|8th Middlesex]]
+| Holliston and Hopkinton, [[Middlesex County, Massachusetts|Middlesex County]];<br/>Southborough, and precinct 2, of Westborough, [[Worcester County, Massachusetts|Worcester County]]
+| 2009
+
+|-
+| [[File:2003 Thomas Stanley Massachusetts House of Representatives.png|75px]]
+| [[Thomas M. Stanley]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Waltham, Massachusetts|Waltham]]
+| [[Massachusetts House of Representatives' 9th Middlesex district|9th Middlesex]]
+| Lincoln, and wards 1, 2 and 3, precinct 1 of ward 4, precinct 2 of ward 5, precinct 1 of ward 6, and precinct 1 of ward 7, of Waltham, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2001
+
+|-
+| [[File:John J. Lawn.jpg|75px]]
+| [[John J. Lawn, Jr.]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Watertown, Massachusetts|Watertown]] 
+| [[Massachusetts House of Representatives' 10th Middlesex district|10th Middlesex]]
+| Precinct 1 and 4 of ward 1 of Newton, precinct 2 of ward 4, precinct 1 of ward 5, precinct 2 of ward 6, precinct 2 of ward 7, and wards 8 and 9, of Waltham, and precincts 10, 11 and 12, of Watertown, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2011
+
+|-
+| [[File:Kay Khan.jpg|75px]]
+| [[Kay Khan]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Newton, Massachusetts|Newton]]
+| [[Massachusetts House of Representatives' 11th Middlesex district|11th Middlesex]]
+| Precincts 2 and 3 of ward 1, ward 2, ward 3, ward 4, and precinct 2 of ward 7, of Newton, [[Middlesex County, Massachusetts|Middlesex County]]
+| 1995
+
+|-
+| [[File:Ruth Balser.jpg|75px]]
+| [[Ruth B. Balser]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Newton, Massachusetts|Newton]]
+| [[Massachusetts House of Representatives' 12th Middlesex district|12th Middlesex]]
+| Ward 5, ward 6, precincts 1, 3 and 4 of ward 7, and all precincts of ward 8, of Newton, [[Middlesex County, Massachusetts|Middlesex County]]
+| 1999
+
+|-
+| [[File:Carmine Lawrence Gentile.jpg|75px]]
+| [[Carmine Lawrence Gentile]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Sudbury, Massachusetts|Sudbury]]
+| [[Massachusetts House of Representatives' 13th Middlesex district|13th Middlesex]]
+| Precinct 3 in Framingham, ward 1, precinct 2 of ward 2, and precinct 1 of ward 7 in Marlborough, Sudbury, precincts 1, 2 and 3 of Wayland, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2015
+|-
+| [[File:State Representative, Dr. Tami L. Gouveia.jpg|75px]]
+| [[Tami L. Gouveia]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Acton, Massachusetts|Acton]]
+| [[Massachusetts House of Representatives' 14th Middlesex district|14th Middlesex]]
+| Precincts 1, 2 and 6, of Acton, Carlisle and Concord, and precincts 1 and 9, of Chelmsford, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2018
+
+|-
+| [[File:Michelle Ciccolo.jpg|75px]]
+| [[Michelle Ciccolo|Michelle L. Ciccolo]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Lexington, Massachusetts|Lexington]]
+| [[Massachusetts House of Representatives' 15th Middlesex district|15th Middlesex]]
+| Lexington, and Wards 1 and 7, of Woburn, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2018
+
+|-
+| 
+| ''Vacant''
+| 
+| 
+| 
+| [[Massachusetts House of Representatives' 16th Middlesex district|16th Middlesex]]
+| Precincts 2, 3 and 6, of Chelmsford, wards 5, 6 and 9, of Lowell, [[Middlesex County, Massachusetts|Middlesex County]]
+|
+|-
+| [[File:Vanna Howard.jpg|75px]]
+| [[Vanna Howard]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Lowell, Massachusetts|Lowell]]
+| [[Massachusetts House of Representatives' 17th Middlesex district|17th Middlesex]]
+| Precinct 4, of Chelmsford, ward 1, precinct 3 of ward 2, precincts 2 and 3 of ward 4, and wards 10 and 11, of Lowell, [[Middlesex County, Massachusetts|Middlesex County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Rady Mom official.jpg|75px]]
+| [[Rady Mom]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Lowell, Massachusetts|Lowell]]
+| [[Massachusetts House of Representatives' 18th Middlesex district|18th Middlesex]]
+| Precincts 1 and 2 of ward 2, ward 3, precinct 1 of ward 4, and wards 7 and 8, of Lowell, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2015
+
+|-
+| 
+| [[Dave Robertson (Massachusetts politician)|Dave Robertson]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Tewksbury, Massachusetts|Tewksbury]]
+| [[Massachusetts House of Representatives' 19th Middlesex district|19th Middlesex]]
+| Precincts 1, 1A, 2, 2A, 4 and 4A, of Tewksbury, and precincts 1, 2, 4, 5 and 6, of Wilmington, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2018
+
+|-
+| [[File:Bradley H. Jones, Jr.jpg|75px]]
+| [[Bradley H. Jones, Jr.]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[North Reading, Massachusetts|North Reading]]
+| [[Massachusetts House of Representatives' 20th Middlesex district|20th Middlesex]]
+| Lynnfield, and precinct 1, of Middleton, [[Essex County, Massachusetts|Essex County]];<br/>North Reading, and precincts 1, 6, 7 and 8, of Reading, [[Middlesex County, Massachusetts|Middlesex County]]
+| 1994
+
+|-
+| [[File:Kenneth I. Gordon.jpg|75px]]
+| [[Ken Gordon (Massachusetts politician)|Kenneth I. Gordon]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Bedford, Massachusetts|Bedford]]
+| [[Massachusetts House of Representatives' 21st Middlesex district|21st Middlesex]]
+| Bedford and Burlington, and precinct 3, of Wilmington, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2013
+
+|-
+| [[File:Marc T. Lombardo.jpg|75px]]
+| [[Marc T. Lombardo]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Billerica, Massachusetts|Billerica]]
+| [[Massachusetts House of Representatives' 22nd Middlesex district|22nd Middlesex]]
+| Billerica, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2011
+
+|-
+| [[File:Sean Garballey.jpg|75px]]
+| [[Sean Garballey]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Arlington, Massachusetts|Arlington]]
+| [[Massachusetts House of Representatives' 23rd Middlesex district|23rd Middlesex]]
+| Precincts 1, 3, 5, 6, 7, 9, 11, 13–21 of Arlington, precinct 2 of ward 3, and precincts 1 and 2 of ward 6, of Medford, [[Middlesex County, Massachusetts|Middlesex County]].
+| 2008
+
+|-
+| 
+| [[Dave Rogers (Massachusetts politician)|Dave Rogers]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Cambridge, Massachusetts|Cambridge]]
+| [[Massachusetts House of Representatives' 24th Middlesex district|24th Middlesex]]
+| Precincts 2, 4, 8, 10 and 12, of Arlington, Belmont, precincts 1 and 3 of ward 11, of Cambridge, [[Middlesex County, Massachusetts|Middlesex County]]<ref name=cambridgeGIS>{{cite web |url=http://www.cambridgema.gov/gis/gisdatadictionary/elections/elections_staterepdistricts.aspx |publisher=City of Cambridge |title= State Rep Districts |work=Geographic Information System |access-date=June 7, 2020 }}</ref>
+| 2012
+
+|-
+| [[File:Marjorie C. Decker.jpg|75px]]
+| [[Marjorie C. Decker]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Cambridge, Massachusetts|Cambridge]]
+| [[Massachusetts House of Representatives' 25th Middlesex district|25th Middlesex]]
+| Ward 4, precincts 2 and 3 of ward 6, wards 7 and 8, and precincts 1 and 2 of ward 10, of Cambridge, [[Middlesex County, Massachusetts|Middlesex County]]<ref name=cambridgeGIS />
+| 2013
+
+|-
+| [[File:Mike Connolly (politician).jpg|75px]]
+| [[Mike Connolly (Massachusetts politician)|Mike Connolly]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Cambridge, Massachusetts|Cambridge]]
+| [[Massachusetts House of Representatives' 26th Middlesex district|26th Middlesex]]
+| Ward 1, precinct 1 of ward 2, ward 3, and precinct 1 of ward 6, of Cambridge, and ward 1 and precinct 1 of ward 2, of Somerville, [[Middlesex County, Massachusetts|Middlesex County]]<ref name=cambridgeGIS />
+| 2017
+
+|-
+| 
+| [[Erika Uyterhoeven]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Somerville, Massachusetts|Somerville]]
+| [[Massachusetts House of Representatives' 27th Middlesex district|27th Middlesex]]
+| Precincts 2 and 3 of ward 2, and wards 3, 5 and 6, of Somerville, [[Middlesex County, Massachusetts|Middlesex County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Joseph W. McGonagle, Jr.jpg|75px]]
+| [[Joe McGonagle|Joseph W. McGonagle, Jr.]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Everett, Massachusetts|Everett]]
+| [[Massachusetts House of Representatives' 28th Middlesex district|28th Middlesex]]
+| Everett, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2015
+
+|-
+| [[File:Steven C. Owens.jpg|75px]]
+| [[Steven Owens|Steven C. Owens]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Watertown, Massachusetts|Watertown]]
+| [[Massachusetts House of Representatives' 29th Middlesex district|29th Middlesex]]
+| Ward 9, precinct 3 of ward 10, and precinct 2 of ward 11, of Cambridge, and precincts 1–9, of Watertown, [[Middlesex County, Massachusetts|Middlesex County]]<ref name=cambridgeGIS />
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Richard M. Haggerty.jpg|75px]]
+| [[Richard M. Haggerty]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Woburn, Massachusetts|Woburn]]
+| [[Massachusetts House of Representatives' 30th Middlesex district|30th Middlesex]]
+| Precincts 2–5, of Reading, and wards 2–6, of Woburn, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2018
+
+|-
+| [[File:Michael S. Day.jpg|75px]]
+| [[Michael S. Day]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Stoneham, Massachusetts|Stoneham]]
+| [[Massachusetts House of Representatives' 31st Middlesex district|31st Middlesex]]
+| Stoneham and Winchester, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2014
+
+|-
+| [[File:Kate Lipper-Garabedian.jpg|75px]]
+| [[Kate Lipper-Garabedian]]
+| style="background-color:{{party color|Democratic Party (United States)}}" |
+| Democratic
+| [[Melrose, Massachusetts|Melrose]]
+| [[Massachusetts House of Representatives' 32nd Middlesex district|32nd Middlesex]]
+| Precinct 2 of ward 5 in Malden, Melrose, and precincts 4, 5 and 6, of Wakefield, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2020
+
+|-
+| 
+| [[Steven Ultrino]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Malden, Massachusetts|Malden]]
+| [[Massachusetts House of Representatives' 33rd Middlesex district|33rd Middlesex]]
+| Ward 2, precinct 1 of ward 3, ward 4, precinct 1 of ward 5, ward 6, precinct 2 of ward 7, and ward 8, of Malden, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2015
+
+|-
+| [[File:Christine Barber.jpg|75px]]
+| [[Christine P. Barber]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Somerville, Massachusetts|Somerville]]
+| [[Massachusetts House of Representatives' 34th Middlesex district|34th Middlesex]]
+| Wards 4 and 5, precinct 1 of ward 7, and precinct 2 of ward 8, of Medford, and wards 4 and 7, of Somerville, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2015
+
+|-
+| [[File:Paul J. Donato.jpg|75px]]
+| [[Paul Donato|Paul J. Donato]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Medford, Massachusetts|Medford]]
+| [[Massachusetts House of Representatives' 35th Middlesex district|35th Middlesex]]
+| Ward 1, precinct 2 of ward 3, precinct 1 of ward 7, of Malden, and ward 1 and 2, precinct 1 of ward 3, precinct 2 of ward 7, and precinct 1 of ward 8, of Medford, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2001
+
+|-
+| [[File:Colleen M. Garry.jpg|75px]]
+| [[Colleen M. Garry]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Dracut, Massachusetts|Dracut]]
+| [[Massachusetts House of Representatives' 36th Middlesex district|36th Middlesex]]
+| Dracut and Tyngsborough, [[Middlesex County, Massachusetts|Middlesex County]]
+| 2003
+
+|-
+| 
+| [[Danillo Sena]]
+| style="background-color:{{party color|Democratic Party (United States)}}" |
+| Democratic
+| [[Acton, Massachusetts|Acton]]
+| [[Massachusetts House of Representatives' 37th Middlesex district|37th Middlesex]]
+| Precincts 3, 4 and 5, of Acton,  precinct 2 of Ayer, Boxborough and Shirley, all in [[Middlesex County, Massachusetts|Middlesex County]];<br/>Harvard, and precincts A, C, and D, of Lunenburg, [[Worcester County, Massachusetts|Worcester County]]
+| 2020
+|}
+
+====Norfolk====
+'''15 Representatives (14 Democrats, 1 Republican)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:Bruce Ayers.jpg|75px]]
+| [[Bruce J. Ayers]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Quincy, Massachusetts|Quincy]]
+| [[Massachusetts House of Representatives' 1st Norfolk district|1st Norfolk]]
+| Precincts 4 and 5 of ward 3, precincts 1 and 3 of ward 4, precinct 2 of ward 5, and ward 6, of Quincy, and precincts 5, 6, 11, and 12 of Randolph, [[Norfolk County, Massachusetts|Norfolk County]]
+| 1999
+
+|-
+| [[File:Tackey Chan.jpg|75px]]
+| [[Tackey Chan]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Quincy, Massachusetts|Quincy]]
+| [[Massachusetts House of Representatives' 2nd Norfolk district|2nd Norfolk]]
+| Ward 1, precincts 1 and 2 of ward 3, precincts 2 and 4 of ward 4 and precincts 1, 3, 4, and 5 of ward 5, of Quincy, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2011
+
+|-
+| [[File:Speaker Ronald Mariano.jpg|75px]]
+| [[Ronald Mariano]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Quincy, Massachusetts|Quincy]]
+| [[Massachusetts House of Representatives' 3rd Norfolk district|3rd Norfolk]]
+| Precincts 2, 3 and 4, of Holbrook, ward 2, and precinct 5 of ward 4, of Quincy, precincts 5, 6, 9, 12 and 16, of Weymouth, [[Norfolk County, Massachusetts|Norfolk County]]
+| 1991
+
+|-
+| [[File:James M. Murphy.jpg|75px]]
+| [[James M. Murphy]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Weymouth, Massachusetts|Weymouth]]
+| [[Massachusetts House of Representatives' 4th Norfolk district|4th Norfolk]]
+| Precincts 1–4, 7, 8, 10, 11, 13, 14, 15, 17 and 18, of Weymouth, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Precinct 2 of Hingham, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2001
+
+|-
+| [[File:Mark Cusack.jpg|75px]]
+| [[Mark J. Cusack]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Braintree, Massachusetts|Braintree]]
+| [[Massachusetts House of Representatives' 5th Norfolk district|5th Norfolk]]
+| Braintree, precinct 1, of Holbrook, precinct 4, of Randolph, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2011
+
+|-
+| [[File:William C. Galvin.jpg|75px]]
+| [[William C. Galvin]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Canton, Massachusetts|Canton]]
+| [[Massachusetts House of Representatives' 6th Norfolk district|6th Norfolk]]
+| Avon and Canton, and precincts 1, 5, 7 and 8, of Stoughton, [[Norfolk County, Massachusetts|Norfolk County]]
+| 1991
+
+|-
+| [[File:William J. Driscoll, Jr.jpg|75px]]
+| [[William Driscoll|William J. Driscoll, Jr.]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Milton, Massachusetts|Milton]]
+| [[Massachusetts House of Representatives' 7th Norfolk district|7th Norfolk]]
+| Precincts 3–10, of Milton, and precincts 1, 2, 3, 7–10, of Randolph, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2017
+
+|-
+| 
+| [[Ted Philips]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Sharon, Massachusetts|Sharon]]
+| [[Massachusetts House of Representatives' 8th Norfolk district|8th Norfolk]]
+| Precinct 4, of Mansfield, [[Bristol County, Massachusetts|Bristol County]];<br/>Sharon, precincts 2, 3, 4 and 6, of Stoughton, and precincts 3 and 4, of Walpole, [[Norfolk County, Massachusetts|Norfolk County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Shawn Dooley.jpg|75px]]
+| [[Shawn Dooley]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Norfolk, Massachusetts|Norfolk]]
+| [[Massachusetts House of Representatives' 9th Norfolk district|9th Norfolk]]
+| Precincts 3 and 4, of Medfield, precinct 1, of Millis, Norfolk and Plainville, precinct 5, of Walpole, and Wrentham, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2014
+
+|-
+| [[File:JeffreyRoy.jpg|75px]]
+| [[Jeffrey Roy]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Franklin, Massachusetts|Franklin]]
+| [[Massachusetts House of Representatives' 10th Norfolk district|10th Norfolk]]
+| Franklin, and precincts 2, 3 and 4, of Medway, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2013
+
+|-
+| [[File:Rep Paul McMurtry.jpg|75px]]
+| [[Paul McMurtry]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Dedham, Massachusetts|Dedham]]
+| [[Massachusetts House of Representatives' 11th Norfolk district|11th Norfolk]]
+| Dedham, precinct 8, of Walpole, and Westwood, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2007
+
+|-
+| [[File:1995 John Rogers Massachusetts House of Representatives.png|75px]]
+| [[John H. Rogers]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Norwood, Massachusetts|Norwood]]
+| [[Massachusetts House of Representatives' 12th Norfolk district|12th Norfolk]]
+| Norwood, precincts 1, 2, 6 and 7, of Walpole, [[Norfolk County, Massachusetts|Norfolk County]]
+| 1992
+
+|-
+| [[File:Denise C. Garlick.jpg|75px]]
+| [[Denise C. Garlick]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Needham, Massachusetts|Needham]]
+| [[Massachusetts House of Representatives' 13th Norfolk district|13th Norfolk]]
+| Dover, precincts 1 and 2 of Medfield, and Needham, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2011
+
+|-
+| [[File:Alice Hanlon Peisch.jpg|75px]]
+| [[Alice Hanlon Peisch]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Wellesley, Massachusetts|Wellesley]]
+| [[Massachusetts House of Representatives' 14th Norfolk district|14th Norfolk]]
+| Precinct 4, of Wayland, and Weston, [[Middlesex County, Massachusetts|Middlesex County]];<br/>Wellesley, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2003
+
+|-
+| 
+| [[Tommy Vitolo]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Brookline, Massachusetts|Brookline]]
+| [[Massachusetts House of Representatives' 15th Norfolk district|15th Norfolk]]
+| Precincts 2–4, 6–13 of Brookline, [[Norfolk County, Massachusetts|Norfolk County]]
+| 2019
+|}
+
+====Plymouth====
+'''12 Representatives (7 Democrats, 5 Republicans)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:Mathew J. Muratore.jpg|75px]]
+| [[Mathew J. Muratore]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Plymouth, Massachusetts|Plymouth]]
+| [[Massachusetts House of Representatives' 1st Plymouth district|1st Plymouth]]
+| Precincts 2–8, 10, 11, 12, 14 and 15, of Plymouth, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2015
+
+|-
+| [[File:Susan Williams Gifford.jpg|75px]]
+| [[Susan Williams Gifford]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Wareham, Massachusetts|Wareham]]
+| [[Massachusetts House of Representatives' 2nd Plymouth district|2nd Plymouth]]
+| Carver, precincts 3 and 6, of Middleborough, and Wareham, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2003
+
+|-
+| [[File:Joan Meschino.jpg|75px]]
+| [[Joan Meschino]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Hull, Massachusetts|Hull]]
+| [[Massachusetts House of Representatives' 3rd Plymouth district|3rd Plymouth]]
+| Cohasset, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Precincts 1 and 3–6, of Hingham, Hull, and precinct 3, of Scituate, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2016
+
+|-
+| [[File:Patrick Joseph Kearney.jpg|75px]]
+| [[Patrick Joseph Kearney]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic 
+| [[Scituate, Massachusetts|Scituate]]
+| [[Massachusetts House of Representatives' 4th Plymouth district|4th Plymouth]]
+| Marshfield, and precincts 1, 2, 4, 5 and 6, of Scituate, both in [[Plymouth County, Massachusetts|Plymouth County]]
+| 2018
+
+|-
+| [[File:David F. DeCoste.jpg|75px]]
+| [[David F. DeCoste]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Norwell, Massachusetts|Norwell]]
+| [[Massachusetts House of Representatives' 5th Plymouth district|5th Plymouth]]
+| Hanover, Norwell and Rockland, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2014
+
+|-
+| [[File:Josh S. Cutler.jpg|75px]]
+| [[Josh S. Cutler]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Duxbury, Massachusetts|Duxbury]]
+| [[Massachusetts House of Representatives' 6th Plymouth district|6th Plymouth]]
+| Precincts 2-6, of Duxbury, the towns of Hanson and Pembroke, all in [[Plymouth County, Massachusetts|Plymouth County]]
+| 2013
+
+|-
+| [[File:Alyson Sullivan Headshot.jpg|75px]]
+| [[Alyson Sullivan]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Abington, Massachusetts|Abington]]
+| [[Massachusetts House of Representatives' 7th Plymouth district|7th Plymouth]]
+| Abington, Precincts 2-4 in East Bridgewater and Whitman, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2019
+
+|-
+| [[File:Angelo L. D'Emilia.jpg|75px]]
+| [[Angelo L. D'Emilia]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Bridgewater, Massachusetts|Bridgewater]]
+| [[Massachusetts House of Representatives' 8th Plymouth district|8th Plymouth]]
+| Raynham, [[Bristol County, Massachusetts|Bristol County]];<br/>Bridgewater, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2011
+
+|-
+| [[File:Gerard Cassidy.jpg|75px]]
+| [[Gerard J. Cassidy]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Brockton, Massachusetts|Brockton]]
+| [[Massachusetts House of Representatives' 9th Plymouth district|9th Plymouth]]
+| Ward 2, precincts A, B, C of ward 3, precincts A and D of ward 4, precinct A of ward 5, and precincts A and B of ward 7, of Brockton, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2016
+
+|-
+| [[File:Michelle M. DuBois.jpg|75px]]
+| [[Michelle DuBois|Michelle M. DuBois]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Brockton, Massachusetts|Brockton]]
+| [[Massachusetts House of Representatives' 10th Plymouth district|10th Plymouth]]
+| Precincts B and C of ward 4, precincts B, C and D of ward 5 and ward 6, of Brockton, precinct 1 of East Bridgewater, and West Bridgewater, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2015
+
+|-
+| 
+| ''Vacant''
+| 
+| 
+| 
+| [[Massachusetts House of Representatives' 11th Plymouth district|11th Plymouth]]
+| Precincts 1–5, of Easton, [[Bristol County, Massachusetts|Bristol County]];<br/>Ward 1, precinct D of ward 3, and precincts C and D of ward 7, of Brockton, [[Plymouth County, Massachusetts|Plymouth County]]
+|
+|-
+| 
+| [[Kathleen R. LaNatra]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Kingston, Massachusetts|Kingston]]
+| [[Massachusetts House of Representatives' 12th Plymouth district|12th Plymouth]]
+| Precinct 1 of Duxbury, Halifax, Kingston, precinct 1 of Middleborough, precincts 1, 11 and 13 of Plymouth, and Plympton, [[Plymouth County, Massachusetts|Plymouth County]]
+| 2018
+|}
+
+====Suffolk====
+'''19 Representatives (19 Democrats)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:Adrian C. Madaro (Massachusetts State Rep) at the opening of the Auerbach Center in Boston (June 19, 2018).jpeg|75px]]
+| [[Adrian C. Madaro]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[East Boston, Boston|East Boston]], Boston
+| [[Massachusetts House of Representatives' 1st Suffolk district|1st Suffolk]]
+| Precincts 1–14 of ward 1, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2015
+
+|-
+| [[File:Daniel Ryan, August 1, 2014 (14801478474) (cropped).jpg|75px]]
+| [[Daniel Joseph Ryan]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Charlestown, Boston|Charlestown]], Boston
+| [[Massachusetts House of Representatives' 2nd Suffolk district|2nd Suffolk]]
+| Ward 2, of Boston, and Wards 1 and 2, precincts 1 and 3 of ward 3, and precincts 1 and 4 of ward 4, of Chelsea, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2014
+
+|-
+| [[File:Aaron Michlewitz.jpg|75px]]
+| [[Aaron Michlewitz]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[North End, Boston, Massachusetts|North End]], Boston
+| [[Massachusetts House of Representatives' 3rd Suffolk district|3rd Suffolk]]
+| Precincts 1–4, 6, 7 and 8 of ward 3, precinct 1 and 3 of ward 4, and precinct 1 of ward 5, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2009
+
+|-
+| [[File:DavidBiele.jpg|75px]]
+| [[David Biele]]
+| style="background-color:{{party color|Democratic Party (United States)}}" |   
+| Democratic 
+| [[South Boston, Boston|South Boston]], Boston
+| [[Massachusetts House of Representatives' 4th Suffolk district|4th Suffolk]]
+| Precinct 15 of ward 1, ward 6, precincts 1–8 of ward 7, and precinct 3 of ward 13, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2018
+
+|-
+| [[File:Liz Miranda.jpg|75px]]
+| [[Liz Miranda]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Roxbury, Boston|Roxbury]], Boston
+| [[Massachusetts House of Representatives' 5th Suffolk district|5th Suffolk]]
+| Precinct 10 of ward 7, precincts 5, 6, and 7 of ward 8, precinct 6 of ward 12, precincts 1, 2, 4 and 5 of ward 13, precinct 1 of ward 14, precincts 1–5, 7, 8 and 9, of ward 15, and precincts 1 and 2 of ward 17, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2018
+
+|-
+| [[File:Russell E. Holmes.jpg|75px]]
+| [[Russell E. Holmes]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Mattapan]], Boston
+| [[Massachusetts House of Representatives' 6th Suffolk district|6th Suffolk]]
+| Precincts 2 and 4–14 of ward 14, precincts 6–9 of ward 17, precincts 7 and 8 of ward 18, and precinct 12 of ward 19, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2011
+
+|-
+| [[File:Chynah Tyler Caribbean Carnival - Roxbury, MA (44065860614).png|75px]]
+| [[Chynah Tyler]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Roxbury, Boston|Roxbury]], Boston
+| [[Massachusetts House of Representatives' 7th Suffolk district|7th Suffolk]]
+| Precincts 8, 9 and 10 of ward 4, sub-precinct 2A of ward 5, precincts 1–5 and 8 of ward 12, precincts 4 and 5 of ward 9, and precinct 1 of ward 21, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2017
+
+|-
+| [[File:Jay D. Livingstone.jpg|75px]]
+| [[Jay D. Livingstone]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Back Bay, Boston|Back Bay]], Boston
+| [[Massachusetts House of Representatives' 8th Suffolk district|8th Suffolk]]
+| Precinct 2 and 3 of ward 2, and ward 5, of Cambridge, in [[Middlesex County, Massachusetts|Middlesex County]];<br/>Precinct 5 of ward 3, and precinct 6 of ward 4, and precincts 3–9 and 11 of ward 5, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]<ref name=cambridgeGIS />
+| 2013
+
+|-
+| 
+|[[Jon Santiago]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[South End, Boston|South End]], Boston
+| [[Massachusetts House of Representatives' 9th Suffolk district|9th Suffolk]]
+| Precinct 2, 4, 5 and 7 of ward 4, precincts 2 and 10 of ward 5, precincts 1–4 of ward 8, and precincts 1, 2 and 3 of ward 9, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2018
+
+|-
+| [[File:Edward Coppinger.jpg|75px]]
+| [[Edward F. Coppinger]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[West Roxbury]], Boston
+| [[Massachusetts House of Representatives' 10th Suffolk district|10th Suffolk]]
+| Precincts 14–16, of Brookline, in [[Norfolk County, Massachusetts|Norfolk County]];<br/>Precincts 1, 5–7, 10–20 of ward 20, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2011
+
+|-
+| [[File:Elizabeth A. Malia.jpg|75px]]
+| [[Elizabeth A. Malia]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Jamaica Plain]], Boston
+| [[Massachusetts House of Representatives' 11th Suffolk district|11th Suffolk]]
+| Ward 11, precincts 7 and 9 of ward 12, precinct 3 of ward 14, and precincts 6, 7, 9, 10, 11 and 13, of ward 19, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 1998
+
+|-
+| [[File:Brandy Fluker Oakley.jpg|75px]]
+| [[Brandy Fluker Oakley]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Mattapan]], Boston
+| [[Massachusetts House of Representatives' 12th Suffolk district|12th Suffolk]]
+| Precincts 1 and 2 of Milton, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Precincts 8 and 11 of ward 16, precincts 4 and 10–14 of ward 17, precincts 1–6 and 21 of ward 18, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Daniel J. Hunt.jpg|75px]]
+| [[Daniel J. Hunt]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Dorchester, Boston|Dorchester]], Boston
+| [[Massachusetts House of Representatives' 13th Suffolk district|13th Suffolk]]
+| Precinct 3 of ward 3, of the city of Quincy, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Precinct 9 of ward 7, precincts 6–10 of ward 13, precinct 6 of ward 15, precincts 1–7, 9, 10 and 12 of ward 16, and precincts 3 and 5 of ward 17, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2014
+
+|-
+| [[File:Rob Consalvo.jpg|75px]]
+| [[Rob Consalvo]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Hyde Park, Boston|Hyde Park]], Boston
+| [[Massachusetts House of Representatives' 14th Suffolk district|14th Suffolk]]
+| Precincts 9–20, 22 and 23 of ward 18, precincts 3, 8 and 9 of ward 20, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Nika C. Elugardo.jpg|75px]]
+| [[Nika Elugardo|Nika C. Elugardo]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Jamaica Plain]], Boston
+| [[Massachusetts House of Representatives' 15th Suffolk district|15th Suffolk]]
+| Precinct 5 of Brookline, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Ward 10, precincts 1–5 and 8 of ward 19, and precincts 2 and 4 of ward 20, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2018
+
+|-
+| [[File:Jessica Ann Giannino.jpg|75px]]
+| [[Jessica Giannino|Jessica Ann Giannino]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Revere, Massachusetts|Revere]]
+| [[Massachusetts House of Representatives' 16th Suffolk district|16th Suffolk]]
+| Precincts 3 and 10, of Saugus, in [[Essex County, Massachusetts|Essex County]];<br/>Precincts 2 and 4 of ward 3, precincts 2 and 3 of ward 4, of Chelsea, and precinct 3 of ward 1, precinct 1 of ward 3, ward 4, precincts 1 and 2 of ward 5, and ward 6, of Revere, [[Suffolk County, Massachusetts|Suffolk County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:Kevin G. Honan.jpg|75px]]
+| [[Kevin G. Honan]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Brighton, Massachusetts|Brighton]], Boston
+| [[Massachusetts House of Representatives' 17th Suffolk district|17th Suffolk]]
+| Precincts 3, 5–12 and 15 of ward 21, and precincts 2, 3, 6, 9 and 10 in ward 22, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 1987
+
+|-
+| [[File:Michael Moran (Massachusetts State Rep) at the opening of the Auerbach Center in Boston (June 19, 2018).jpeg |75px]]
+| [[Michael Moran (Massachusetts politician)|Michael J. Moran]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Brighton, Massachusetts|Brighton]], Boston
+| [[Massachusetts House of Representatives' 18th Suffolk district|18th Suffolk]]
+| Precinct 1, of Brookline, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Precincts 2, 4, 13, 14 and 16 of ward 21, and precincts 1, 4, 5, 7, 8, 11, 12 and 13 of ward 22, of Boston, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2005
+|-
+| [[File:Jeffrey Turco.jpg|75px]]
+| [[Jeffrey Turco]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Winthrop, Massachusetts|Winthrop]]
+| [[Massachusetts House of Representatives' 19th Suffolk district|19th Suffolk]]
+| Precincts 1 and 2 of ward 1, ward 2, precincts 2 and 3 of ward 3, and precinct 3 of ward 5, of Revere, and Winthrop, [[Suffolk County, Massachusetts|Suffolk County]]
+| 2021
+|}
+
+====Worcester====
+'''18 Representatives (10 Democrats, 8 Republicans)'''
+{| class="wikitable sortable" style="text-align:left;"
+! colspan="2" | Name
+! colspan=2 | Party
+! Residence
+! District
+! District description
+! First elected
+
+|-
+| [[File:Kimberly N. Ferguson.jpg|75px]]
+| nowrap | [[Kimberly N. Ferguson]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Holden, Massachusetts|Holden]]
+| [[Massachusetts House of Representatives' 1st Worcester district|1st Worcester]]
+| Holden, Paxton, Princeton, Rutland, precinct 1 of Sterling, and precinct 2 of Westminster, [[Worcester County, Massachusetts|Worcester County]]
+| 2010
+
+|-
+| [[File:Jonathan D Zlotnik.jpg|75px]]
+| [[Jonathan Zlotnik]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Gardner, Massachusetts|Gardner]]
+| [[Massachusetts House of Representatives' 2nd Worcester district|2nd Worcester]]
+| Ashburnham, Gardner, Winchendon, and precinct 1 of Westminster, [[Worcester County, Massachusetts|Worcester County]]
+| 2012
+
+|-
+| [[File:Michael P. Kushmerek.jpg|75px]]
+| [[Mike Kushmerek|Michael P. Kushmerek]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Fitchburg, Massachusetts|Fitchburg]]
+| [[Massachusetts House of Representatives' 3rd Worcester district|3rd Worcester]]
+| Fitchburg and precinct B of Lunenburg, [[Worcester County, Massachusetts|Worcester County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+|-
+| [[File:Natalie M. Higgins.jpg|75px]]
+| [[Natalie Higgins|Natalie M. Higgins]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Leominster, Massachusetts|Leominster]]
+| [[Massachusetts House of Representatives' 4th Worcester district|4th Worcester]]
+| Leominster, [[Worcester County, Massachusetts|Worcester County]]
+| 2016
+
+|-
+| [[File:Donald Berthiaume.jpg|75px]]
+| [[Donnie Berthiaume|Donald R. Berthiaume, Jr.]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Spencer, Massachusetts|Spencer]]
+| [[Massachusetts House of Representatives' 5th Worcester district|5th Worcester]]
+| Precinct A, of Ware, [[Hampshire County, Massachusetts|Hampshire County]];<br/>Barre, Brookfield, East Brookfield, Hardwick, Hubbardston, New Braintree, North Brookfield, Oakham, precincts 2, 3 and 4, in Spencer, and West Brookfield, [[Worcester County, Massachusetts|Worcester County]]
+| 2014
+
+|-
+| [[File:Peter J. Durant.jpg|75px]]
+| [[Peter J. Durant]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Spencer, Massachusetts|Spencer]]
+| [[Massachusetts House of Representatives' 6th Worcester district|6th Worcester]]
+| Precincts 1, 2 and 3 of Charlton, Dudley, Southbridge, and precinct 1, of Spencer, [[Worcester County, Massachusetts|Worcester County]]
+| 2011
+
+|-
+| [[File:Paul K. Frost.jpg|75px]]
+| [[Paul K. Frost]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Auburn, Massachusetts|Auburn]]
+| [[Massachusetts House of Representatives' 7th Worcester district|7th Worcester]]
+| Auburn, precinct 4 of Charlton, Millbury, and precincts 2 and 3, of Oxford, [[Worcester County, Massachusetts|Worcester County]]
+| 1996
+
+|-
+| 
+| [[Michael Soter]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Bellingham, Massachusetts|Bellingham]]
+| [[Massachusetts House of Representatives' 8th Worcester district|8th Worcester]]
+| Bellingham, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Blackstone, Millville, and Uxbridge, [[Worcester County, Massachusetts|Worcester County]]
+| 2018
+
+|-
+| [[File:David K. Muradian, Jr.jpg|75px]]
+| [[David Muradian|David K. Muradian, Jr.]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Grafton, Massachusetts|Grafton]]
+| [[Massachusetts House of Representatives' 9th Worcester district|9th Worcester]]
+| Grafton, Northbridge and Upton, [[Worcester County, Massachusetts|Worcester County]]
+| 2014
+
+|-
+| [[File:Brian W. Murray.jpg|75px]]
+| [[Brian Murray (politician)|Brian W. Murray]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Milford, Massachusetts|Milford]]
+| [[Massachusetts House of Representatives' 10th Worcester district|10th Worcester]]
+| Precinct 1, of Medway, [[Norfolk County, Massachusetts|Norfolk County]];<br/>Hopedale, Mendon and Milford, [[Worcester County, Massachusetts|Worcester County]]
+| 2016
+
+|-
+| [[File:Hannah Kane.jpg|75px]]
+| [[Hannah Kane]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Shrewsbury, Massachusetts|Shrewsbury]]
+| [[Massachusetts House of Representatives' 11th Worcester district|11th Worcester]]
+| Shrewsbury, and precincts 4 and 5, of Westborough, [[Worcester County, Massachusetts|Worcester County]]
+| 2015
+
+|-
+| [[File:Meghan Kilcoyne.jpg|75px]]
+| [[Meghan Kilcoyne]]<ref name=new19 />
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Northborough, Massachusetts|Northborough]]
+| [[Massachusetts House of Representatives' 12th Worcester district|12th Worcester]]
+| Berlin, Boylston, Clinton, Lancaster, precincts 2 and 4 of Northborough, and precinct 2 of Sterling, [[Worcester County, Massachusetts|Worcester County]]
+| [[2020 Massachusetts House of Representatives election|2020]]
+
+|-
+| [[File:John J. Mahoney.jpg|75px]]
+| [[John J. Mahoney]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Worcester, Massachusetts|Worcester]]
+| [[Massachusetts House of Representatives' 13th Worcester district|13th Worcester]]
+| Precincts 1–4 of ward 1, precinct 2 of ward 3, ward 9, and precinct 1 of ward 10, of Worcester, [[Worcester County, Massachusetts|Worcester County]]
+| 2010
+
+|-
+| [[File:James ODay Headshot.jpg|75px]]
+| [[James J. O'Day]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[West Boylston, Massachusetts|West Boylston]]
+| [[Massachusetts House of Representatives' 14th Worcester district|14th Worcester]]
+| West Boylston, and precinct 5 of ward 1, ward 2, and precincts 1, 3 and 5 of ward 3, of Worcester, [[Worcester County, Massachusetts|Worcester County]]
+| 2007
+
+|-
+| [[File:Mary Keefe.jpg|75px]]
+| [[Mary S. Keefe]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Worcester, Massachusetts|Worcester]]
+| [[Massachusetts House of Representatives' 15th Worcester district|15th Worcester]]
+| Precincts 2–5, of ward 10, precinct 4 of ward 3, ward 4, and precinct 3 of ward 5, of Worcester, [[Worcester County, Massachusetts|Worcester County]]
+| 2012
+
+|-
+| [[File:Dan Donahue.jpg|75px]]
+| [[Daniel M. Donahue]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Worcester, Massachusetts|Worcester]]
+| [[Massachusetts House of Representatives' 16th Worcester district|16th Worcester]]
+| Precincts 1, 2, 4 and 5, of ward 5, ward 6, and precincts 1 and 5 of ward 8, of Worcester, [[Worcester County, Massachusetts|Worcester County]]
+| 2013
+
+|-
+| [[File:David LeBoeuf 2022.jpg|75px]]
+| [[David LeBoeuf]]
+| style="background-color:{{party color|Democratic Party (United States)}}" | 
+| Democratic
+| [[Worcester, Massachusetts|Worcester]]
+| [[Massachusetts's 17th Worcester House district|17th Worcester]]
+| Leicester, and ward 7, and precincts 2, 3 and 4 of ward 8, of Worcester, [[Worcester County, Massachusetts|Worcester County]]
+| 2018
+
+|-
+| [[File: Joseph D. McKenna.jpg|75px]]
+| [[Joseph D. McKenna]]
+| style="background-color:{{party color|Republican Party (United States)}}" | 
+| Republican
+| [[Webster, Massachusetts|Webster]]
+| [[Massachusetts House of Representatives' 18th Worcester district|18th Worcester]]
+| Douglas, precincts 1 and 4 of Oxford, Sutton, and Webster, [[Worcester County, Massachusetts|Worcester County]]
+| 2014
+|}
+*<nowiki>*</nowiki>Originally elected in a special election
+
+==Changes in membership==
+
+===Senate===
+{| class="wikitable"
+|+
+!District
+!Vacated by
+!Reason for change
+!Successor
+!Date of successor's formal installation
+|-
+|[[Massachusetts Senate's 1st Suffolk and Middlesex district|1st Suffolk and Middlesex]]
+| nowrap {{Party shading/Democratic}} | [[Joseph Boncore|Joseph A. Boncore]]
+|Resigned on September 9, 2021 to become CEO of the Massachusetts Biotechnology Council.<ref>{{cite web|url=https://www.metrowestdailynews.com/story/news/2021/09/01/winthrop-state-sen-jospeph-boncore-head-mass-biotechnology-council/5680699001/|title=Winthrop Sen. Joseph Boncore to resign, will head up Massachusetts Biotechnology Council|last=Lisinski|first=Chris|date=September 1, 2021|website=MetroWest Daily News|access-date=October 17, 2021}}</ref>
+| {{Party shading/Democratic}} | [[Lydia Edwards]] (D)
+| January 20, 2022
+|}
+
+===House of Representatives===
+{| class="wikitable"
+|+
+!District
+!Vacated by
+!Reason for change
+!Successor
+!Date of successor's formal installation
+|-
+|[[Massachusetts House of Representatives' 19th Suffolk district|19th Suffolk]]
+| data-sort-value="Aaaaa" | Vacant
+| data-sort-value="January 6, 2021" | [[Robert DeLeo (politician)|Robert DeLeo]] (D) did not accept his seat.<ref>{{cite web|url=https://boston.cbslocal.com/2020/12/28/massachusetts-house-speaker-robert-deleo-resigns/|title=Massachusetts House Speaker Robert DeLeo Resigns|website=WBZ-TV|date=December 28, 2020|publisher=Associated Press|access-date=October 17, 2021}}</ref>
+| {{Party shading/Democratic}} | [[Jeffrey Turco|Jeffrey Rosario Turco]] (D)
+| April 7, 2021
+
+|-
+|[[Massachusetts House of Representatives' 4th Essex district|4th Essex]]
+| nowrap {{Party shading/Republican}} | [[Bradford Hill]]
+|Resigned on September 15, 2021 to serve on the Massachusetts Gaming Commission.<ref>{{cite press release|last=MacCormack|first=Terry|date=August 20, 2021 |title=Governor Baker, Treasurer Goldberg and Attorney General Healey Appoint Bradford R. Hill to the Massachusetts Gaming Commission|url=https://www.mass.gov/news/governor-baker-treasurer-goldberg-and-attorney-general-healey-appoint-bradford-r-hill-to-the-massachusetts-gaming-commission|location=Boston|publisher=Press Secretary|agency=Governor's Office|access-date=2021-10-17}}</ref>
+|{{Party shading/Democratic}} | [[Jamie Belsito]] (D)
+| December 8, 2021
+|}
+
+==See also==
+* [[2020 Massachusetts general election]]
+* [[COVID-19 pandemic in Massachusetts]]
+* [[117th United States Congress]]
+* [[2022 Massachusetts gubernatorial election]]
+* [[List of Massachusetts General Courts]]
+
+==Notes==
+{{reflist|group=nb}}
+
+==References==
+{{reflist|2}}
+
+==Further reading==
+* {{citation |url=https://www.wbur.org/news/2020/11/06/women-massachusetts-legislature |title=There Will Be 62 Women In The Mass. Legislature Next Year |date=November 6, 2020 |work=[[Wbur.org]] }}
+* {{citation |url=https://www.bostonglobe.com/2021/04/03/metro/massachusetts-leaders-push-hate-crime-overhaul/ |work=Boston Globe |title=Massachusetts leaders push for hate crime overhaul |author= Emma Platoff |date=April 3, 2021 }}
+* {{citation |title=Bill Calls For Public Benefits Common App |date= April 6, 2021 |author= Katie Lannan |url=https://www.wbur.org/bostonomix/2021/04/06/food-assistance-benefits-common-application-bill |work=Wbur.org }}. ("...portal through which Massachusetts residents would be able to simultaneously apply for MassHealth, the Supplemental Nutrition Assistance Program (SNAP), cash assistance benefits, veterans benefits, and subsidies for child care, housing and fuel assistance.")
+* {{citation |work=Boston Globe |url=https://www.bostonglobe.com/2021/07/01/metro/with-much-massachusetts-fully-open-state-house-remains-closed-public/ |title=Much of Massachusetts has fully reopened, yet the State House remains off-limits to the public |author= Jasper Goodman |date= July 1, 2021 |archivedate=July 11, 2021 |archiveurl= https://web.archive.org/web/20210711090421/https://www.bostonglobe.com/2021/07/01/metro/with-much-massachusetts-fully-open-state-house-remains-closed-public/ }}
+* {{citation |work=Boston Globe |url=https://www.bostonglobe.com/2021/07/10/opinion/its-time-open-up-state-house/ |title=It's time to open up the State House |date=July 10, 2021 |archivedate=July 11, 2021 |archiveurl=https://web.archive.org/web/20210711090405/https://www.bostonglobe.com/2021/07/10/opinion/its-time-open-up-state-house/ }}
+* {{citation |work=Boston Globe |url=https://www.bostonglobe.com/2021/07/11/opinion/mass-house-dodges-transparency/ |title= The Mass. House dodges on transparency |date= July 11, 2021 |archiveurl=https://web.archive.org/web/20210711085725/https://www.bostonglobe.com/2021/07/11/opinion/mass-house-dodges-transparency/ |archivedate=July 11, 2021 }}
+* {{citation |date=October 21, 2024 |title=Official Audit Report...The Massachusetts General Court, For the period January 1, 2021 through December 31, 2022 |publisher= Massachusetts Office of the State Auditor |url=https://www.mass.gov/audit/audit-of-the-massachusetts-general-court }}
+
+==External links==
+* {{official website|https://malegislature.gov}}
+* {{ballotpedia|2021_Massachusetts_legislative_session|2021 Massachusetts legislative session}}
+
+{{MassGenCourtDistricts}}
+{{MA General Courts}}
+{{Massachusetts government}}
+
+{{DEFAULTSORT:2021-2022 Massachusetts legislature}}
+[[Category:Political history of Massachusetts]]
+[[Category:Massachusetts legislative sessions]]
+[[Category:2021 U.S. legislative sessions|Massachusetts]]
+[[Category:2021 in Massachusetts]]
+[[Category:2022 U.S. legislative sessions|Massachusetts]]
+[[Category:2022 in Massachusetts]]

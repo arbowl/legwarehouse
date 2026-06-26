@@ -1,0 +1,8 @@
+{
+  "session": 194,
+  "note": "Districts present in MA GIS shapefiles (HOUSE2021/SENATE2021) but with no active legislator in GC194.",
+  "districts": [
+    {"name": "5th Essex", "chamber": "House"},
+    {"name": "First Middlesex", "chamber": "Senate"}
+  ]
+}

@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% block title %}Graph &mdash; GC{{ session }}{% endblock %}
+
+{% block head %}
+<script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+{% endblock %}
+
+{% block content %}
+<div style="display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:12px">
+  <div>
+    <h1 class="page-title">Legislator &ndash; Committee Graph</h1>
+    <p class="page-sub" style="margin-bottom:0">GC{{ session }} &mdash; hover to inspect, click to open, scroll to zoom, drag to pan.</p>
+  </div>
+  <div class="legend" style="margin-left:auto;padding-top:4px">
+    <span class="legend-item"><span class="legend-dot" style="background:#93c5fd"></span> Democrat</span>
+    <span class="legend-item"><span class="legend-dot" style="background:#fca5a5"></span> Republican</span>
+    <span class="legend-item"><span class="legend-dot" style="background:#d1d5db"></span> Independent</span>
+    <span class="legend-item"><span class="legend-sq" style="background:#86efac"></span> House committee</span>
+    <span class="legend-item"><span class="legend-sq" style="background:#c4b5fd"></span> Senate committee</span>
+    <span class="legend-item"><span class="legend-sq" style="background:#fde68a"></span> Joint committee</span>
+  </div>
+</div>
+
+<div id="graph-info">Hover over a node to see details. Click to open its page.</div>
+<div id="cy"></div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const elements = {{ graph_data | safe }};
+
+const cy = cytoscape({
+  container: document.getElementById('cy'),
+  elements: elements,
+  style: [
+    {
+      selector: 'node',
+      style: {
+        'label': 'data(label)',
+        'font-size': '9px',
+        'text-valign': 'center',
+        'text-halign': 'center',
+        'text-wrap': 'wrap',
+        'text-max-width': '72px',
+        'width': 28,
+        'height': 28,
+        'border-width': 1,
+        'border-color': 'rgba(0,0,0,0.18)',
+        'color': '#1a1a1a',
+        'text-outline-width': 2,
+        'text-outline-color': 'rgba(255,255,255,0.85)',
+      }
+    },
+    {
+      selector: 'node[type="committee"]',
+      style: {
+        'shape': 'round-rectangle',
+        'width': 52,
+        'height': 20,
+        'font-size': '8px',
+        'text-max-width': '48px',
+      }
+    },
+    {
+      selector: 'edge',
+      style: {
+        'width': 1,
+        'line-color': '#c8d3e0',
+        'opacity': 0.7,
+        'curve-style': 'haystack',
+      }
+    },
+    {
+      selector: '.highlighted',
+      style: {
+        'border-width': 3,
+        'border-color': '#0969da',
+        'opacity': 1,
+      }
+    },
+    {
+      selector: '.highlighted-edge',
+      style: {
+        'line-color': '#0969da',
+        'opacity': 1,
+        'width': 2,
+      }
+    },
+    {
+      selector: '.faded',
+      style: { 'opacity': 0.12 }
+    }
+  ],
+  layout: {
+    name: 'cose',
+    animate: false,
+    randomize: true,
+    nodeRepulsion: 500000,
+    gravity: 0.3,
+    numIter: 1500,
+    idealEdgeLength: 80,
+    edgeElasticity: 100,
+    componentSpacing: 40,
+  }
+});
+
+const infoEl = document.getElementById('graph-info');
+
+cy.on('mouseover', 'node', function(e) {
+  const d = e.target.data();
+  const neighbors = e.target.neighborhood();
+  const label = d.type === 'legislator'
+    ? `<strong>${d.label}</strong> &mdash; Legislator (${d.party || 'I'}) &nbsp;<a href="${d.url}">View profile &rarr;</a>`
+    : `<strong>${d.label}</strong> &mdash; ${d.chamber || 'Joint'} Committee &nbsp;<a href="${d.url}">View committee &rarr;</a>`;
+  infoEl.innerHTML = label;
+
+  cy.elements().addClass('faded');
+  e.target.removeClass('faded').addClass('highlighted');
+  neighbors.nodes().removeClass('faded').addClass('highlighted');
+  neighbors.edges().removeClass('faded').addClass('highlighted-edge');
+});
+
+cy.on('mouseout', 'node', function() {
+  infoEl.innerHTML = 'Hover over a node to see details. Click to open its page.';
+  cy.elements().removeClass('faded highlighted highlighted-edge');
+});
+
+cy.on('tap', 'node', function(e) {
+  window.location.href = e.target.data('url');
+});
+</script>
+{% endblock %}

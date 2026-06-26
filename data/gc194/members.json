@@ -1,0 +1,1589 @@
+{
+  "members": [
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 15.922,
+      "district": "Third Middlesex",
+      "member_id": "MJB0",
+      "name": "Michael Barrett",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 20.985,
+      "district": "Second Plymouth and Norfolk",
+      "member_id": "MDB0",
+      "name": "Michael Brady",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 5.212,
+      "district": "Suffolk and Middlesex",
+      "member_id": "WNB0",
+      "name": "William Brownsberger",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 3.287,
+      "district": "First Suffolk",
+      "member_id": "N_C0",
+      "name": "Nick Collins",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 68.724,
+      "district": "Hampshire, Franklin and Worcester",
+      "member_id": "JMC0",
+      "name": "Joanne Comerford",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 8.232,
+      "district": "Norfolk and Middlesex",
+      "member_id": "CSC0",
+      "name": "Cynthia Creem",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 10.048,
+      "district": "Third Essex",
+      "member_id": "BPC0",
+      "name": "Brendan Crighton",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 37.096,
+      "district": "Worcester and Middlesex",
+      "member_id": "JJC0",
+      "name": "John Cronin",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 70.579,
+      "district": "Cape and Islands",
+      "member_id": "JAC0",
+      "name": "Julian Cyr",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 1.52,
+      "district": "Middlesex and Suffolk",
+      "member_id": "SND0",
+      "name": "Sal DiDomenico",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 36.722,
+      "district": "Third Bristol and Plymouth",
+      "member_id": "KAD0",
+      "name": "Kelly Dooner",
+      "party": "R"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 17.694,
+      "district": "Norfolk, Plymouth and Bristol",
+      "member_id": "WJD0",
+      "name": "William Driscoll",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 49.38,
+      "district": "Worcester and Hampshire",
+      "member_id": "PJD0",
+      "name": "Peter Durant",
+      "party": "R"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 0.482,
+      "district": "Third Suffolk",
+      "member_id": "LME0",
+      "name": "Lydia Edwards",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 21.476,
+      "district": "Middlesex and Worcester",
+      "member_id": "JBE0",
+      "name": "James Eldridge",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 48.004,
+      "district": "Worcester and Hampden",
+      "member_id": "RCF0",
+      "name": "Ryan Fattman",
+      "party": "R"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 22.249,
+      "district": "Bristol and Norfolk",
+      "member_id": "PRF0",
+      "name": "Paul Feeney",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 36.731,
+      "district": "Plymouth and Barnstable",
+      "member_id": "DAF0",
+      "name": "Dylan Fernandes",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 23.823,
+      "district": "Second Essex and Middlesex",
+      "member_id": "BRF0",
+      "name": "Barry Finegold",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 11.651,
+      "district": "Fourth Middlesex",
+      "member_id": "CFF0",
+      "name": "Cindy Friedman",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 77.529,
+      "district": "Hampden",
+      "member_id": "A_G0",
+      "name": "Adam G\u00f3mez",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 4.861,
+      "district": "Second Middlesex",
+      "member_id": "PDJ0",
+      "name": "Patricia Jehlen",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 11.974,
+      "district": "Norfolk and Plymouth",
+      "member_id": "JFK0",
+      "name": "John Keenan",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 32.981,
+      "district": "First Worcester",
+      "member_id": "RKK0",
+      "name": "Robyn Kennedy",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 9.113,
+      "district": "Fifth Middlesex",
+      "member_id": "jml0",
+      "name": "Jason Lewis",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 13.933,
+      "district": "Second Essex",
+      "member_id": "JBL0",
+      "name": "Joan Lovely",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 100.828,
+      "district": "Berkshire, Hampden, Franklin and Hampshire",
+      "member_id": "PWM0",
+      "name": "Paul Mark",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 5.07,
+      "district": "Second Suffolk",
+      "member_id": "L%20M0",
+      "name": "Liz Miranda",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 50.242,
+      "district": "Second Bristol and Plymouth",
+      "member_id": "MCM0",
+      "name": "Mark Montigny",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 33.332,
+      "district": "Second Worcester",
+      "member_id": "MOM0",
+      "name": "Michael Moore",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 20.164,
+      "district": "First Plymouth and Norfolk",
+      "member_id": "PMO",
+      "name": "Patrick O'Connor",
+      "party": "R"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 68.001,
+      "district": "Hampden, Hampshire and Worcester",
+      "member_id": "JRO0",
+      "name": "Jacob Oliveira",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 26.55,
+      "district": "First Essex",
+      "member_id": "PMP0",
+      "name": "Pavel Payano",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 19.803,
+      "district": "Norfolk, Worcester and Middlesex",
+      "member_id": "RLR0",
+      "name": "Rebecca Rausch",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 46.137,
+      "district": "First Bristol and Plymouth",
+      "member_id": "MJR0",
+      "name": "Michael Rodrigues",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 12.608,
+      "district": "Norfolk and Suffolk",
+      "member_id": "MFR0",
+      "name": "Michael Rush",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 24.017,
+      "district": "Middlesex and Norfolk",
+      "member_id": "KES0",
+      "name": "Karen Spilka",
+      "party": "D"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 25.488,
+      "district": "First Essex and Middlesex",
+      "member_id": "BET0",
+      "name": "Bruce Tarr",
+      "party": "R"
+    },
+    {
+      "chamber": "senate",
+      "distance_miles_from_state_house": 87.672,
+      "district": "Hampden and Hampshire",
+      "member_id": "JCV0",
+      "name": "John Velis",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 24.691,
+      "district": "2nd Middlesex",
+      "member_id": "J_A1",
+      "name": "James Arciero",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 23.287,
+      "district": "8th Middlesex",
+      "member_id": "JCD1",
+      "name": "James Arena-DeRosa",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 13.153,
+      "district": "8th Essex",
+      "member_id": "JBA1",
+      "name": "Jennifer Balinsky Armini",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 77.84,
+      "district": "8th Hampden",
+      "member_id": "SBA1",
+      "name": "Shirley Arriaga",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 69.461,
+      "district": "2nd Hampden",
+      "member_id": "BMA1",
+      "name": "Brian Ashe",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 8.805,
+      "district": "1st Norfolk",
+      "member_id": "BJA1",
+      "name": "Bruce Ayers",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 40.737,
+      "district": "1st Plymouth",
+      "member_id": "MLB1",
+      "name": "Michelle Badger",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.734,
+      "district": "34th Middlesex",
+      "member_id": "CPB2",
+      "name": "Christine Barber",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 107.448,
+      "district": "1st Berkshire",
+      "member_id": "J_B1",
+      "name": "John Barrett",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 55.272,
+      "district": "5th Worcester",
+      "member_id": "DRB1",
+      "name": "Donald Berthiaume",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 1.855,
+      "district": "4th Suffolk",
+      "member_id": "D_B1",
+      "name": "David Biele",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 85.96,
+      "district": "1st Franklin",
+      "member_id": "NMB1",
+      "name": "Natalie Blais",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 94.783,
+      "district": "3rd Hampden",
+      "member_id": "NAG1",
+      "name": "Nicholas Boldyga",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 18.372,
+      "district": "6th Essex",
+      "member_id": "HLB1",
+      "name": "Hannah Bowen",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 50.947,
+      "district": "13th Bristol",
+      "member_id": "AFC1",
+      "name": "Antonio Cabral",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 10.411,
+      "district": "10th Essex",
+      "member_id": "DFC1",
+      "name": "Daniel Cahill",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 19.327,
+      "district": "14th Middlesex",
+      "member_id": "S_C1",
+      "name": "Simon Cataldo",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 24.273,
+      "district": "1st Bristol",
+      "member_id": "MSC1",
+      "name": "Michael Chaisson",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 7.715,
+      "district": "2nd Norfolk",
+      "member_id": "T_C1",
+      "name": "Tackey Chan",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 8.979,
+      "district": "15th Middlesex",
+      "member_id": "M_C2",
+      "name": "Michelle Ciccolo",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 1.584,
+      "district": "26th Middlesex",
+      "member_id": "M_C1",
+      "name": "Mike Connolly",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 7.571,
+      "district": "14th Suffolk",
+      "member_id": "R_C1",
+      "name": "Rob Consalvo",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 13.501,
+      "district": "7th Essex",
+      "member_id": "M_C3",
+      "name": "Manny Cruz",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 12.173,
+      "district": "5th Norfolk",
+      "member_id": "MJC1",
+      "name": "Mark Cusack",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 110.165,
+      "district": "3rd Berkshire",
+      "member_id": "LSD1",
+      "name": "Leigh Davis",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 7.934,
+      "district": "31st Middlesex",
+      "member_id": "MSD1",
+      "name": "Michael Day",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.046,
+      "district": "25th Middlesex",
+      "member_id": "MCD1",
+      "name": "Marjorie Decker",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 19.659,
+      "district": "5th Plymouth",
+      "member_id": "DFD1",
+      "name": "David DeCoste",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 61.262,
+      "district": "2nd Barnstable",
+      "member_id": "KAD1",
+      "name": "Kip Diggs",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 73.578,
+      "district": "3rd Hampshire",
+      "member_id": "M_D2",
+      "name": "Mindy Domb",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 27.256,
+      "district": "19th Worcester",
+      "member_id": "K_D1",
+      "name": "Kate Donaghue",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 37.508,
+      "district": "16th Worcester",
+      "member_id": "DMD1",
+      "name": "Daniel Donahue",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 5.036,
+      "district": "35th Middlesex",
+      "member_id": "PJD1",
+      "name": "Paul Donato",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 19.262,
+      "district": "10th Plymouth",
+      "member_id": "MMD1",
+      "name": "Michelle DuBois",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 81.121,
+      "district": "5th Hampden",
+      "member_id": "PAD1",
+      "name": "Patricia Duffy",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 25.211,
+      "district": "16th Middlesex",
+      "member_id": "RME1",
+      "name": "Rodney Elliott",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 112.281,
+      "district": "2nd Berkshire",
+      "member_id": "TFB1",
+      "name": "Tricia Farley-Bouvier",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 42.526,
+      "district": "1st Worcester",
+      "member_id": "KNF1",
+      "name": "Kimberly Ferguson",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 27.867,
+      "district": "3rd Bristol",
+      "member_id": "LMF1",
+      "name": "Lisa Field",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 83.853,
+      "district": "6th Hampden",
+      "member_id": "MJF1",
+      "name": "Michael Finn",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 41.893,
+      "district": "6th Bristol",
+      "member_id": "CAF1",
+      "name": "Carole Fiola",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 63.389,
+      "district": "1st Barnstable",
+      "member_id": "CRF1",
+      "name": "Christopher Flanagan",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 5.867,
+      "district": "12th Suffolk",
+      "member_id": "BFR1",
+      "name": "Brandy Fluker-Reid",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 42.057,
+      "district": "7th Worcester",
+      "member_id": "PKF1",
+      "name": "Paul Frost",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 28.562,
+      "district": "8th Plymouth",
+      "member_id": "DCG2",
+      "name": "Dennis Gallagher",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 13.671,
+      "district": "6th Norfolk",
+      "member_id": "WCG1",
+      "name": "William Galvin",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 6.353,
+      "district": "23rd Middlesex",
+      "member_id": "S_G1",
+      "name": "Sean Garballey",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.3,
+      "district": "11th Suffolk",
+      "member_id": "JAG2",
+      "name": "Judith Garcia",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 26.174,
+      "district": "36th Middlesex",
+      "member_id": "CMG1",
+      "name": "Colleen Garry",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 39.512,
+      "district": "2nd Plymouth",
+      "member_id": "JRG2",
+      "name": "John Gaskey",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 16.078,
+      "district": "13th Middlesex",
+      "member_id": "CLG1",
+      "name": "Carmine Gentile",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 5.537,
+      "district": "16th Suffolk",
+      "member_id": "JAG1",
+      "name": "Jessica Giannino",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 76.651,
+      "district": "2nd Hampshire",
+      "member_id": "H_G1",
+      "name": "Homar G\u00f3mez",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 79.575,
+      "district": "10th Hampden",
+      "member_id": "C_G1",
+      "name": "Carlos Gonz\u00e1lez",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 13.174,
+      "district": "21st Middlesex",
+      "member_id": "KIG1",
+      "name": "Kenneth Gordon",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 25.741,
+      "district": "4th Middlesex",
+      "member_id": "DWG1",
+      "name": "Danielle Gregoire",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 10.831,
+      "district": "30th Middlesex",
+      "member_id": "RMH1",
+      "name": "Richard Haggerty",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 27.793,
+      "district": "15th Essex",
+      "member_id": "RMH2",
+      "name": "Ryan Hamilton",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 31.601,
+      "district": "2nd Bristol",
+      "member_id": "JKH1",
+      "name": "James Hawkins",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 49.22,
+      "district": "11th Bristol",
+      "member_id": "C_H1",
+      "name": "Christopher Hendricks",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 38.047,
+      "district": "4th Worcester",
+      "member_id": "N_H1",
+      "name": "Natalie Higgins",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 25.099,
+      "district": "3rd Middlesex",
+      "member_id": "K_H1",
+      "name": "Kate Hogan",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 5.411,
+      "district": "6th Suffolk",
+      "member_id": "REH1",
+      "name": "Russell Holmes",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 4.239,
+      "district": "17th Suffolk",
+      "member_id": "KGH1",
+      "name": "Kevin Honan",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 23.62,
+      "district": "18th Middlesex",
+      "member_id": "TTH1",
+      "name": "Tara Hong",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 22.318,
+      "district": "17th Middlesex",
+      "member_id": "V_H1",
+      "name": "Vanna Howard",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 36.678,
+      "district": "4th Bristol",
+      "member_id": "SSH1",
+      "name": "Steven Howitt",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 4.076,
+      "district": "13th Suffolk",
+      "member_id": "djh1",
+      "name": "Daniel Hunt",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 14.727,
+      "district": "20th Middlesex",
+      "member_id": "BHJ1",
+      "name": "Bradley Jones",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 33.747,
+      "district": "11th Worcester",
+      "member_id": "HEK1",
+      "name": "Hannah Kane",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 24.808,
+      "district": "2nd Essex",
+      "member_id": "K_K2",
+      "name": "Kristin Kassner",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 21.465,
+      "district": "4th Plymouth",
+      "member_id": "PJK1",
+      "name": "Patrick Kearney",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 37.213,
+      "district": "15th Worcester",
+      "member_id": "MSK1",
+      "name": "Mary Keefe",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 17.506,
+      "district": "13th Essex",
+      "member_id": "SPK1",
+      "name": "Sally Kerans",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 34.959,
+      "district": "12th Worcester",
+      "member_id": "M_K1",
+      "name": "Meghan Kilcoyne",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 41.573,
+      "district": "3rd Worcester",
+      "member_id": "MPK1",
+      "name": "Michael Kushmerek",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 29.462,
+      "district": "12th Plymouth",
+      "member_id": "KPL1",
+      "name": "Kathleen LaNatra",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 6.95,
+      "district": "10th Middlesex",
+      "member_id": "JJL2",
+      "name": "John Lawn",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 42.614,
+      "district": "17th Worcester",
+      "member_id": "DAL1",
+      "name": "David LeBoeuf",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 22.462,
+      "district": "7th Middlesex",
+      "member_id": "JPL1",
+      "name": "Jack Lewis",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 15.674,
+      "district": "5th Middlesex",
+      "member_id": "DPL1",
+      "name": "David Linsky",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 8.326,
+      "district": "32nd Middlesex",
+      "member_id": "KLG1",
+      "name": "Kate Lipper-Garabedian",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 0.994,
+      "district": "8th Suffolk",
+      "member_id": "J_L1",
+      "name": "Jay Livingstone",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 17.569,
+      "district": "22nd Middlesex",
+      "member_id": "MTL1",
+      "name": "Marc Lombardo",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 65.099,
+      "district": "4th Barnstable",
+      "member_id": "H_L1",
+      "name": "Hadley Luddy",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 6.704,
+      "district": "10th Suffolk",
+      "member_id": "WFM1",
+      "name": "William MacGregor",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 2.129,
+      "district": "1st Suffolk",
+      "member_id": "ACM1",
+      "name": "Adrian Madaro",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 40.034,
+      "district": "13th Worcester",
+      "member_id": "JJM2",
+      "name": "John Mahoney",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 9.029,
+      "district": "3rd Norfolk",
+      "member_id": "R_M1",
+      "name": "Ronald Mariano",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 50.844,
+      "district": "9th Bristol",
+      "member_id": "CMM1",
+      "name": "Christopher Markey",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 50.575,
+      "district": "6th Worcester",
+      "member_id": "JJM1",
+      "name": "John Marsi",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.454,
+      "district": "28th Middlesex",
+      "member_id": "jwm1",
+      "name": "Joseph McGonagle",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 41.188,
+      "district": "18th Worcester",
+      "member_id": "JDM1",
+      "name": "Joseph McKenna",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 11.618,
+      "district": "11th Norfolk",
+      "member_id": "P_M1",
+      "name": "Paul McMurtry",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 18.937,
+      "district": "11th Plymouth",
+      "member_id": "RAM1",
+      "name": "Rita Mendes",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 13.72,
+      "district": "3rd Plymouth",
+      "member_id": "J_M1",
+      "name": "Joan Meschino",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 0.43,
+      "district": "3rd Suffolk",
+      "member_id": "AMM1",
+      "name": "Aaron Michlewitz",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 70.579,
+      "district": "Barnstable, Dukes and Nantucket",
+      "member_id": "TWM1",
+      "name": "Thomas Moakley",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.894,
+      "district": "15th Suffolk",
+      "member_id": "S_M1",
+      "name": "Samantha Monta\u00f1o",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 23.588,
+      "district": "17th Essex",
+      "member_id": "FAM1",
+      "name": "Frank Moran",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 1.727,
+      "district": "9th Suffolk",
+      "member_id": "JFM1",
+      "name": "John Moran",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 2.521,
+      "district": "18th Suffolk",
+      "member_id": "MJM1",
+      "name": "Michael Moran",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 31.582,
+      "district": "9th Worcester",
+      "member_id": "DKM1",
+      "name": "David Muradian",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 12.389,
+      "district": "4th Norfolk",
+      "member_id": "JMM1",
+      "name": "James Murphy",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 28.884,
+      "district": "10th Worcester",
+      "member_id": "BWM1",
+      "name": "Brian Murray",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 20.266,
+      "district": "18th Essex",
+      "member_id": "TTN1",
+      "name": "Tram Nguyen",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 36.819,
+      "district": "14th Worcester",
+      "member_id": "JJO1",
+      "name": "James O'Day",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 34.562,
+      "district": "12th Bristol",
+      "member_id": "NJO1",
+      "name": "Norman Orrall",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 49.388,
+      "district": "8th Bristol",
+      "member_id": "SJO1",
+      "name": "Steven Ouellette",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 4.246,
+      "district": "29th Middlesex",
+      "member_id": "SCO1",
+      "name": "Steven Owens",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 25.0,
+      "district": "16th Essex",
+      "member_id": "FEP1",
+      "name": "Francisco Paulino",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 86.598,
+      "district": "4th Hampden",
+      "member_id": "KWP1",
+      "name": "Kelly Pease",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 12.169,
+      "district": "14th Norfolk",
+      "member_id": "AHP1",
+      "name": "Alice Peisch",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 18.739,
+      "district": "8th Norfolk",
+      "member_id": "ERP1",
+      "name": "Edward Philips",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 21.765,
+      "district": "9th Plymouth",
+      "member_id": "BMP1",
+      "name": "Bridget Plouffe",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 70.022,
+      "district": "12th Hampden",
+      "member_id": "AJP1",
+      "name": "Angelo Puppolo",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 27.866,
+      "district": "14th Essex",
+      "member_id": "APR1",
+      "name": "Adrianne Ramos",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 77.463,
+      "district": "9th Hampden",
+      "member_id": "O_R1",
+      "name": "Orlando Ramos",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 8.39,
+      "district": "11th Essex",
+      "member_id": "S_R1",
+      "name": "Sean Reid",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 25.786,
+      "district": "4th Essex",
+      "member_id": "EAR1",
+      "name": "Estela Reyes",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 15.419,
+      "district": "19th Middlesex",
+      "member_id": "D_R1",
+      "name": "David Robertson",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 5.979,
+      "district": "24th Middlesex",
+      "member_id": "DMR1",
+      "name": "David Rogers",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 15.045,
+      "district": "12th Norfolk",
+      "member_id": "JHR1",
+      "name": "John Rogers",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 24.723,
+      "district": "10th Norfolk",
+      "member_id": "JNR1",
+      "name": "Jeffrey Roy",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 1.006,
+      "district": "2nd Suffolk",
+      "member_id": "djr1",
+      "name": "Daniel Ryan",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 91.451,
+      "district": "1st Hampshire",
+      "member_id": "L_S1",
+      "name": "Lindsay Sabadosa",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 7.823,
+      "district": "11th Middlesex",
+      "member_id": "AMS3",
+      "name": "Amy Sangiolo",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 67.141,
+      "district": "7th Hampden",
+      "member_id": "ALS1",
+      "name": "Aaron Saunders",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 29.334,
+      "district": "14th Bristol",
+      "member_id": "AJS1",
+      "name": "Adam Scanlon",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 37.982,
+      "district": "1st Middlesex",
+      "member_id": "MRS1",
+      "name": "Margaret Scarsdale",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 6.81,
+      "district": "12th Middlesex",
+      "member_id": "G_S1",
+      "name": "Greg Schwartz",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 30.572,
+      "district": "37th Middlesex",
+      "member_id": "DAS1",
+      "name": "Danillo Sena",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 33.249,
+      "district": "1st Essex",
+      "member_id": "D_S1",
+      "name": "Dawne Shand",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 46.725,
+      "district": "7th Bristol",
+      "member_id": "A_S1",
+      "name": "Alan Silvia",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 62.077,
+      "district": "1st Hampden",
+      "member_id": "TMS2",
+      "name": "Todd Smola",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 33.937,
+      "district": "8th Worcester",
+      "member_id": "MJS3",
+      "name": "Michael Soter",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 20.017,
+      "district": "6th Middlesex",
+      "member_id": "PSS1",
+      "name": "Priscila Sousa",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 9.542,
+      "district": "9th Middlesex",
+      "member_id": "TMS1",
+      "name": "Thomas Stanley",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 20.609,
+      "district": "7th Plymouth",
+      "member_id": "AMS2",
+      "name": "Alyson Sullivan-Almeida",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 24.427,
+      "district": "6th Plymouth",
+      "member_id": "KPS1",
+      "name": "Kenneth Sweezey",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 47.641,
+      "district": "10th Bristol",
+      "member_id": "MDS1",
+      "name": "Mark Sylvia",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 12.958,
+      "district": "13th Norfolk",
+      "member_id": "J_T1",
+      "name": "Joshua Tarsky",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 39.545,
+      "district": "5th Bristol",
+      "member_id": "J_T2",
+      "name": "Justin Thurber",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 4.651,
+      "district": "19th Suffolk",
+      "member_id": "JRT1",
+      "name": "Jeffrey Turco",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 2.567,
+      "district": "7th Suffolk",
+      "member_id": "C_T1",
+      "name": "Chynah Tyler",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 4.868,
+      "district": "33rd Middlesex",
+      "member_id": "S_G2",
+      "name": "Steven Ultrino",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.176,
+      "district": "27th Middlesex",
+      "member_id": "E_U1",
+      "name": "Erika Uyterhoeven",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 29.321,
+      "district": "3rd Essex",
+      "member_id": "AXV1",
+      "name": "Andres Vargas",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 22.528,
+      "district": "9th Norfolk",
+      "member_id": "MSV1",
+      "name": "Marcus Vaughn",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 57.451,
+      "district": "3rd Barnstable",
+      "member_id": "DTV1",
+      "name": "David Vieira",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.399,
+      "district": "15th Norfolk",
+      "member_id": "T_V1",
+      "name": "Tommy Vitolo",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 12.966,
+      "district": "12th Essex",
+      "member_id": "TJW1",
+      "name": "Thomas Walsh",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 10.627,
+      "district": "7th Norfolk",
+      "member_id": "RGW1",
+      "name": "Richard Wells",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 63.753,
+      "district": "2nd Franklin",
+      "member_id": "SLG1",
+      "name": "Susannah Whipps",
+      "party": null
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 78.573,
+      "district": "11th Hampden",
+      "member_id": "BLW1",
+      "name": "Bud Williams",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 8.929,
+      "district": "9th Essex",
+      "member_id": "DHW1",
+      "name": "Donald Wong",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 3.392,
+      "district": "5th Suffolk",
+      "member_id": "CJW1",
+      "name": "Christopher Worrell",
+      "party": "D"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 54.984,
+      "district": "5th Barnstable",
+      "member_id": "SGX1",
+      "name": "Steven Xiarhos",
+      "party": "R"
+    },
+    {
+      "chamber": "house",
+      "distance_miles_from_state_house": 51.662,
+      "district": "2nd Worcester",
+      "member_id": "JDZ1",
+      "name": "Jonathan Zlotnik",
+      "party": "D"
+    }
+  ],
+  "session_id": "2025-2026"
+}

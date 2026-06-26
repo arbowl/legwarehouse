@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}MA Legislative Warehouse{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="inner">
+        <a href="/?session={{ session }}" class="brand">MA Legislature</a>
+        <a href="/graph?session={{ session }}" style="font-size:13px;color:var(--muted);white-space:nowrap">Network graph</a>
+        <div class="spacer"></div>
+        <span class="session-label">Session</span>
+        <select onchange="changeSession(this)">
+          {% for s in sessions %}
+          <option value="{{ s.number }}" {% if s.number == session %}selected{% endif %}>{{ s.label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container page-wrap">
+    {% if breadcrumb %}
+    <div class="breadcrumb">
+      {% for label, href in breadcrumb %}
+        {% if not loop.last %}
+          {% if href %}<a href="{{ href }}">{{ label }}</a>{% else %}<span>{{ label }}</span>{% endif %}
+          <span class="sep">/</span>
+        {% else %}
+          <span>{{ label }}</span>
+        {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    {% block content %}{% endblock %}
+  </div>
+
+  <script>
+    function changeSession(sel) {
+      const url = new URL(window.location);
+      url.searchParams.set('session', sel.value);
+      window.location = url.toString();
+    }
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,241 @@
+{% extends "base.html" %}
+{% block title %}{{ leg.name }} &mdash; GC{{ session }}{% endblock %}
+
+{% block head %}
+{% if district and district.lat and district.lon %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+{% endif %}
+{% endblock %}
+
+{% block content %}
+<div style="display:flex;gap:16px;align-items:flex-start;margin-bottom:20px">
+  {% if bp.get('image_url') %}
+  <img src="{{ bp.get('image_url') }}" alt="{{ leg.name }}"
+       style="width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid var(--border);flex-shrink:0;margin-top:3px">
+  {% endif %}
+  <div style="flex:1;min-width:0">
+    <h1 class="page-title">{{ leg.name }}</h1>
+    <div class="meta-row" style="margin-bottom:6px">
+      {% if attrs.party == "D" %}<span class="badge badge-dem">Democrat</span>
+      {% elif attrs.party == "R" %}<span class="badge badge-rep">Republican</span>
+      {% elif attrs.party %}<span class="badge badge-ind">{{ attrs.party }}</span>
+      {% endif %}
+      {% if attrs.member_id %}<span style="color:var(--muted)">Member ID {{ attrs.member_id }}</span>{% endif %}
+    </div>
+    {% if bp.get('date_assumed_office') or bp.get('years_in_position') or bp.get('term_ends_year') %}
+    <div style="font-size:13px;color:var(--muted);margin-bottom:6px">
+      {% if bp.get('date_assumed_office') %}In office since {{ bp.get('date_assumed_office') }}{% endif %}
+      {% if bp.get('years_in_position') %} &middot; {{ bp.get('years_in_position') }} yrs{% endif %}
+      {% if bp.get('term_ends_year') %} &middot; Term ends {{ bp.get('term_ends_year') }}{% endif %}
+      {% if bp.get('last_election_date') %} &middot; Last elected {{ bp.get('last_election_date') }}{% endif %}
+    </div>
+    {% endif %}
+    {% if bp.get('law_degree') or bp.get('graduate_degree') or bp.get('bachelors_degree') %}
+    <div style="font-size:13px;color:var(--muted);margin-bottom:6px">
+      {% if bp.get('law_degree') %}J.D. {{ bp.get('law_degree') }}{% endif %}
+      {% if bp.get('graduate_degree') %}{% if bp.get('law_degree') %} &middot; {% endif %}Graduate {{ bp.get('graduate_degree') }}{% endif %}
+      {% if bp.get('bachelors_degree') %}{% if bp.get('law_degree') or bp.get('graduate_degree') %} &middot; {% endif %}B.A. {{ bp.get('bachelors_degree') }}{% endif %}
+    </div>
+    {% endif %}
+    {% set link_defs = [
+      ('link_official_website', 'Official site'),
+      ('url', 'Ballotpedia'),
+      ('link_official_x', 'X'),
+      ('link_official_instagram', 'Instagram'),
+      ('link_official_facebook', 'Facebook'),
+      ('link_official_youtube', 'YouTube'),
+      ('link_official_tiktok', 'TikTok'),
+      ('link_personal_linkedin', 'LinkedIn'),
+      ('link_personal_x', 'X (personal)'),
+      ('link_personal_instagram', 'Instagram (personal)'),
+      ('link_personal_facebook', 'Facebook (personal)'),
+      ('link_personal_website', 'Personal site'),
+      ('link_campaign_website', 'Campaign site'),
+      ('link_campaign_x', 'Campaign X'),
+      ('link_campaign_facebook', 'Campaign Facebook'),
+      ('link_campaign_instagram', 'Campaign Instagram'),
+      ('link_campaign_youtube', 'Campaign YouTube'),
+    ] %}
+    {% set has_links = namespace(v=false) %}
+    {% for key, _ in link_defs %}{% if bp.get(key) %}{% set has_links.v = true %}{% endif %}{% endfor %}
+    {% if has_links.v %}
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">
+      {% for key, label in link_defs %}
+      {% if bp.get(key) %}
+      <a href="{{ bp.get(key) }}" target="_blank" rel="noopener"
+         style="font-size:12px;padding:2px 10px;border:1px solid var(--border);border-radius:12px;color:var(--muted);white-space:nowrap">{{ label }}</a>
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+{% if district %}
+<div class="card {% if district.lat and district.lon %}card-flush{% endif %}">
+  {% if district.lat and district.lon %}
+  <div class="two-col" style="padding:20px">
+    <div>
+      <div class="card-title">District</div>
+      <div style="margin-bottom:8px">
+        <a href="/districts/{{ district.id }}?session={{ session }}" style="font-size:15px;font-weight:600">{{ district.name }}</a>
+      </div>
+      <div class="meta-row">
+        {% if district.chamber %}
+          <span class="badge {% if district.chamber == 'House' %}badge-house{% elif district.chamber == 'Senate' %}badge-senate{% else %}badge-joint{% endif %}">{{ district.chamber }}</span>
+        {% endif %}
+        {% if district.distance %}
+          <span style="color:var(--muted)">{{ "%.1f" | format(district.distance | float) }} mi from State House</span>
+        {% endif %}
+      </div>
+    </div>
+    <div id="map"></div>
+  </div>
+  {% else %}
+  <div class="card-title">District</div>
+  <a href="/districts/{{ district.id }}?session={{ session }}" style="font-size:15px;font-weight:600">{{ district.name }}</a>
+  {% if district.chamber %}
+    <span class="badge {% if district.chamber == 'House' %}badge-house{% elif district.chamber == 'Senate' %}badge-senate{% else %}badge-joint{% endif %}" style="margin-left:8px">{{ district.chamber }}</span>
+  {% endif %}
+  {% if district.distance %}
+    <span style="color:var(--muted);margin-left:8px">{{ "%.1f" | format(district.distance | float) }} mi from State House</span>
+  {% endif %}
+  {% endif %}
+</div>
+{% endif %}
+
+{% set has_comp = extras.get('compensation_total') %}
+{% set has_ocpf = extras.get('ocpf_receipts') %}
+{% if has_comp or has_ocpf %}
+<div class="two-grid" style="margin-bottom:16px">
+  {% if has_comp %}
+  <div class="card">
+    <div class="card-title">Compensation (GC{{ session }})</div>
+    <table class="facts">
+      <tbody>
+        <tr><td>Total</td><td>{{ extras.get('compensation_total') | dollars }}</td></tr>
+        {% if extras.get('compensation_stipend_total') %}
+        <tr>
+          <td>Stipends</td>
+          <td>{{ extras.get('compensation_stipend_total') | dollars }}
+            {% if extras.get('compensation_stipend_count') %}
+            <span style="color:var(--muted);font-size:12px"> ({{ extras.get('compensation_stipend_count') | intfmt }})</span>
+            {% endif %}
+          </td>
+        </tr>
+        {% endif %}
+        {% if extras.get('compensation_travel_total') %}
+        <tr><td>Travel</td><td>{{ extras.get('compensation_travel_total') | dollars }}</td></tr>
+        {% endif %}
+        {% if extras.get('within_50mi') is not none %}
+        <tr>
+          <td>Within 50 mi</td>
+          <td>{% if extras.get('within_50mi') == 'True' %}Yes{% else %}No{% endif %}</td>
+        </tr>
+        {% endif %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+  {% if has_ocpf %}
+  <div class="card">
+    <div class="card-title">Campaign Finance (GC{{ session }})</div>
+    <table class="facts">
+      <tbody>
+        <tr><td>Receipts</td><td>{{ extras.get('ocpf_receipts') | dollars }}</td></tr>
+        <tr><td>Expenditures</td><td>{{ extras.get('ocpf_expenditures') | dollars }}</td></tr>
+        <tr><td>Cash on Hand</td><td>{{ extras.get('ocpf_cash_on_hand') | dollars }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+</div>
+{% endif %}
+
+{% if committees %}
+<div class="card card-flush">
+  <div class="card-header">
+    <div class="card-title">Committees ({{ committees | length }})</div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Committee</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for c in committees %}
+      <tr>
+        <td><a href="/committees/{{ c.id }}?session={{ session }}">{{ c.name }}</a></td>
+        <td style="color:var(--muted)">{{ c.role }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+
+{% if votes %}
+{% set total_votes = votes | length %}
+{% set yeas = vote_tally.get('Y', 0) %}
+{% set nays = vote_tally.get('N', 0) %}
+{% set nvs  = vote_tally.get('X', 0) %}
+<div class="card card-flush">
+  <div class="card-header" style="display:flex;align-items:baseline;gap:12px;padding-bottom:12px">
+    <div class="card-title" style="margin-bottom:0">Roll Call Votes ({{ total_votes }})</div>
+    <span style="font-size:13px;color:var(--muted)">
+      <span class="badge badge-yea">{{ yeas }} Yea</span>&nbsp;
+      <span class="badge badge-nay">{{ nays }} Nay</span>&nbsp;
+      {% if nvs %}<span class="badge badge-nv">{{ nvs }} NV</span>{% endif %}
+    </span>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Vote</th>
+        <th>#</th>
+        <th>Bill</th>
+        <th>Description</th>
+        <th>Date</th>
+        <th style="text-align:right">Y / N</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for v in votes %}
+      <tr>
+        <td>
+          {% if v.vote == 'Y' %}<span class="badge badge-yea">Yea</span>
+          {% elif v.vote == 'N' %}<span class="badge badge-nay">Nay</span>
+          {% elif v.vote == 'X' %}<span class="badge badge-nv">NV</span>
+          {% elif v.vote == 'P' %}<span class="badge badge-joint">Present</span>
+          {% else %}{{ v.vote }}{% endif %}
+        </td>
+        <td style="color:var(--muted);font-size:12px">{{ v.rc_num }}</td>
+        <td style="white-space:nowrap;font-size:13px">{{ v.bill_code }}</td>
+        <td style="color:var(--muted);font-size:13px">{{ v.description }}</td>
+        <td style="white-space:nowrap;color:var(--muted);font-size:12px">{{ v.vote_date }}</td>
+        <td style="text-align:right;font-size:12px;color:var(--muted);white-space:nowrap">{{ v.yeas }} / {{ v.nays }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if district and district.lat and district.lon %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  const map = L.map('map').setView([{{ district.lat | float }}, {{ district.lon | float }}], 11);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+  }).addTo(map);
+  L.marker([{{ district.lat | float }}, {{ district.lon | float }}])
+    .addTo(map)
+    .bindPopup('{{ district.name | replace("'", "\\'") }}')
+    .openPopup();
+</script>
+{% endif %}
+{% endblock %}

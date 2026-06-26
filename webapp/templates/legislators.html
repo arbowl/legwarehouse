@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Legislators &mdash; GC{{ session }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Legislators</h1>
+<p class="page-sub">{{ legislators | length }} members in GC{{ session }}</p>
+
+<form class="search-form" method="get" action="/legislators">
+  <input type="hidden" name="session" value="{{ session }}">
+  <input type="text" name="q" value="{{ q }}" placeholder="Search by name&hellip;" autofocus>
+  <button type="submit">Search</button>
+</form>
+
+<div class="card card-flush">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Party</th>
+        <th>District</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for l in legislators %}
+      <tr>
+        <td><a href="/legislators/{{ l.id }}?session={{ session }}">{{ l.name }}</a></td>
+        <td>
+          {% if l.party == "D" %}<span class="badge badge-dem">D</span>
+          {% elif l.party == "R" %}<span class="badge badge-rep">R</span>
+          {% elif l.party %}<span class="badge badge-ind">{{ l.party }}</span>
+          {% endif %}
+        </td>
+        <td>
+          {% if l.district_id %}
+            <a href="/districts/{{ l.district_id }}?session={{ session }}">{{ l.district }}</a>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

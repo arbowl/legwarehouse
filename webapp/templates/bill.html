@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% block title %}{{ bill.code }} &mdash; GC{{ session }}{% endblock %}
+
+{% block content %}
+<div style="margin-bottom:20px">
+  <h1 class="page-title">{{ bill.code }}</h1>
+  <div class="page-sub meta-row">
+    {% if bill.title %}<span style="color:var(--muted)">{{ bill.title }}</span>{% endif %}
+    {% if bill.url %}
+    <a href="{{ bill.url }}" target="_blank" rel="noopener"
+       style="font-size:12px;padding:2px 10px;border:1px solid var(--border);border-radius:12px;color:var(--muted);white-space:nowrap;margin-left:4px">malegislature.gov &rarr;</a>
+    {% endif %}
+  </div>
+</div>
+
+{% if committees %}
+<div class="card card-flush">
+  <div class="card-header">
+    <div class="card-title">Committee{% if committees | length > 1 %}s{% endif %}</div>
+  </div>
+  <table>
+    <tbody>
+      {% for c in committees %}
+      <tr>
+        <td><a href="/committees/{{ c.id }}?session={{ session }}">{{ c.name }}</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+
+{% if roll_calls %}
+<div class="card card-flush">
+  <div class="card-header">
+    <div class="card-title">Floor Votes ({{ roll_calls | length }})</div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Description</th>
+        <th>Date</th>
+        <th style="text-align:right">Yea</th>
+        <th style="text-align:right">Nay</th>
+        <th style="text-align:right">NV</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for rc in roll_calls %}
+      <tr>
+        <td style="color:var(--muted);font-size:12px">{{ rc.rc_num }}</td>
+        <td style="font-size:13px">{{ rc.description }}</td>
+        <td style="white-space:nowrap;font-size:12px;color:var(--muted)">{{ rc.vote_date }}</td>
+        <td style="text-align:right;color:#15803d;font-weight:600">{{ rc.yeas }}</td>
+        <td style="text-align:right;color:#b91c1c;font-weight:600">{{ rc.nays }}</td>
+        <td style="text-align:right;color:var(--muted)">{{ rc.not_voting }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+
+{% if history %}
+<div class="card card-flush">
+  <div class="card-header">
+    <div class="card-title">Legislative History ({{ history | length }} actions)</div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="white-space:nowrap">Date</th>
+        <th>Branch</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for h in history %}
+      <tr>
+        <td style="white-space:nowrap;font-size:12px;color:var(--muted)">{{ h.date }}</td>
+        <td>
+          {% if h.branch == 'House' %}<span class="badge badge-house">House</span>
+          {% elif h.branch == 'Senate' %}<span class="badge badge-senate">Senate</span>
+          {% elif h.branch == 'Joint' %}<span class="badge badge-joint">Joint</span>
+          {% elif h.branch %}<span class="badge badge-ind">{{ h.branch }}</span>
+          {% endif %}
+        </td>
+        <td style="font-size:13px">{{ h.text }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,37 @@
+{
+  "slug": "Ted_Philips",
+  "ballotpedia_url": "https://ballotpedia.org/Ted_Philips",
+  "name": "Edward Philips",
+  "party": "Democratic",
+  "district_label": "Massachusetts House of Representatives 8th Norfolk District",
+  "date_assumed_office": "January 6, 2021",
+  "base_salary": "$82,044.31/year",
+  "per_diem": "No per diem is paid.",
+  "last_election": "November 5, 2024",
+  "education": [
+    {
+      "level": "Bachelor's",
+      "institution": "University of Massachusetts Amherst, 2005"
+    },
+    {
+      "level": "Graduate",
+      "institution": "Suffolk University, Sawyer School of Business, 2011"
+    }
+  ],
+  "links": {
+    "Official website": "https://malegislature.gov/Legislators/Profile/ERP1",
+    "Campaign website": "https://www.tedphilips.org",
+    "Campaign Facebook": "https://www.facebook.com/StateRepTedPhilips",
+    "Campaign X": "https://x.com/TedPhilips",
+    "Campaign Instagram": "https://www.instagram.com/statereptedphilips",
+    "Campaign YouTube": "https://www.youtube.com/channel/UCSfRa_htLht-rqTe5YV1TcQ",
+    "Personal Facebook": "https://www.facebook.com/ted.philips83",
+    "Personal Instagram": "https://www.instagram.com/erphilips/",
+    "Personal LinkedIn": "https://www.linkedin.com/in/edward-philips-6a6b973/"
+  },
+  "tenure": "2021 - Present",
+  "term_ends": "2027",
+  "years_in_position": "5",
+  "image_url": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Ted-Philips.jpg",
+  "fetched_at": "2026-06-05T15:37:31.842862+00:00"
+}

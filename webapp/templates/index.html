@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}MA Legislative Warehouse{% endblock %}
+
+{% block content %}
+<h1 class="page-title">MA Legislative Warehouse</h1>
+<p class="page-sub">General Court session GC{{ session }}</p>
+
+<div class="stat-grid">
+  <div class="stat-card">
+    <div class="stat-number">{{ counts.legislators }}</div>
+    <div class="stat-label">Legislators</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">{{ counts.committees }}</div>
+    <div class="stat-label">Committees</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">{{ counts.districts }}</div>
+    <div class="stat-label">Districts</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">{{ counts.bills | intfmt }}</div>
+    <div class="stat-label">Bills</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">{{ counts.roll_calls }}</div>
+    <div class="stat-label">Floor votes</div>
+  </div>
+</div>
+
+<div class="nav-grid">
+  <a href="/legislators?session={{ session }}" class="nav-tile">
+    <div class="tile-icon">&#128100;</div>
+    <div class="tile-title">Legislators</div>
+    <div class="tile-sub">{{ counts.legislators }} members</div>
+  </a>
+  <a href="/committees?session={{ session }}" class="nav-tile">
+    <div class="tile-icon">&#127962;</div>
+    <div class="tile-title">Committees</div>
+    <div class="tile-sub">{{ counts.committees }} committees</div>
+  </a>
+  <a href="/districts?session={{ session }}" class="nav-tile">
+    <div class="tile-icon">&#128205;</div>
+    <div class="tile-title">Districts</div>
+    <div class="tile-sub">{{ counts.districts }} districts</div>
+  </a>
+  <a href="/bills?session={{ session }}" class="nav-tile">
+    <div class="tile-icon">&#128196;</div>
+    <div class="tile-title">Bills</div>
+    <div class="tile-sub">{{ counts.bills | intfmt }} bills &middot; {{ counts.roll_calls }} floor votes</div>
+  </a>
+</div>
+{% endblock %}
